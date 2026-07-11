@@ -1,0 +1,1563 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+	<meta charset="UTF-8">
+	<title>Page not found - Prosperidad Social</title>
+<meta name='robots' content='max-image-preview:large' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	<link rel="preload" href="/wp-content/plugins/rate-my-post/public/css/fonts/ratemypost.ttf" type="font/ttf" as="font" crossorigin="anonymous"><meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="robots" content="noindex,follow"/>
+<meta property="og:locale" content="es_ES" />
+<meta property="og:type" content="object" />
+<meta property="og:title" content="Page not found - Prosperidad Social" />
+<meta property="og:site_name" content="Prosperidad Social" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Page not found - Prosperidad Social" />
+<script type='application/ld+json' class='yoast-schema-graph yoast-schema-graph--main'>{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://prosperidadsocial.gov.co/#organization","name":"Prosperidad Social","url":"https://prosperidadsocial.gov.co/","sameAs":[],"logo":{"@type":"ImageObject","@id":"https://prosperidadsocial.gov.co/#logo","url":"/wp-content/uploads/2019/10/Logo-Prosperidad-Social-500.png","width":500,"height":303,"caption":"Prosperidad Social"},"image":{"@id":"https://prosperidadsocial.gov.co/#logo"}},{"@type":"WebSite","@id":"https://prosperidadsocial.gov.co/#website","url":"https://prosperidadsocial.gov.co/","name":"Prosperidad Social","description":"Prosperidad Social","publisher":{"@id":"https://prosperidadsocial.gov.co/#organization"},"potentialAction":{"@type":"SearchAction","target":"https://prosperidadsocial.gov.co/?s={search_term_string}","query-input":"required name=search_term_string"}}]}</script>
+<!-- / Yoast SEO Premium plugin. -->
+
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link href='https://fonts.gstatic.com' crossorigin rel='preconnect' />
+<link href='https://fonts.googleapis.com' crossorigin rel='preconnect' />
+<link rel="alternate" type="application/rss+xml" title="Prosperidad Social &raquo; Feed" href="https://prosperidadsocial.gov.co/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Prosperidad Social &raquo; RSS de los comentarios" href="https://prosperidadsocial.gov.co/comments/feed/" />
+<link rel="alternate" type="text/calendar" title="Prosperidad Social &raquo; iCal Feed" href="https://prosperidadsocial.gov.co/eventos/?ical=1" />
+<script>
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/prosperidadsocial.gov.co\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.8.5"}};
+/*! This file is auto-generated */
+!function(s,n){var o,i,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),a=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===a[t]})}function u(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);for(var n=e.getImageData(16,16,1,1),a=0;a<n.data.length;a++)if(0!==n.data[a])return!1;return!0}function f(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\udedf")}return!1}function g(e,t,n,a){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):s.createElement("canvas"),o=r.getContext("2d",{willReadFrequently:!0}),i=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(function(e){i[e]=t(o,e,n,a)}),i}function t(e){var t=s.createElement("script");t.src=e,t.defer=!0,s.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",i=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){s.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+g.toString()+"("+[JSON.stringify(i),f.toString(),p.toString(),u.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"}),r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=function(e){c(n=e.data),r.terminate(),t(n)})}catch(e){}c(n=g(i,f,p,u))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+</script>
+<link rel='stylesheet' id='generate-fonts-css' href='//fonts.googleapis.com/css?family=Montserrat:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic' media='all' />
+<style id='wp-emoji-styles-inline-css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://prosperidadsocial.gov.co/wp-includes/css/dist/block-library/style.min.css?ver=6.8.5' media='all' />
+<style id='classic-theme-styles-inline-css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='global-styles-inline-css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--base-3: var(--base-3);--wp--preset--color--global-color-2: var(--global-color-2);--wp--preset--color--global-color-3: var(--global-color-3);--wp--preset--color--global-color-5: var(--global-color-5);--wp--preset--color--global-color-6: var(--global-color-6);--wp--preset--color--global-color-7: var(--global-color-7);--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='rate-my-post-css' href='/wp-content/plugins/rate-my-post/public/css/rate-my-post.css?ver=3.4.1' media='all' />
+<link rel='stylesheet' id='ui-font-css' href='/wp-content/plugins/wp-accessibility/toolbar/fonts/css/a11y-toolbar.css?ver=2.2.6' media='all' />
+<link rel='stylesheet' id='wpa-toolbar-css' href='/wp-content/plugins/wp-accessibility/toolbar/css/a11y.css?ver=2.2.6' media='all' />
+<link rel='stylesheet' id='ui-fontsize.css-css' href='/wp-content/plugins/wp-accessibility/toolbar/css/a11y-fontsize.css?ver=2.2.6' media='all' />
+<style id='ui-fontsize.css-inline-css'>
+html { --wpa-font-size: clamp( 24px, 1.5rem, 36px ); --wpa-h1-size : clamp( 48px, 3rem, 72px ); --wpa-h2-size : clamp( 40px, 2.5rem, 60px ); --wpa-h3-size : clamp( 32px, 2rem, 48px ); --wpa-h4-size : clamp( 28px, 1.75rem, 42px ); --wpa-sub-list-size: 1.1em; --wpa-sub-sub-list-size: 1em; } 
+</style>
+<link rel='stylesheet' id='wpa-style-css' href='/wp-content/plugins/wp-accessibility/css/wpa-style.css?ver=2.2.6' media='all' />
+<style id='wpa-style-inline-css'>
+.wpa-visible-ltr#skiplinks a,  .wpa-visible-ltr#skiplinks a:visited {
+
+}
+.wpa-visible-ltr#skiplinks a:active, .wpa-visible-ltr#skiplinks a:hover, .wpa-visible-ltr#skiplinks a:focus {
+
+}
+	
+		:focus { outline: 2px solid #F42F63!important; outline-offset: 2px !important; }
+		:root { --admin-bar-top : 7px; }
+</style>
+<link rel='stylesheet' id='generate-style-grid-css' href='/wp-content/themes/generatepress/assets/css/unsemantic-grid.min.css?ver=3.3.0' media='all' />
+<link rel='stylesheet' id='generate-style-css' href='/wp-content/themes/generatepress/assets/css/style.min.css?ver=3.3.0' media='all' />
+<style id='generate-style-inline-css'>
+body{background-color:#EBEBEB;color:#3a3a3a;}a{color:var(--global-color-2);}a:visited{color:#FFB627;}a:hover, a:focus, a:active{color:var(--global-color-3);}body .grid-container{max-width:1100px;}.wp-block-group__inner-container{max-width:1100px;margin-left:auto;margin-right:auto;}.generate-back-to-top{font-size:20px;border-radius:3px;position:fixed;bottom:30px;right:30px;line-height:40px;width:40px;text-align:center;z-index:10;transition:opacity 300ms ease-in-out;opacity:0.1;transform:translateY(1000px);}.generate-back-to-top__show{opacity:1;transform:translateY(0);}:root{--base-3:#ffffff;--global-color-2:#CE1212;--global-color-3:#154A8B;--global-color-5:#FFB627;--global-color-5:#898989;--global-color-6:#E2E2E2;--global-color-7:#EBEBEB;}:root .has-base-3-color{color:var(--base-3);}:root .has-base-3-background-color{background-color:var(--base-3);}:root .has-global-color-2-color{color:var(--global-color-2);}:root .has-global-color-2-background-color{background-color:var(--global-color-2);}:root .has-global-color-3-color{color:var(--global-color-3);}:root .has-global-color-3-background-color{background-color:var(--global-color-3);}:root .has-global-color-5-color{color:var(--global-color-5);}:root .has-global-color-5-background-color{background-color:var(--global-color-5);}:root .has-global-color-5-color{color:var(--global-color-5);}:root .has-global-color-5-background-color{background-color:var(--global-color-5);}:root .has-global-color-6-color{color:var(--global-color-6);}:root .has-global-color-6-background-color{background-color:var(--global-color-6);}:root .has-global-color-7-color{color:var(--global-color-7);}:root .has-global-color-7-background-color{background-color:var(--global-color-7);}body, button, input, select, textarea{font-family:"Montserrat", sans-serif;}body{line-height:1.5;}.entry-content > [class*="wp-block-"]:not(:last-child):not(.wp-block-heading){margin-bottom:1.5em;}.main-title{font-size:45px;}.main-navigation .main-nav ul ul li a{font-size:14px;}.sidebar .widget, .footer-widgets .widget{font-size:17px;}h1{font-family:"Montserrat", sans-serif;font-weight:300;font-size:40px;}h2{font-family:"Montserrat", sans-serif;font-weight:300;font-size:30px;}h3{font-family:"Montserrat", sans-serif;font-size:20px;}h4{font-size:inherit;}h5{font-size:inherit;}@media (max-width:768px){.main-title{font-size:30px;}h1{font-size:30px;}h2{font-size:25px;}}.top-bar{background-color:#636363;color:#ffffff;}.top-bar a{color:#ffffff;}.top-bar a:hover{color:#303030;}.site-header{background-color:#ffffff;color:#3a3a3a;}.site-header a{color:#3a3a3a;}.main-title a,.main-title a:hover{color:#222222;}.site-description{color:#757575;}.main-navigation,.main-navigation ul ul{background-color:#222222;}.main-navigation .main-nav ul li a, .main-navigation .menu-toggle, .main-navigation .menu-bar-items{color:#ffffff;}.main-navigation .main-nav ul li:not([class*="current-menu-"]):hover > a, .main-navigation .main-nav ul li:not([class*="current-menu-"]):focus > a, .main-navigation .main-nav ul li.sfHover:not([class*="current-menu-"]) > a, .main-navigation .menu-bar-item:hover > a, .main-navigation .menu-bar-item.sfHover > a{color:#ffffff;background-color:#3f3f3f;}button.menu-toggle:hover,button.menu-toggle:focus,.main-navigation .mobile-bar-items a,.main-navigation .mobile-bar-items a:hover,.main-navigation .mobile-bar-items a:focus{color:#ffffff;}.main-navigation .main-nav ul li[class*="current-menu-"] > a{color:#ffffff;background-color:#3f3f3f;}.navigation-search input[type="search"],.navigation-search input[type="search"]:active, .navigation-search input[type="search"]:focus, .main-navigation .main-nav ul li.search-item.active > a, .main-navigation .menu-bar-items .search-item.active > a{color:#ffffff;background-color:#3f3f3f;}.main-navigation ul ul{background-color:#3f3f3f;}.main-navigation .main-nav ul ul li a{color:#ffffff;}.main-navigation .main-nav ul ul li:not([class*="current-menu-"]):hover > a,.main-navigation .main-nav ul ul li:not([class*="current-menu-"]):focus > a, .main-navigation .main-nav ul ul li.sfHover:not([class*="current-menu-"]) > a{color:#ffffff;background-color:#4f4f4f;}.main-navigation .main-nav ul ul li[class*="current-menu-"] > a{color:#ffffff;background-color:#4f4f4f;}.separate-containers .inside-article, .separate-containers .comments-area, .separate-containers .page-header, .one-container .container, .separate-containers .paging-navigation, .inside-page-header{background-color:#ffffff;}.entry-title a{color:var(--global-color-3);}.entry-title a:hover{color:var(--global-color-2);}.entry-meta{color:#595959;}.entry-meta a{color:#595959;}.entry-meta a:hover{color:var(--global-color-3);}h1{color:var(--global-color-3);}h2{color:var(--global-color-3);}h3{color:var(--global-color-3);}h4{color:var(--global-color-3);}h5{color:var(--global-color-5);}h6{color:var(--global-color-5);}.sidebar .widget{background-color:#ffffff;}.sidebar .widget .widget-title{color:#000000;}.footer-widgets{background-color:#ffffff;}.footer-widgets .widget-title{color:#000000;}.site-info{color:#ffffff;background-color:#222222;}.site-info a{color:#ffffff;}.site-info a:hover{color:#606060;}.footer-bar .widget_nav_menu .current-menu-item a{color:#606060;}input[type="text"],input[type="email"],input[type="url"],input[type="password"],input[type="search"],input[type="tel"],input[type="number"],textarea,select{color:#666666;background-color:#fafafa;border-color:#cccccc;}input[type="text"]:focus,input[type="email"]:focus,input[type="url"]:focus,input[type="password"]:focus,input[type="search"]:focus,input[type="tel"]:focus,input[type="number"]:focus,textarea:focus,select:focus{color:#666666;background-color:#ffffff;border-color:#bfbfbf;}button,html input[type="button"],input[type="reset"],input[type="submit"],a.button,a.wp-block-button__link:not(.has-background){color:#ffffff;background-color:#666666;}button:hover,html input[type="button"]:hover,input[type="reset"]:hover,input[type="submit"]:hover,a.button:hover,button:focus,html input[type="button"]:focus,input[type="reset"]:focus,input[type="submit"]:focus,a.button:focus,a.wp-block-button__link:not(.has-background):active,a.wp-block-button__link:not(.has-background):focus,a.wp-block-button__link:not(.has-background):hover{color:#ffffff;background-color:#3f3f3f;}a.generate-back-to-top{background-color:var(--global-color-3);color:#ffffff;}a.generate-back-to-top:hover,a.generate-back-to-top:focus{background-color:rgba(30,115,190,0.46);color:#ffffff;}:root{--gp-search-modal-bg-color:var(--base-3);--gp-search-modal-text-color:var(--contrast);--gp-search-modal-overlay-bg-color:rgba(0,0,0,0.2);}@media (max-width:768px){.main-navigation .menu-bar-item:hover > a, .main-navigation .menu-bar-item.sfHover > a{background:none;color:#ffffff;}}.inside-top-bar{padding:10px;}.inside-header{padding:40px;}.site-main .wp-block-group__inner-container{padding:40px;}.entry-content .alignwide, body:not(.no-sidebar) .entry-content .alignfull{margin-left:-40px;width:calc(100% + 80px);max-width:calc(100% + 80px);}.rtl .menu-item-has-children .dropdown-menu-toggle{padding-left:20px;}.rtl .main-navigation .main-nav ul li.menu-item-has-children > a{padding-right:20px;}.site-info{padding:20px;}@media (max-width:768px){.separate-containers .inside-article, .separate-containers .comments-area, .separate-containers .page-header, .separate-containers .paging-navigation, .one-container .site-content, .inside-page-header{padding:30px;}.site-main .wp-block-group__inner-container{padding:30px;}.site-info{padding-right:10px;padding-left:10px;}.entry-content .alignwide, body:not(.no-sidebar) .entry-content .alignfull{margin-left:-30px;width:calc(100% + 60px);max-width:calc(100% + 60px);}}.one-container .sidebar .widget{padding:0px;}/* End cached CSS */@media (max-width:768px){.main-navigation .menu-toggle,.main-navigation .mobile-bar-items,.sidebar-nav-mobile:not(#sticky-placeholder){display:block;}.main-navigation ul,.gen-sidebar-nav{display:none;}[class*="nav-float-"] .site-header .inside-header > *{float:none;clear:both;}}
+</style>
+<link rel='stylesheet' id='generate-mobile-style-css' href='/wp-content/themes/generatepress/assets/css/mobile.min.css?ver=3.3.0' media='all' />
+<link rel='stylesheet' id='generate-font-icons-css' href='/wp-content/themes/generatepress/assets/css/components/font-icons.min.css?ver=3.3.0' media='all' />
+<link rel='stylesheet' id='font-awesome-css' href='/wp-content/plugins/elementor/assets/lib/font-awesome/css/font-awesome.min.css?ver=4.7.0' media='all' />
+<link rel='stylesheet' id='elementor-icons-css' href='/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.9.1' media='all' />
+<link rel='stylesheet' id='elementor-animations-css' href='/wp-content/plugins/elementor/assets/lib/animations/animations.min.css?ver=3.0.2' media='all' />
+<link rel='stylesheet' id='elementor-frontend-legacy-css' href='/wp-content/plugins/elementor/assets/css/frontend-legacy.min.css?ver=3.0.2' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=3.0.2' media='all' />
+<link rel='stylesheet' id='elementor-post-39099-css' href='/wp-content/uploads/elementor/css/post-39099.css?ver=1768817531' media='all' />
+<link rel='stylesheet' id='elementor-pro-css' href='/wp-content/plugins/elementor-pro/assets/css/frontend.min.css?ver=2.10.3' media='all' />
+<link rel='stylesheet' id='font-awesome-5-all-css' href='/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=3.0.2' media='all' />
+<link rel='stylesheet' id='font-awesome-4-shim-css' href='/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=3.0.2' media='all' />
+<link rel='stylesheet' id='elementor-global-css' href='/wp-content/uploads/elementor/css/global.css?ver=1678277867' media='all' />
+<link rel='stylesheet' id='elementor-post-52848-css' href='/wp-content/uploads/elementor/css/post-52848.css?ver=1768974266' media='all' />
+<link rel='stylesheet' id='elementor-post-3785-css' href='/wp-content/uploads/elementor/css/post-3785.css?ver=1783296636' media='all' />
+<link rel='stylesheet' id='elementor-post-3787-css' href='/wp-content/uploads/elementor/css/post-3787.css?ver=1783526471' media='all' />
+<link rel='stylesheet' id='google-fonts-1-css' href='https://fonts.googleapis.com/css?family=Roboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&#038;ver=6.8.5' media='all' />
+<link rel='stylesheet' id='elementor-icons-shared-0-css' href='/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.min.css?ver=5.12.0' media='all' />
+<link rel='stylesheet' id='elementor-icons-fa-solid-css' href='/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.min.css?ver=5.12.0' media='all' />
+<link rel='stylesheet' id='elementor-icons-fa-brands-css' href='/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.min.css?ver=5.12.0' media='all' />
+<link rel='stylesheet' id='elementor-icons-fa-regular-css' href='/wp-content/plugins/elementor/assets/lib/font-awesome/css/regular.min.css?ver=5.12.0' media='all' />
+<!--n2css--><!--n2js--><script src="/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=3.0.2" id="font-awesome-4-shim-js"></script>
+<link rel="https://api.w.org/" href="https://prosperidadsocial.gov.co/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://prosperidadsocial.gov.co/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.8.5" />
+<meta name="generator" content="Site Kit by Google 1.176.0" /><!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-54KK3KG');</script>
+<!-- End Google Tag Manager -->
+
+<meta name="facebook-domain-verification" content="z4erjhmgejnv9mh521rc19r8o7yroj" />
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-168927656-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-168927656-1');
+</script>
+<meta name="tec-api-version" content="v1"><meta name="tec-api-origin" content="https://prosperidadsocial.gov.co"><link rel="https://theeventscalendar.com/" href="https://prosperidadsocial.gov.co/wp-json/tribe/events/v1/" /><style type="text/css">.broken_link, a.broken_link {
+	text-decoration: line-through;
+}</style><link rel="icon" href="/wp-content/uploads/2024/10/cropped-favicon32px-32x32.png" sizes="32x32" />
+<link rel="icon" href="/wp-content/uploads/2024/10/cropped-favicon32px-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="/wp-content/uploads/2024/10/cropped-favicon32px-180x180.png" />
+<meta name="msapplication-TileImage" content="/wp-content/uploads/2024/10/cropped-favicon32px-270x270.png" />
+</head>
+
+<body class="error404 wp-embed-responsive wp-theme-generatepress tribe-no-js right-sidebar nav-below-header separate-containers fluid-header active-footer-widgets-3 nav-aligned-left header-aligned-left dropdown-hover elementor-default elementor-kit-39099" itemtype="https://schema.org/WebPage" itemscope>
+	<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-54KK3KG"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) --><a class="screen-reader-text skip-link" href="#content" title="Saltar al contenido">Saltar al contenido</a>		<div data-elementor-type="header" data-elementor-id="3785" class="elementor elementor-3785 elementor-location-header" data-elementor-settings="[]">
+		<div class="elementor-inner">
+			<div class="elementor-section-wrap">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-2c8dd46 elementor-section-content-middle elementor-section-height-min-height elementor-reverse-mobile elementor-section-boxed elementor-section-height-default elementor-section-items-middle" data-id="2c8dd46" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-no">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-22b8dd0" data-id="22b8dd0" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-84099af elementor-widget elementor-widget-image" data-id="84099af" data-element_type="widget" title="www.gov.co" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image">
+											<a href="https://www.gov.co/" target="_blank" title="Gov.co" aria-label="Govl.co alt">
+							<img width="249" height="51" src="/wp-content/uploads/2019/10/gov-co.png" class="attachment-full size-full" alt="Gov.co" decoding="async" />								</a>
+											</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-630c109 elementor-section-content-middle elementor-section-height-min-height elementor-section-boxed elementor-section-height-default elementor-section-items-middle" data-id="630c109" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-no">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-0c7d060" data-id="0c7d060" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-3e27557 elementor-widget elementor-widget-image" data-id="3e27557" data-element_type="widget" title="Prosperidad Social" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image">
+											<a href="https://prosperidadsocial.gov.co/?1" title="Prosperidad Social" aria-label="Prosperidad Social" alt="Prosperidad Social">
+							<img width="203" height="71" src="/wp-content/uploads/2019/10/prosperidad-social.png" class="attachment-full size-full" alt="Prosperidad Social" decoding="async" />								</a>
+											</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-2fb6a20" data-id="2fb6a20" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-317d128 elementor-search-form--skin-minimal elementor-widget elementor-widget-search-form" data-id="317d128" data-element_type="widget" data-settings="{&quot;skin&quot;:&quot;minimal&quot;}" data-widget_type="search-form.default">
+				<div class="elementor-widget-container">
+					<form class="elementor-search-form" role="search" action="https://prosperidadsocial.gov.co" method="get">
+			 
+						<div class="elementor-search-form__container">
+									<div class="elementor-search-form__icon">
+						<i class="fa fa-search" aria-hidden="true"></i>
+						<span class="elementor-screen-only">Search</span>
+					</div>
+								<input placeholder="Buscar..." class="elementor-search-form__input" type="search" name="s" title="Search" value="">
+															</div>
+		</form>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-2682368 elementor-hidden-phone elementor-widget elementor-widget-text-editor" data-id="2682368" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-text-editor elementor-clearfix"><div style="display: flex; gap: 1rem; justify-content: end; text-transform: uppercase; font-weight: 600; margin-bottom: 0;"><div style="text-align: right;"><a href="https://forms.gle/UyyVm5AgKXRLWsVd6" target="_blank" rel="noopener">EVALÚA ESTE SITIO</a></div><div style="text-align: right;"><a href="https://www.convertic.gov.co/641/w3-channel.html" target="_blank" rel="noopener">CONVERTIC</a></div><div style="text-align: right;"><a href="https://www.signosenred.gov.co/" target="_blank" rel="noopener">SIGNOS EN RED</a></div></div></div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-1c76f53 elementor-section-content-middle elementor-section-height-min-height elementor-section-items-top elementor-section-full_width elementor-section-height-default" data-id="1c76f53" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;gradient&quot;}">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-no">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-5fa0035" data-id="5fa0035" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-410a6d78 elementor-nav-menu__align-center elementor-nav-menu--indicator-chevron elementor-nav-menu--dropdown-tablet elementor-nav-menu__text-align-aside elementor-nav-menu--toggle elementor-nav-menu--burger elementor-widget elementor-widget-nav-menu" data-id="410a6d78" data-element_type="widget" data-settings="{&quot;layout&quot;:&quot;horizontal&quot;,&quot;toggle&quot;:&quot;burger&quot;}" data-widget_type="nav-menu.default">
+				<div class="elementor-widget-container">
+						<nav role="navigation" class="elementor-nav-menu--main elementor-nav-menu__container elementor-nav-menu--layout-horizontal e--pointer-background e--animation-fade"><ul id="menu-1-410a6d78" class="elementor-nav-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-40987"><a href="https://prosperidadsocial.gov.co/" class="elementor-item">Inicio</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3561"><a href="https://prosperidadsocial.gov.co/transparencia/" class="elementor-item">Transparencia y Acceso a la Información Pública</a>
+<ul class="sub-menu elementor-nav-menu--dropdown">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3639"><a href="https://prosperidadsocial.gov.co/transparencia/rendicion-de-cuentas/" class="elementor-sub-item">Rendición de Cuentas</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3562"><a href="https://prosperidadsocial.gov.co/transparencia/mecanismos-de-contacto/" class="elementor-sub-item">Mecanismos de Contacto</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3563"><a href="https://prosperidadsocial.gov.co/transparencia/informacion-de-interes/" class="elementor-sub-item">Información de Interés</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3567"><a href="https://prosperidadsocial.gov.co/transparencia/estructura-organica-y-talento-humano/" class="elementor-sub-item">Estructura Orgánica y Talento Humano</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3573"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/" class="elementor-sub-item">Normativa</a>
+	<ul class="sub-menu elementor-nav-menu--dropdown">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3572"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/decreto-unico-reglamentario/" class="elementor-sub-item">Decreto Único Reglamentario</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-23268"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/normograma/" class="elementor-sub-item">Normograma</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3571"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/normas-regulatorias/" class="elementor-sub-item">Normas Regulatorias</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3570"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/agenda-regulatoria/" class="elementor-sub-item">Agenda Regulatoria</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3569"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/proyectos-actos-administrativos/" class="elementor-sub-item">Proyectos Actos Administrativos</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3577"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/leyes/" class="elementor-sub-item">Leyes</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3568"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/decretos/" class="elementor-sub-item">Decretos</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-52789"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/resoluciones/" class="elementor-sub-item">Resoluciones</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3575"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/circulares/" class="elementor-sub-item">Circulares</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3574"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/informes-globales-4/" class="elementor-sub-item">Antecedentes normativos proyectos de regulación</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3543"><a href="https://prosperidadsocial.gov.co/transparencia/informacion-financiera-y-contable/" class="elementor-sub-item">Información Financiera y Contable</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3601"><a href="https://prosperidadsocial.gov.co/transparencia/planeacion/" class="elementor-sub-item">Planeación</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3579"><a href="https://prosperidadsocial.gov.co/contratacion/" class="elementor-sub-item">Contratación</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-67040"><a href="/participa/" class="elementor-sub-item">Participa</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-5323"><a href="https://prosperidadsocial.gov.co/transparencia/control/" class="elementor-sub-item">Control</a>
+	<ul class="sub-menu elementor-nav-menu--dropdown">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-54021"><a href="https://prosperidadsocial.gov.co/transparencia/control/vigencia-2026/" class="elementor-sub-item">Vigencia 2026</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-35267"><a href="https://prosperidadsocial.gov.co/transparencia/control/vigencia-2025/" class="elementor-sub-item">Vigencia 2025</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-27129"><a href="https://prosperidadsocial.gov.co/transparencia/control/vigencia-2024/" class="elementor-sub-item">Vigencia 2024</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-22443"><a href="https://prosperidadsocial.gov.co/transparencia/control/vigencia-2023/" class="elementor-sub-item">Vigencia 2023</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3546"><a href="https://prosperidadsocial.gov.co/transparencia/control/vigencias-anteriores/" class="elementor-sub-item">Vigencias Anteriores</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5643"><a href="https://prosperidadsocial.gov.co/transparencia/control/entes-de-control-y-vigilancia/" class="elementor-sub-item">Entes de Control y Vigilancia</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5347"><a href="https://prosperidadsocial.gov.co/transparencia/control/control-interno-disciplinario/" class="elementor-sub-item">Control Interno Disciplinario</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3580"><a href="https://prosperidadsocial.gov.co/transparencia/tramites-y-servicios/" class="elementor-sub-item">Trámites y Servicios</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3584"><a href="https://prosperidadsocial.gov.co/transparencia/instrumentos-de-gestion-de-informacion-publica/" class="elementor-sub-item">Instrumentos de Gestión de Información Pública</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3705"><a href="https://prosperidadsocial.gov.co/eventos/" class="elementor-sub-item">Calendario de Eventos</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39353"><a href="https://dpsco.sharepoint.com/:f:/s/CentroDocumentacionPSF/EvZHnP_lEmRNo2yMDoXewgYB-GG_LCvh-zdW6PDpPlQDLA" class="elementor-sub-item">Informes PQRSDF</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-40856"><a href="https://prosperidadsocial.gov.co/informacion-tributaria-en-entes-territoriales/" class="elementor-sub-item">Información tributaria en Entes Territoriales</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3554"><a href="https://prosperidadsocial.gov.co/atencion-al-ciudadano/" class="elementor-item">Atención y Servicio a la Ciudadanía</a>
+<ul class="sub-menu elementor-nav-menu--dropdown">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25257"><a href="https://prosperidadsocial.gov.co/atencion-al-ciudadano/" class="elementor-sub-item">Atención y Servicio a la Ciudadanía</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-27636"><a href="https://delta.prosperidadsocial.gov.co/TMS.Solution.SGPDPS/proxy/PQRAnonima" class="elementor-sub-item">Radica aquí las PQRSDF</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11563"><a href="https://prosperidadsocial.gov.co/participa/" class="elementor-item">Participa</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3627"><a href="https://prosperidadsocial.gov.co/la-entidad/" class="elementor-item">La Entidad</a>
+<ul class="sub-menu elementor-nav-menu--dropdown">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3628"><a href="https://prosperidadsocial.gov.co/la-entidad/mision-vision-objetivos-y-funciones/" class="elementor-sub-item">Misión, Visión, Objetivos y Funciones</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3629"><a href="https://prosperidadsocial.gov.co/la-entidad/organigrama/" class="elementor-sub-item">Organigrama</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3630"><a href="https://prosperidadsocial.gov.co/la-entidad/el-sector-de-la-inclusion-social/" class="elementor-sub-item">El Sector de la Inclusión Social</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3631"><a href="https://prosperidadsocial.gov.co/la-entidad/equipo-directivo/" class="elementor-sub-item">Equipo Directivo</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-27949"><a href="https://prosperidadsocial.gov.co/la-entidad/" class="elementor-sub-item">Subdirecciones</a>
+	<ul class="sub-menu elementor-nav-menu--dropdown">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-27950"><a href="https://prosperidadsocial.gov.co/sgsp/" class="elementor-sub-item">Subdirección de Inclusión Productiva para la Paz</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-27951"><a href="https://prosperidadsocial.gov.co/sgpp/" class="elementor-sub-item">Subdirección de Programas y Proyectos para el Desarrollo Social</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-59307"><a href="https://prosperidadsocial.gov.co/la-entidad/talento-humano/" class="elementor-sub-item">Talento Humano</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3634"><a href="https://prosperidadsocial.gov.co/la-entidad/sig-dps/" class="elementor-sub-item">Sistemas de Gestión</a>
+	<ul class="sub-menu elementor-nav-menu--dropdown">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-40262"><a href="https://prosperidadsocial.gov.co/sistema-de-gestion-ambiental-basura-cero/" class="elementor-sub-item">Sistema de Gestión Ambiental – Basura Cero</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8347"><a href="https://prosperidadsocial.gov.co/conocimiento/" class="elementor-sub-item">Gestión del Conocimiento</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-22402"><a href="https://prosperidadsocial.gov.co/la-entidad/informacion-estadistica/" class="elementor-sub-item">Información Estadística</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3636"><a href="https://prosperidadsocial.gov.co/la-entidad/politicas-para-la-equidad/" class="elementor-sub-item">Políticas para la equidad</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3637"><a href="https://prosperidadsocial.gov.co/la-entidad/fip/" class="elementor-sub-item">Fondo de Inversión para la Paz – FIP</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5522"><a href="https://prosperidadsocial.gov.co/zona-infantil/" class="elementor-sub-item">Zona Infantil</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19037"><a href="https://prosperidadsocial.gov.co/informacion-para-mujeres/" class="elementor-sub-item">Información para Mujeres</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3638"><a href="https://prosperidadsocial.gov.co/la-entidad/notificaciones/" class="elementor-sub-item">Notificaciones</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3640"><a href="https://prosperidadsocial.gov.co/la-entidad/sindicatos/" class="elementor-sub-item">Sindicatos</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-27948"><a href="#" class="elementor-item elementor-item-anchor">Programas</a>
+<ul class="sub-menu elementor-nav-menu--dropdown">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-59078"><a href="https://prosperidadsocial.gov.co/retorno-connacionales/" class="elementor-sub-item">Tu país te conecta</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-64451"><a href="https://prosperidadsocial.gov.co/programas/ecoovida-2/" class="elementor-sub-item">Ecoovida</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-27156"><a href="https://prosperidadsocial.gov.co/sgpp/transferencias/renta-ciudadana/" class="elementor-sub-item">Renta Ciudadana</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-27153"><a href="https://prosperidadsocial.gov.co/sgpp/transferencias/renta-joven/" class="elementor-sub-item">Renta Joven</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39970"><a href="https://prosperidadsocial.gov.co/jovenes-en-paz/" class="elementor-sub-item">Jóvenes en Paz &#8211; Componente de TMC</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-29259"><a href="https://prosperidadsocial.gov.co/programas/economia-popular-para-el-cambio/" class="elementor-sub-item">Economía popular para el cambio</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-52786"><a href="https://prosperidadsocial.gov.co/programas/economia-popular-para-el-cambio/inclusion-financiera-para-la-economia-popular/" class="elementor-sub-item">Inclusión Financiera para la Economía Popular</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-21024"><a href="https://prosperidadsocial.gov.co/iva/" class="elementor-sub-item">Devolución del IVA</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-58047"><a href="https://prosperidadsocial.gov.co/colombia-mayor/iniciocm/" class="elementor-sub-item">Colombia Mayor</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3597"><a href="https://prosperidadsocial.gov.co/sgpp/inclusion-productiva/resa/" class="elementor-sub-item">Red de Seguridad Alimentaria – ReSA</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3598"><a href="https://prosperidadsocial.gov.co/sgpp/inclusion-productiva/familias-en-su-tierra/" class="elementor-sub-item">Familias en su Tierra</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3599"><a href="https://prosperidadsocial.gov.co/sgpp/inclusion-productiva/iraca/" class="elementor-sub-item">IRACA</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-42192"><a href="https://prosperidadsocial.gov.co/direccion-de-acompanamiento-familiar-comunitario/" class="elementor-sub-item">Dirección de Acompañamiento Familiar y Comunitario</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3564"><a href="https://prosperidadsocial.gov.co/sgsp/gestion-y-articulacion-de-la-oferta-social/" class="elementor-sub-item">Gestión y Articulación de la Oferta Social​​</a>
+	<ul class="sub-menu elementor-nav-menu--dropdown">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-25590"><a href="https://prosperidadsocial.gov.co/fondo-de-pago-por-resultados-2/" class="elementor-sub-item">Fondo de Pago por Resultados</a>
+		<ul class="sub-menu elementor-nav-menu--dropdown">
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12845"><a href="https://prosperidadsocial.gov.co/sgsp/empleatesinfronteras/" class="elementor-sub-item">Empléate sin fronteras</a></li>
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25604"><a href="https://prosperidadsocial.gov.co/sobre-los-bis/" class="elementor-sub-item">Sobre los BIS</a></li>
+		</ul>
+</li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12500"><a href="https://prosperidadsocial.gov.co/sgsp/gestion-y-articulacion-de-la-oferta-social/alianzas/" class="elementor-sub-item">Alianzas</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12491"><a href="https://prosperidadsocial.gov.co/sgsp/gestion-y-articulacion-de-la-oferta-social/donaciones/" class="elementor-sub-item">Donaciones</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3596"><a href="https://prosperidadsocial.gov.co/sgsp/gestion-y-articulacion-de-la-oferta-social/empleabilidad/" class="elementor-sub-item">Empleabilidad</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14841"><a href="https://prosperidadsocial.gov.co/sgsp/gestion-y-articulacion-de-la-oferta-social/oferta-publica/" class="elementor-sub-item">Oferta Pública</a></li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-12494"><a href="https://prosperidadsocial.gov.co/sgsp/gestion-y-articulacion-de-la-oferta-social/innovacion-social/" class="elementor-sub-item">Innovación Social</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3591"><a href="https://prosperidadsocial.gov.co/sgpp/infraestructura-social-y-habitat/" class="elementor-sub-item">Infraestructura Social y Hábitat</a>
+	<ul class="sub-menu elementor-nav-menu--dropdown">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25264"><a href="https://prosperidadsocial.gov.co/obras-para-la-vida/" class="elementor-sub-item">Obras para la vida</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-29301"><a href="https://prosperidadsocial.gov.co/pas/" class="elementor-sub-item">PAS</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-3711"><a href="#" class="elementor-item elementor-item-anchor">Prensa</a>
+<ul class="sub-menu elementor-nav-menu--dropdown">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-3715"><a href="https://prosperidadsocial.gov.co/noticias/" class="elementor-sub-item">Noticias</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-8916"><a href="https://prosperidadsocial.gov.co/Noticias/category/comunicados-dps/" class="elementor-sub-item">Comunicados</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-42998"><a href="https://prosperidadsocial.gov.co/en-los-territorios/" class="elementor-sub-item">En los territorios</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-27149"><a href="https://prosperidadsocial.gov.co/noticias/audionoticias/" class="elementor-sub-item">AudioNoticias</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3764"><a href="https://prosperidadsocial.gov.co/comunicaciones/" class="elementor-sub-item">Oficina de Comunicaciones</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3706"><a href="https://www.flickr.com/photos/134728583@N07/albums" class="elementor-sub-item">Imágenes</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3708"><a href="https://www.youtube.com/user/DPSColombia" class="elementor-sub-item">Videos</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10190"><a href="https://prosperidadsocial.gov.co/parlante-social/" class="elementor-sub-item">Podcast &#8211; Parlante Social</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10061"><a href="http://eepurl.com/gM9p2X" class="elementor-sub-item">Suscribirse a nuestro boletín de prensa</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3709"><a href="https://soundcloud.com/prosperidadsocial" class="elementor-sub-item">Audios</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3763"><a href="https://prosperidadsocial.gov.co/comunicaciones/envivo/" class="elementor-sub-item">En Vivo</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3710"><a href="https://dpsco.sharepoint.com/:b:/s/CentroDocumentacionPSF/EVdlqvfyaPxMtgZCJw9oEzUB9HcsHSj6aXNuWqzQYpsVUQ" class="elementor-sub-item">Manual de Identidad Visual</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3667"><a href="https://prosperidadsocial.gov.co/contratacion/" class="elementor-item">Contratación</a>
+<ul class="sub-menu elementor-nav-menu--dropdown">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-56922"><a href="https://prosperidadsocial.gov.co/contratacion/avisos-de-procesos-de-contratacion-2/" class="elementor-sub-item">Avisos de Procesos de Contratación</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3614"><a href="https://www.contratos.gov.co/consultas/resultadoListadoProcesos.jsp?entidad=102003000&#038;desdeFomulario=true#" class="elementor-sub-item elementor-item-anchor">SECOP I</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3615"><a href="https://community.secop.gov.co/Public/Tendering/ContractNoticeManagementIFrame/Index?Country=CO&#038;AuthorityVAT=900039533" class="elementor-sub-item">SECOP II</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3645"><a href="https://prosperidadsocial.gov.co/contratacion/lineamientos-y-manuales/" class="elementor-sub-item">​​​Lineamientos y Manual de Contratación</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3646"><a href="https://prosperidadsocial.gov.co/contratacion/paa/" class="elementor-sub-item">Plan Anual de ​​Adquisiciones​</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3647"><a href="https://prosperidadsocial.gov.co/contratacion/informes-de-ejecucion-de-contratos/" class="elementor-sub-item">​​​​​​​​​​​​​​​​​​​​​​​Informe de Ejecución de Contratos</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3648"><a href="https://prosperidadsocial.gov.co/contratacion/contratacion-fip/" class="elementor-sub-item">Contratación Fondo de Inversión para la Paz – FIP​​</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3649"><a href="https://prosperidadsocial.gov.co/contratacion/convocatorias/" class="elementor-sub-item">Convocatorias</a></li>
+</ul>
+</li>
+</ul></nav>
+					<div class="elementor-menu-toggle" role="button" tabindex="0" aria-label="Menu Toggle" aria-expanded="false">
+			<i class="eicon-menu-bar" aria-hidden="true"></i>
+			<span class="elementor-screen-only">Menu</span>
+		</div>
+			<nav class="elementor-nav-menu--dropdown elementor-nav-menu__container" role="navigation" aria-hidden="true"><ul id="menu-2-410a6d78" class="elementor-nav-menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-40987"><a href="https://prosperidadsocial.gov.co/" class="elementor-item">Inicio</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3561"><a href="https://prosperidadsocial.gov.co/transparencia/" class="elementor-item">Transparencia y Acceso a la Información Pública</a>
+<ul class="sub-menu elementor-nav-menu--dropdown">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3639"><a href="https://prosperidadsocial.gov.co/transparencia/rendicion-de-cuentas/" class="elementor-sub-item">Rendición de Cuentas</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3562"><a href="https://prosperidadsocial.gov.co/transparencia/mecanismos-de-contacto/" class="elementor-sub-item">Mecanismos de Contacto</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3563"><a href="https://prosperidadsocial.gov.co/transparencia/informacion-de-interes/" class="elementor-sub-item">Información de Interés</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3567"><a href="https://prosperidadsocial.gov.co/transparencia/estructura-organica-y-talento-humano/" class="elementor-sub-item">Estructura Orgánica y Talento Humano</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3573"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/" class="elementor-sub-item">Normativa</a>
+	<ul class="sub-menu elementor-nav-menu--dropdown">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3572"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/decreto-unico-reglamentario/" class="elementor-sub-item">Decreto Único Reglamentario</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-23268"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/normograma/" class="elementor-sub-item">Normograma</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3571"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/normas-regulatorias/" class="elementor-sub-item">Normas Regulatorias</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3570"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/agenda-regulatoria/" class="elementor-sub-item">Agenda Regulatoria</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3569"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/proyectos-actos-administrativos/" class="elementor-sub-item">Proyectos Actos Administrativos</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3577"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/leyes/" class="elementor-sub-item">Leyes</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3568"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/decretos/" class="elementor-sub-item">Decretos</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-52789"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/resoluciones/" class="elementor-sub-item">Resoluciones</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3575"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/circulares/" class="elementor-sub-item">Circulares</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3574"><a href="https://prosperidadsocial.gov.co/transparencia/normativa/informes-globales-4/" class="elementor-sub-item">Antecedentes normativos proyectos de regulación</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3543"><a href="https://prosperidadsocial.gov.co/transparencia/informacion-financiera-y-contable/" class="elementor-sub-item">Información Financiera y Contable</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3601"><a href="https://prosperidadsocial.gov.co/transparencia/planeacion/" class="elementor-sub-item">Planeación</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3579"><a href="https://prosperidadsocial.gov.co/contratacion/" class="elementor-sub-item">Contratación</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-67040"><a href="/participa/" class="elementor-sub-item">Participa</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-5323"><a href="https://prosperidadsocial.gov.co/transparencia/control/" class="elementor-sub-item">Control</a>
+	<ul class="sub-menu elementor-nav-menu--dropdown">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-54021"><a href="https://prosperidadsocial.gov.co/transparencia/control/vigencia-2026/" class="elementor-sub-item">Vigencia 2026</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-35267"><a href="https://prosperidadsocial.gov.co/transparencia/control/vigencia-2025/" class="elementor-sub-item">Vigencia 2025</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-27129"><a href="https://prosperidadsocial.gov.co/transparencia/control/vigencia-2024/" class="elementor-sub-item">Vigencia 2024</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-22443"><a href="https://prosperidadsocial.gov.co/transparencia/control/vigencia-2023/" class="elementor-sub-item">Vigencia 2023</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3546"><a href="https://prosperidadsocial.gov.co/transparencia/control/vigencias-anteriores/" class="elementor-sub-item">Vigencias Anteriores</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5643"><a href="https://prosperidadsocial.gov.co/transparencia/control/entes-de-control-y-vigilancia/" class="elementor-sub-item">Entes de Control y Vigilancia</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5347"><a href="https://prosperidadsocial.gov.co/transparencia/control/control-interno-disciplinario/" class="elementor-sub-item">Control Interno Disciplinario</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3580"><a href="https://prosperidadsocial.gov.co/transparencia/tramites-y-servicios/" class="elementor-sub-item">Trámites y Servicios</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3584"><a href="https://prosperidadsocial.gov.co/transparencia/instrumentos-de-gestion-de-informacion-publica/" class="elementor-sub-item">Instrumentos de Gestión de Información Pública</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3705"><a href="https://prosperidadsocial.gov.co/eventos/" class="elementor-sub-item">Calendario de Eventos</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-39353"><a href="https://dpsco.sharepoint.com/:f:/s/CentroDocumentacionPSF/EvZHnP_lEmRNo2yMDoXewgYB-GG_LCvh-zdW6PDpPlQDLA" class="elementor-sub-item">Informes PQRSDF</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-40856"><a href="https://prosperidadsocial.gov.co/informacion-tributaria-en-entes-territoriales/" class="elementor-sub-item">Información tributaria en Entes Territoriales</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3554"><a href="https://prosperidadsocial.gov.co/atencion-al-ciudadano/" class="elementor-item">Atención y Servicio a la Ciudadanía</a>
+<ul class="sub-menu elementor-nav-menu--dropdown">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25257"><a href="https://prosperidadsocial.gov.co/atencion-al-ciudadano/" class="elementor-sub-item">Atención y Servicio a la Ciudadanía</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-27636"><a href="https://delta.prosperidadsocial.gov.co/TMS.Solution.SGPDPS/proxy/PQRAnonima" class="elementor-sub-item">Radica aquí las PQRSDF</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11563"><a href="https://prosperidadsocial.gov.co/participa/" class="elementor-item">Participa</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3627"><a href="https://prosperidadsocial.gov.co/la-entidad/" class="elementor-item">La Entidad</a>
+<ul class="sub-menu elementor-nav-menu--dropdown">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3628"><a href="https://prosperidadsocial.gov.co/la-entidad/mision-vision-objetivos-y-funciones/" class="elementor-sub-item">Misión, Visión, Objetivos y Funciones</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3629"><a href="https://prosperidadsocial.gov.co/la-entidad/organigrama/" class="elementor-sub-item">Organigrama</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3630"><a href="https://prosperidadsocial.gov.co/la-entidad/el-sector-de-la-inclusion-social/" class="elementor-sub-item">El Sector de la Inclusión Social</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3631"><a href="https://prosperidadsocial.gov.co/la-entidad/equipo-directivo/" class="elementor-sub-item">Equipo Directivo</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-27949"><a href="https://prosperidadsocial.gov.co/la-entidad/" class="elementor-sub-item">Subdirecciones</a>
+	<ul class="sub-menu elementor-nav-menu--dropdown">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-27950"><a href="https://prosperidadsocial.gov.co/sgsp/" class="elementor-sub-item">Subdirección de Inclusión Productiva para la Paz</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-27951"><a href="https://prosperidadsocial.gov.co/sgpp/" class="elementor-sub-item">Subdirección de Programas y Proyectos para el Desarrollo Social</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-59307"><a href="https://prosperidadsocial.gov.co/la-entidad/talento-humano/" class="elementor-sub-item">Talento Humano</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3634"><a href="https://prosperidadsocial.gov.co/la-entidad/sig-dps/" class="elementor-sub-item">Sistemas de Gestión</a>
+	<ul class="sub-menu elementor-nav-menu--dropdown">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-40262"><a href="https://prosperidadsocial.gov.co/sistema-de-gestion-ambiental-basura-cero/" class="elementor-sub-item">Sistema de Gestión Ambiental – Basura Cero</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-8347"><a href="https://prosperidadsocial.gov.co/conocimiento/" class="elementor-sub-item">Gestión del Conocimiento</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-22402"><a href="https://prosperidadsocial.gov.co/la-entidad/informacion-estadistica/" class="elementor-sub-item">Información Estadística</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3636"><a href="https://prosperidadsocial.gov.co/la-entidad/politicas-para-la-equidad/" class="elementor-sub-item">Políticas para la equidad</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3637"><a href="https://prosperidadsocial.gov.co/la-entidad/fip/" class="elementor-sub-item">Fondo de Inversión para la Paz – FIP</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5522"><a href="https://prosperidadsocial.gov.co/zona-infantil/" class="elementor-sub-item">Zona Infantil</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-19037"><a href="https://prosperidadsocial.gov.co/informacion-para-mujeres/" class="elementor-sub-item">Información para Mujeres</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3638"><a href="https://prosperidadsocial.gov.co/la-entidad/notificaciones/" class="elementor-sub-item">Notificaciones</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3640"><a href="https://prosperidadsocial.gov.co/la-entidad/sindicatos/" class="elementor-sub-item">Sindicatos</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-27948"><a href="#" class="elementor-item elementor-item-anchor">Programas</a>
+<ul class="sub-menu elementor-nav-menu--dropdown">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-59078"><a href="https://prosperidadsocial.gov.co/retorno-connacionales/" class="elementor-sub-item">Tu país te conecta</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-64451"><a href="https://prosperidadsocial.gov.co/programas/ecoovida-2/" class="elementor-sub-item">Ecoovida</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-27156"><a href="https://prosperidadsocial.gov.co/sgpp/transferencias/renta-ciudadana/" class="elementor-sub-item">Renta Ciudadana</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-27153"><a href="https://prosperidadsocial.gov.co/sgpp/transferencias/renta-joven/" class="elementor-sub-item">Renta Joven</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39970"><a href="https://prosperidadsocial.gov.co/jovenes-en-paz/" class="elementor-sub-item">Jóvenes en Paz &#8211; Componente de TMC</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-29259"><a href="https://prosperidadsocial.gov.co/programas/economia-popular-para-el-cambio/" class="elementor-sub-item">Economía popular para el cambio</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-52786"><a href="https://prosperidadsocial.gov.co/programas/economia-popular-para-el-cambio/inclusion-financiera-para-la-economia-popular/" class="elementor-sub-item">Inclusión Financiera para la Economía Popular</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-21024"><a href="https://prosperidadsocial.gov.co/iva/" class="elementor-sub-item">Devolución del IVA</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-58047"><a href="https://prosperidadsocial.gov.co/colombia-mayor/iniciocm/" class="elementor-sub-item">Colombia Mayor</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3597"><a href="https://prosperidadsocial.gov.co/sgpp/inclusion-productiva/resa/" class="elementor-sub-item">Red de Seguridad Alimentaria – ReSA</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3598"><a href="https://prosperidadsocial.gov.co/sgpp/inclusion-productiva/familias-en-su-tierra/" class="elementor-sub-item">Familias en su Tierra</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3599"><a href="https://prosperidadsocial.gov.co/sgpp/inclusion-productiva/iraca/" class="elementor-sub-item">IRACA</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-42192"><a href="https://prosperidadsocial.gov.co/direccion-de-acompanamiento-familiar-comunitario/" class="elementor-sub-item">Dirección de Acompañamiento Familiar y Comunitario</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3564"><a href="https://prosperidadsocial.gov.co/sgsp/gestion-y-articulacion-de-la-oferta-social/" class="elementor-sub-item">Gestión y Articulación de la Oferta Social​​</a>
+	<ul class="sub-menu elementor-nav-menu--dropdown">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-25590"><a href="https://prosperidadsocial.gov.co/fondo-de-pago-por-resultados-2/" class="elementor-sub-item">Fondo de Pago por Resultados</a>
+		<ul class="sub-menu elementor-nav-menu--dropdown">
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12845"><a href="https://prosperidadsocial.gov.co/sgsp/empleatesinfronteras/" class="elementor-sub-item">Empléate sin fronteras</a></li>
+			<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25604"><a href="https://prosperidadsocial.gov.co/sobre-los-bis/" class="elementor-sub-item">Sobre los BIS</a></li>
+		</ul>
+</li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12500"><a href="https://prosperidadsocial.gov.co/sgsp/gestion-y-articulacion-de-la-oferta-social/alianzas/" class="elementor-sub-item">Alianzas</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-12491"><a href="https://prosperidadsocial.gov.co/sgsp/gestion-y-articulacion-de-la-oferta-social/donaciones/" class="elementor-sub-item">Donaciones</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3596"><a href="https://prosperidadsocial.gov.co/sgsp/gestion-y-articulacion-de-la-oferta-social/empleabilidad/" class="elementor-sub-item">Empleabilidad</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-14841"><a href="https://prosperidadsocial.gov.co/sgsp/gestion-y-articulacion-de-la-oferta-social/oferta-publica/" class="elementor-sub-item">Oferta Pública</a></li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-12494"><a href="https://prosperidadsocial.gov.co/sgsp/gestion-y-articulacion-de-la-oferta-social/innovacion-social/" class="elementor-sub-item">Innovación Social</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3591"><a href="https://prosperidadsocial.gov.co/sgpp/infraestructura-social-y-habitat/" class="elementor-sub-item">Infraestructura Social y Hábitat</a>
+	<ul class="sub-menu elementor-nav-menu--dropdown">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-25264"><a href="https://prosperidadsocial.gov.co/obras-para-la-vida/" class="elementor-sub-item">Obras para la vida</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-29301"><a href="https://prosperidadsocial.gov.co/pas/" class="elementor-sub-item">PAS</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-3711"><a href="#" class="elementor-item elementor-item-anchor">Prensa</a>
+<ul class="sub-menu elementor-nav-menu--dropdown">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-3715"><a href="https://prosperidadsocial.gov.co/noticias/" class="elementor-sub-item">Noticias</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-8916"><a href="https://prosperidadsocial.gov.co/Noticias/category/comunicados-dps/" class="elementor-sub-item">Comunicados</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-42998"><a href="https://prosperidadsocial.gov.co/en-los-territorios/" class="elementor-sub-item">En los territorios</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-27149"><a href="https://prosperidadsocial.gov.co/noticias/audionoticias/" class="elementor-sub-item">AudioNoticias</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3764"><a href="https://prosperidadsocial.gov.co/comunicaciones/" class="elementor-sub-item">Oficina de Comunicaciones</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3706"><a href="https://www.flickr.com/photos/134728583@N07/albums" class="elementor-sub-item">Imágenes</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3708"><a href="https://www.youtube.com/user/DPSColombia" class="elementor-sub-item">Videos</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10190"><a href="https://prosperidadsocial.gov.co/parlante-social/" class="elementor-sub-item">Podcast &#8211; Parlante Social</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10061"><a href="http://eepurl.com/gM9p2X" class="elementor-sub-item">Suscribirse a nuestro boletín de prensa</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3709"><a href="https://soundcloud.com/prosperidadsocial" class="elementor-sub-item">Audios</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3763"><a href="https://prosperidadsocial.gov.co/comunicaciones/envivo/" class="elementor-sub-item">En Vivo</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3710"><a href="https://dpsco.sharepoint.com/:b:/s/CentroDocumentacionPSF/EVdlqvfyaPxMtgZCJw9oEzUB9HcsHSj6aXNuWqzQYpsVUQ" class="elementor-sub-item">Manual de Identidad Visual</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-3667"><a href="https://prosperidadsocial.gov.co/contratacion/" class="elementor-item">Contratación</a>
+<ul class="sub-menu elementor-nav-menu--dropdown">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-56922"><a href="https://prosperidadsocial.gov.co/contratacion/avisos-de-procesos-de-contratacion-2/" class="elementor-sub-item">Avisos de Procesos de Contratación</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3614"><a href="https://www.contratos.gov.co/consultas/resultadoListadoProcesos.jsp?entidad=102003000&#038;desdeFomulario=true#" class="elementor-sub-item elementor-item-anchor">SECOP I</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3615"><a href="https://community.secop.gov.co/Public/Tendering/ContractNoticeManagementIFrame/Index?Country=CO&#038;AuthorityVAT=900039533" class="elementor-sub-item">SECOP II</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3645"><a href="https://prosperidadsocial.gov.co/contratacion/lineamientos-y-manuales/" class="elementor-sub-item">​​​Lineamientos y Manual de Contratación</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3646"><a href="https://prosperidadsocial.gov.co/contratacion/paa/" class="elementor-sub-item">Plan Anual de ​​Adquisiciones​</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3647"><a href="https://prosperidadsocial.gov.co/contratacion/informes-de-ejecucion-de-contratos/" class="elementor-sub-item">​​​​​​​​​​​​​​​​​​​​​​​Informe de Ejecución de Contratos</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3648"><a href="https://prosperidadsocial.gov.co/contratacion/contratacion-fip/" class="elementor-sub-item">Contratación Fondo de Inversión para la Paz – FIP​​</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3649"><a href="https://prosperidadsocial.gov.co/contratacion/convocatorias/" class="elementor-sub-item">Convocatorias</a></li>
+</ul>
+</li>
+</ul></nav>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+					</div>
+		</div>
+		</div>
+		
+	<div class="site grid-container container hfeed grid-parent" id="page">
+				<div class="site-content" id="content">
+			
+	<div class="content-area grid-parent mobile-grid-100 grid-75 tablet-grid-75" id="primary">
+		<main class="site-main" id="main">
+			<div class="inside-article">
+
+	
+	<header class="entry-header" aria-label="Contenido">
+				<h1 class="entry-title" itemprop="headline">¡Vaya! Esa página no se puede encontrar.</h1>
+	</header>
+
+	
+	<div class="entry-content" itemprop="text">
+		<p>Parece que no se ha encontrado nada en esta ubicación. ¿Quieres probar una búsqueda?</p><form method="get" class="search-form" action="https://prosperidadsocial.gov.co/">
+	<label>
+		<span class="screen-reader-text">Buscar:</span>
+		<input type="search" class="search-field" placeholder="Buscar..." value="" name="s" title="Buscar:">
+	</label>
+	<input type="submit" class="search-submit" value="Buscar"></form>
+	</div>
+
+	
+</div>
+		</main>
+	</div>
+
+	<div class="widget-area sidebar is-right-sidebar grid-25 tablet-grid-25 grid-parent" id="right-sidebar">
+	<div class="inside-right-sidebar">
+		<aside id="categories-2" class="widget inner-padding widget_categories"><h2 class="widget-title">Categorías</h2>
+			<ul>
+					<li class="cat-item cat-item-1000"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/amazonas/">Amazonas</a>
+</li>
+	<li class="cat-item cat-item-920"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/amazonia/">Amazonia</a>
+</li>
+	<li class="cat-item cat-item-921"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/andina/">Andina</a>
+</li>
+	<li class="cat-item cat-item-1002"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/antioquia/">Antioquia</a>
+</li>
+	<li class="cat-item cat-item-1065"><a href="https://prosperidadsocial.gov.co/Noticias/category/app-prosperidad/">App Prosperidad</a>
+</li>
+	<li class="cat-item cat-item-1003"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/arauca/">Arauca</a>
+</li>
+	<li class="cat-item cat-item-1004"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/atlantico/">Atlántico</a>
+</li>
+	<li class="cat-item cat-item-842"><a href="https://prosperidadsocial.gov.co/Noticias/category/blindaje-electoral/">Blindaje electoral</a>
+</li>
+	<li class="cat-item cat-item-659"><a href="https://prosperidadsocial.gov.co/Noticias/category/blog-inclusion-productiva/">Blog &#8211; Hablemos de Inclusión Productiva</a>
+</li>
+	<li class="cat-item cat-item-658"><a href="https://prosperidadsocial.gov.co/Noticias/category/blog-inclusion-social/">Blog &#8211; Hablemos de Inclusión Social</a>
+</li>
+	<li class="cat-item cat-item-660"><a href="https://prosperidadsocial.gov.co/Noticias/category/blog-pobreza/">Blog &#8211; Hablemos de Pobreza</a>
+</li>
+	<li class="cat-item cat-item-1061"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/bogota/">Bogotá</a>
+</li>
+	<li class="cat-item cat-item-1005"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/bolivar/">Bolívar</a>
+</li>
+	<li class="cat-item cat-item-1006"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/boyaca/">Boyacá</a>
+</li>
+	<li class="cat-item cat-item-1007"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/caldas/">Caldas</a>
+</li>
+	<li class="cat-item cat-item-1008"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/caqueta/">Caquetá</a>
+</li>
+	<li class="cat-item cat-item-922"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/caribe/">Caribe</a>
+</li>
+	<li class="cat-item cat-item-703"><a href="https://prosperidadsocial.gov.co/Noticias/category/casa-digna-vida-digna/">Casa Digna Vida Digna</a>
+</li>
+	<li class="cat-item cat-item-1009"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/casanare/">Casanare</a>
+</li>
+	<li class="cat-item cat-item-1077"><a href="https://prosperidadsocial.gov.co/Noticias/category/catatumbo/">Catatumbo</a>
+</li>
+	<li class="cat-item cat-item-1010"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/cauca/">Cauca</a>
+</li>
+	<li class="cat-item cat-item-1011"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/cesar/">Cesar</a>
+</li>
+	<li class="cat-item cat-item-1012"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/choco/">Chocó</a>
+</li>
+	<li class="cat-item cat-item-656"><a href="https://prosperidadsocial.gov.co/Noticias/category/colombia-mayor/">Colombia Mayor</a>
+</li>
+	<li class="cat-item cat-item-2"><a href="https://prosperidadsocial.gov.co/Noticias/category/comunicados-dps/">Comunicados</a>
+</li>
+	<li class="cat-item cat-item-20"><a href="https://prosperidadsocial.gov.co/Noticias/category/superar-pobreza/cooperacion-dps/">Cooperación Internacional y donaciones</a>
+</li>
+	<li class="cat-item cat-item-918"><a href="https://prosperidadsocial.gov.co/Noticias/category/cop16/">COP16</a>
+</li>
+	<li class="cat-item cat-item-1013"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/cordoba/">Córdoba</a>
+</li>
+	<li class="cat-item cat-item-690"><a href="https://prosperidadsocial.gov.co/Noticias/category/cronicas/">Crónicas</a>
+</li>
+	<li class="cat-item cat-item-1014"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/cundinamarca/">Cundinamarca</a>
+</li>
+	<li class="cat-item cat-item-655"><a href="https://prosperidadsocial.gov.co/Noticias/category/devolucion-del-iva/">Devolución del IVA</a>
+</li>
+	<li class="cat-item cat-item-953"><a href="https://prosperidadsocial.gov.co/Noticias/category/dian/">DIAN</a>
+</li>
+	<li class="cat-item cat-item-1079"><a href="https://prosperidadsocial.gov.co/Noticias/category/dignidad-mayor/">Dignidad Mayor</a>
+</li>
+	<li class="cat-item cat-item-3"><a href="https://prosperidadsocial.gov.co/Noticias/category/direccion-prosperidad-social/">Dirección Prosperidad Social</a>
+</li>
+	<li class="cat-item cat-item-1074"><a href="https://prosperidadsocial.gov.co/Noticias/category/director-mauricio-rodriguez/">Director Mauricio Rodríguez</a>
+</li>
+	<li class="cat-item cat-item-663"><a href="https://prosperidadsocial.gov.co/Noticias/category/donaciones/">Donaciones</a>
+</li>
+	<li class="cat-item cat-item-902"><a href="https://prosperidadsocial.gov.co/Noticias/category/economia-popular-para-el-cambio/">Economía Popular para el Cambio</a>
+</li>
+	<li class="cat-item cat-item-1128"><a href="https://prosperidadsocial.gov.co/Noticias/category/economias-para-la-vida/">Economías para la vida</a>
+</li>
+	<li class="cat-item cat-item-1122"><a href="https://prosperidadsocial.gov.co/Noticias/category/ecoovida/">Ecoovida</a>
+</li>
+	<li class="cat-item cat-item-662"><a href="https://prosperidadsocial.gov.co/Noticias/category/empleabilidad/">Empleabilidad</a>
+</li>
+	<li class="cat-item cat-item-645"><a href="https://prosperidadsocial.gov.co/Noticias/category/empleate/">Empléate</a>
+</li>
+	<li class="cat-item cat-item-813"><a href="https://prosperidadsocial.gov.co/Noticias/category/empleate-sin-fronteras/">Empléate Sin Fronteras</a>
+</li>
+	<li class="cat-item cat-item-4"><a href="https://prosperidadsocial.gov.co/Noticias/category/empleo/">Empleo para la Prosperidad</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="https://prosperidadsocial.gov.co/Noticias/category/emprendimiento/">Emprendimiento Colectivo</a>
+</li>
+	<li class="cat-item cat-item-889"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/">En los territorios</a>
+</li>
+	<li class="cat-item cat-item-21"><a href="https://prosperidadsocial.gov.co/Noticias/category/superar-pobreza/unidos/">Estrategia UNIDOS</a>
+</li>
+	<li class="cat-item cat-item-22"><a href="https://prosperidadsocial.gov.co/Noticias/category/tmc/familiasenaccion/">Familias en Acción</a>
+</li>
+	<li class="cat-item cat-item-23"><a href="https://prosperidadsocial.gov.co/Noticias/category/inclusion-productiva/fest/">Familias en su Tierra</a>
+</li>
+	<li class="cat-item cat-item-1087"><a href="https://prosperidadsocial.gov.co/Noticias/category/familias-en-su-tierra/">Familias en su Tierra</a>
+</li>
+	<li class="cat-item cat-item-824"><a href="https://prosperidadsocial.gov.co/Noticias/category/feria-de-servicios/">Feria de Servicios</a>
+</li>
+	<li class="cat-item cat-item-644"><a href="https://prosperidadsocial.gov.co/Noticias/category/pago-por-resultados/">Fondo de Pago por Resultados</a>
+</li>
+	<li class="cat-item cat-item-724"><a href="https://prosperidadsocial.gov.co/Noticias/category/gestion-y-articulacion-de-la-oferta-social/">Gestión y Articulación de la Oferta Social</a>
+</li>
+	<li class="cat-item cat-item-834"><a href="https://prosperidadsocial.gov.co/Noticias/category/gobierno-con-el-pueblo/">Gobierno con el pueblo</a>
+</li>
+	<li class="cat-item cat-item-786"><a href="https://prosperidadsocial.gov.co/Noticias/category/gobierno-del-cambio/">Gobierno del Cambio</a>
+</li>
+	<li class="cat-item cat-item-1015"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/guainia/">Guainía</a>
+</li>
+	<li class="cat-item cat-item-1016"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/guaviare/">Guaviare</a>
+</li>
+	<li class="cat-item cat-item-780"><a href="https://prosperidadsocial.gov.co/Noticias/category/hambre-cero/">Hambre Cero</a>
+</li>
+	<li class="cat-item cat-item-1148"><a href="https://prosperidadsocial.gov.co/Noticias/category/home/">Home</a>
+</li>
+	<li class="cat-item cat-item-1017"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/huila/">Huila</a>
+</li>
+	<li class="cat-item cat-item-816"><a href="https://prosperidadsocial.gov.co/Noticias/category/inauguraton/">Inauguratón</a>
+</li>
+	<li class="cat-item cat-item-7"><a href="https://prosperidadsocial.gov.co/Noticias/category/inclusion-productiva/">Inclusión Productiva</a>
+</li>
+	<li class="cat-item cat-item-8"><a href="https://prosperidadsocial.gov.co/Noticias/category/infraestructura/">Infraestructura Social y Hábitat</a>
+</li>
+	<li class="cat-item cat-item-24"><a href="https://prosperidadsocial.gov.co/Noticias/category/superar-pobreza/%e2%80%8binnovacion-social/">​Innovación Social</a>
+</li>
+	<li class="cat-item cat-item-9"><a href="https://prosperidadsocial.gov.co/Noticias/category/inversion-social-privada/">Inversión Social Privada</a>
+</li>
+	<li class="cat-item cat-item-10"><a href="https://prosperidadsocial.gov.co/Noticias/category/inclusion-productiva/iraca/">IRACA</a>
+</li>
+	<li class="cat-item cat-item-25"><a href="https://prosperidadsocial.gov.co/Noticias/category/tmc/jovenes/">Jóvenes en Acción</a>
+</li>
+	<li class="cat-item cat-item-1131"><a href="https://prosperidadsocial.gov.co/Noticias/category/jovenes-en-paz/">Jóvenes en Paz</a>
+</li>
+	<li class="cat-item cat-item-732"><a href="https://prosperidadsocial.gov.co/Noticias/category/jovenes-transformadores/">Jóvenes Transformadores</a>
+</li>
+	<li class="cat-item cat-item-11"><a href="https://prosperidadsocial.gov.co/Noticias/category/juridica/">Jurídica</a>
+</li>
+	<li class="cat-item cat-item-1018"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/la-guajira/">La Guajira</a>
+</li>
+	<li class="cat-item cat-item-1019"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/magdalena/">Magdalena</a>
+</li>
+	<li class="cat-item cat-item-1091"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/magdalena-medio/">Magdalena Medio</a>
+</li>
+	<li class="cat-item cat-item-709"><a href="https://prosperidadsocial.gov.co/Noticias/category/manos-que-alimentan/">Manos que Alimentan</a>
+</li>
+	<li class="cat-item cat-item-1024"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/meta/">Meta</a>
+</li>
+	<li class="cat-item cat-item-12"><a href="https://prosperidadsocial.gov.co/Noticias/category/inclusion-productiva/minegocio/">Mi Negocio</a>
+</li>
+	<li class="cat-item cat-item-849"><a href="https://prosperidadsocial.gov.co/Noticias/category/mision-colombia/">Misión Colombia</a>
+</li>
+	<li class="cat-item cat-item-868"><a href="https://prosperidadsocial.gov.co/Noticias/category/mision-la-guajira/">Misión La Guajira</a>
+</li>
+	<li class="cat-item cat-item-1025"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/narino/">Nariño</a>
+</li>
+	<li class="cat-item cat-item-1026"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/norte-de-santander/">Norte de Santander</a>
+</li>
+	<li class="cat-item cat-item-825"><a href="https://prosperidadsocial.gov.co/Noticias/category/obras-para-la-vida/">Obras para la Vida</a>
+</li>
+	<li class="cat-item cat-item-13"><a href="https://prosperidadsocial.gov.co/Noticias/category/oferta-publica/">Oferta Pública</a>
+</li>
+	<li class="cat-item cat-item-14"><a href="https://prosperidadsocial.gov.co/Noticias/category/oferta-social/">Oferta Social​​</a>
+</li>
+	<li class="cat-item cat-item-923"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/orinoquia/">Orinoquia</a>
+</li>
+	<li class="cat-item cat-item-928"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/pacifica/">Pacífica</a>
+</li>
+	<li class="cat-item cat-item-894"><a href="https://prosperidadsocial.gov.co/Noticias/category/pas/">PAS</a>
+</li>
+	<li class="cat-item cat-item-1056"><a href="https://prosperidadsocial.gov.co/Noticias/category/pilar-solidario/">Pilar Solidario</a>
+</li>
+	<li class="cat-item cat-item-817"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-los-territorios/">Prosperidad en los Territorios</a>
+</li>
+	<li class="cat-item cat-item-678"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-social/">Prosperidad Social</a>
+</li>
+	<li class="cat-item cat-item-1027"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/putumayo/">Putumayo</a>
+</li>
+	<li class="cat-item cat-item-1028"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/quindio/">Quindío</a>
+</li>
+	<li class="cat-item cat-item-934"><a href="https://prosperidadsocial.gov.co/Noticias/category/reforma-pensional/">Reforma Pensional</a>
+</li>
+	<li class="cat-item cat-item-823"><a href="https://prosperidadsocial.gov.co/Noticias/category/inauguraton/regionales/">Regionales</a>
+</li>
+	<li class="cat-item cat-item-776"><a href="https://prosperidadsocial.gov.co/Noticias/category/regiones/">Regiones</a>
+</li>
+	<li class="cat-item cat-item-1086"><a href="https://prosperidadsocial.gov.co/Noticias/category/rendicion-de-cuentas/">Rendición de cuentas</a>
+</li>
+	<li class="cat-item cat-item-1085"><a href="https://prosperidadsocial.gov.co/Noticias/category/renta-basica-solidaria/">Renta Básica Solidaria</a>
+</li>
+	<li class="cat-item cat-item-789"><a href="https://prosperidadsocial.gov.co/Noticias/category/renta-ciudadana/">Renta ciudadana</a>
+</li>
+	<li class="cat-item cat-item-864"><a href="https://prosperidadsocial.gov.co/Noticias/category/renta-joven/">Renta Joven</a>
+</li>
+	<li class="cat-item cat-item-833"><a href="https://prosperidadsocial.gov.co/Noticias/category/renta-wayuu/">Renta wayuu</a>
+</li>
+	<li class="cat-item cat-item-15"><a href="https://prosperidadsocial.gov.co/Noticias/category/inclusion-productiva/resa/">ReSA</a>
+</li>
+	<li class="cat-item cat-item-1029"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/risaralda/">Risaralda</a>
+</li>
+	<li class="cat-item cat-item-850"><a href="https://prosperidadsocial.gov.co/Noticias/category/ruta-por-la-prosperidad/">Ruta por la Prosperidad</a>
+</li>
+	<li class="cat-item cat-item-1020"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/san-andres/">San Andrés, Providencia y Santa Catalina</a>
+</li>
+	<li class="cat-item cat-item-1030"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/santander/">Santander</a>
+</li>
+	<li class="cat-item cat-item-1084"><a href="https://prosperidadsocial.gov.co/Noticias/category/seguridad-alimentaria/">seguridad alimentaria</a>
+</li>
+	<li class="cat-item cat-item-668"><a href="https://prosperidadsocial.gov.co/Noticias/category/semana-de-la-inclusion-por-la-equidad/">Semana de la Inclusión por la Equidad</a>
+</li>
+	<li class="cat-item cat-item-1"><a href="https://prosperidadsocial.gov.co/Noticias/category/sin-categoria/">Sin categoría</a>
+</li>
+	<li class="cat-item cat-item-682"><a href="https://prosperidadsocial.gov.co/Noticias/category/sisben-iv/">Sisbén IV</a>
+</li>
+	<li class="cat-item cat-item-1023"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/sucre/">Sucre</a>
+</li>
+	<li class="cat-item cat-item-16"><a href="https://prosperidadsocial.gov.co/Noticias/category/superar-pobreza/">Superación de la Pobreza</a>
+</li>
+	<li class="cat-item cat-item-733"><a href="https://prosperidadsocial.gov.co/Noticias/category/tiendas-para-la-gente/">Tiendas para la gente</a>
+</li>
+	<li class="cat-item cat-item-1022"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/tolima/">Tolima</a>
+</li>
+	<li class="cat-item cat-item-17"><a href="https://prosperidadsocial.gov.co/Noticias/category/tmc/">Transferencias Monetarias Condicionadas</a>
+</li>
+	<li class="cat-item cat-item-739"><a href="https://prosperidadsocial.gov.co/Noticias/category/transferencias-monetarias-no-condicionadas/">Transferencias Monetarias No Condicionadas</a>
+</li>
+	<li class="cat-item cat-item-18"><a href="https://prosperidadsocial.gov.co/Noticias/category/transparencia/">Transparencia</a>
+</li>
+	<li class="cat-item cat-item-1092"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/uraba/">Urabá</a>
+</li>
+	<li class="cat-item cat-item-1031"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/valle-del-cauca/">Valle del Cauca</a>
+</li>
+	<li class="cat-item cat-item-1021"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/vaupes/">Vaupés</a>
+</li>
+	<li class="cat-item cat-item-1032"><a href="https://prosperidadsocial.gov.co/Noticias/category/prosperidad-en-las-regiones/vichada/">Vichada</a>
+</li>
+	<li class="cat-item cat-item-1059"><a href="https://prosperidadsocial.gov.co/Noticias/category/voces-del-cambio/">Voces del cambio</a>
+</li>
+			</ul>
+
+			</aside><aside id="tag_cloud-2" class="widget inner-padding widget_tag_cloud"><h2 class="widget-title">Etiquetas</h2><div class="tagcloud"><a href="https://prosperidadsocial.gov.co/Noticias/tag/afrodescendientes/" class="tag-cloud-link tag-link-28 tag-link-position-1" style="font-size: 8pt;" aria-label="Afrodescendientes (13 elementos)">Afrodescendientes</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/antioquia/" class="tag-cloud-link tag-link-32 tag-link-position-2" style="font-size: 12.158415841584pt;" aria-label="Antioquia (27 elementos)">Antioquia</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/atlantico/" class="tag-cloud-link tag-link-36 tag-link-position-3" style="font-size: 10.079207920792pt;" aria-label="Atlántico (19 elementos)">Atlántico</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/bogota/" class="tag-cloud-link tag-link-651 tag-link-position-4" style="font-size: 8pt;" aria-label="Bogotá (13 elementos)">Bogotá</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/bolivar/" class="tag-cloud-link tag-link-44 tag-link-position-5" style="font-size: 12.29702970297pt;" aria-label="Bolívar (28 elementos)">Bolívar</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/caldas/" class="tag-cloud-link tag-link-49 tag-link-position-6" style="font-size: 10.633663366337pt;" aria-label="Caldas (21 elementos)">Caldas</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/cali/" class="tag-cloud-link tag-link-50 tag-link-position-7" style="font-size: 11.465346534653pt;" aria-label="Cali (24 elementos)">Cali</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/cauca/" class="tag-cloud-link tag-link-54 tag-link-position-8" style="font-size: 10.910891089109pt;" aria-label="Cauca (22 elementos)">Cauca</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/cesar/" class="tag-cloud-link tag-link-55 tag-link-position-9" style="font-size: 10.079207920792pt;" aria-label="Cesar (19 elementos)">Cesar</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/choco/" class="tag-cloud-link tag-link-56 tag-link-position-10" style="font-size: 13.128712871287pt;" aria-label="Chocó (32 elementos)">Chocó</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/colombia-mayor/" class="tag-cloud-link tag-link-723 tag-link-position-11" style="font-size: 14.792079207921pt;" aria-label="Colombia Mayor (43 elementos)">Colombia Mayor</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/comunidades-indigenas/" class="tag-cloud-link tag-link-173 tag-link-position-12" style="font-size: 10.910891089109pt;" aria-label="Comunidades Indígenas (22 elementos)">Comunidades Indígenas</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/cundinamarca/" class="tag-cloud-link tag-link-63 tag-link-position-13" style="font-size: 11.60396039604pt;" aria-label="Cundinamarca (25 elementos)">Cundinamarca</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/cordoba/" class="tag-cloud-link tag-link-61 tag-link-position-14" style="font-size: 13.267326732673pt;" aria-label="Córdoba (33 elementos)">Córdoba</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/dian/" class="tag-cloud-link tag-link-65 tag-link-position-15" style="font-size: 13.267326732673pt;" aria-label="DIAN (33 elementos)">DIAN</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/donaciones/" class="tag-cloud-link tag-link-67 tag-link-position-16" style="font-size: 11.881188118812pt;" aria-label="Donaciones (26 elementos)">Donaciones</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/emprendimientos/" class="tag-cloud-link tag-link-69 tag-link-position-17" style="font-size: 10.079207920792pt;" aria-label="Emprendimientos (19 elementos)">Emprendimientos</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/familias-en-accion/" class="tag-cloud-link tag-link-74 tag-link-position-18" style="font-size: 8pt;" aria-label="Familias en Acción (13 elementos)">Familias en Acción</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/inclusion-productiva/" class="tag-cloud-link tag-link-90 tag-link-position-19" style="font-size: 12.29702970297pt;" aria-label="Inclusión Productiva (28 elementos)">Inclusión Productiva</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/indigenas/" class="tag-cloud-link tag-link-92 tag-link-position-20" style="font-size: 8.4158415841584pt;" aria-label="Indígenas (14 elementos)">Indígenas</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/infraestructura-social/" class="tag-cloud-link tag-link-93 tag-link-position-21" style="font-size: 14.653465346535pt;" aria-label="Infraestructura Social (42 elementos)">Infraestructura Social</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/jovenes-en-accion/" class="tag-cloud-link tag-link-99 tag-link-position-22" style="font-size: 10.633663366337pt;" aria-label="Jóvenes en Acción (21 elementos)">Jóvenes en Acción</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/la-guajira/" class="tag-cloud-link tag-link-100 tag-link-position-23" style="font-size: 11.465346534653pt;" aria-label="La Guajira (24 elementos)">La Guajira</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/laura-sarabia/" class="tag-cloud-link tag-link-837 tag-link-position-24" style="font-size: 10.356435643564pt;" aria-label="Laura Sarabia (20 elementos)">Laura Sarabia</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/magdalena/" class="tag-cloud-link tag-link-103 tag-link-position-25" style="font-size: 12.574257425743pt;" aria-label="Magdalena (29 elementos)">Magdalena</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/mauricio-rodriguez-amaya/" class="tag-cloud-link tag-link-1113 tag-link-position-26" style="font-size: 22pt;" aria-label="mauricio rodríguez amaya (142 elementos)">mauricio rodríguez amaya</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/mejoramiento-de-vivienda/" class="tag-cloud-link tag-link-106 tag-link-position-27" style="font-size: 8pt;" aria-label="Mejoramiento de Vivienda (13 elementos)">Mejoramiento de Vivienda</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/mujer/" class="tag-cloud-link tag-link-756 tag-link-position-28" style="font-size: 8.4158415841584pt;" aria-label="Mujer (14 elementos)">Mujer</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/narino/" class="tag-cloud-link tag-link-111 tag-link-position-29" style="font-size: 13.683168316832pt;" aria-label="Nariño (35 elementos)">Nariño</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/norte-de-santander/" class="tag-cloud-link tag-link-115 tag-link-position-30" style="font-size: 10.079207920792pt;" aria-label="Norte de Santander (19 elementos)">Norte de Santander</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/no-se-deje-enganar/" class="tag-cloud-link tag-link-114 tag-link-position-31" style="font-size: 8pt;" aria-label="No se deje engañar (13 elementos)">No se deje engañar</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/obras/" class="tag-cloud-link tag-link-116 tag-link-position-32" style="font-size: 14.514851485149pt;" aria-label="Obras (41 elementos)">Obras</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/pagos/" class="tag-cloud-link tag-link-702 tag-link-position-33" style="font-size: 14.792079207921pt;" aria-label="Pagos (43 elementos)">Pagos</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/prosperidad-social/" class="tag-cloud-link tag-link-746 tag-link-position-34" style="font-size: 10.910891089109pt;" aria-label="Prosperidad Social (22 elementos)">Prosperidad Social</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/renta-ciudadana/" class="tag-cloud-link tag-link-794 tag-link-position-35" style="font-size: 11.881188118812pt;" aria-label="Renta Ciudadana (26 elementos)">Renta Ciudadana</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/santa-marta/" class="tag-cloud-link tag-link-140 tag-link-position-36" style="font-size: 8.6930693069307pt;" aria-label="Santa Marta (15 elementos)">Santa Marta</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/santander/" class="tag-cloud-link tag-link-141 tag-link-position-37" style="font-size: 10.910891089109pt;" aria-label="Santander (22 elementos)">Santander</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/sucre/" class="tag-cloud-link tag-link-146 tag-link-position-38" style="font-size: 9.8019801980198pt;" aria-label="Sucre (18 elementos)">Sucre</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/superacion-de-la-pobreza/" class="tag-cloud-link tag-link-147 tag-link-position-39" style="font-size: 10.356435643564pt;" aria-label="Superación de la Pobreza (20 elementos)">Superación de la Pobreza</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/tolima/" class="tag-cloud-link tag-link-151 tag-link-position-40" style="font-size: 10.079207920792pt;" aria-label="Tolima (19 elementos)">Tolima</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/transferencias-monetarias/" class="tag-cloud-link tag-link-681 tag-link-position-41" style="font-size: 9.1089108910891pt;" aria-label="Transferencias monetarias (16 elementos)">Transferencias monetarias</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/transferencias-monetarias-condicionadas/" class="tag-cloud-link tag-link-152 tag-link-position-42" style="font-size: 14.653465346535pt;" aria-label="Transferencias Monetarias Condicionadas (42 elementos)">Transferencias Monetarias Condicionadas</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/valle-del-cauca/" class="tag-cloud-link tag-link-156 tag-link-position-43" style="font-size: 14.514851485149pt;" aria-label="Valle del Cauca (41 elementos)">Valle del Cauca</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/victimas/" class="tag-cloud-link tag-link-160 tag-link-position-44" style="font-size: 11.465346534653pt;" aria-label="Víctimas (24 elementos)">Víctimas</a>
+<a href="https://prosperidadsocial.gov.co/Noticias/tag/victimas-del-conflicto/" class="tag-cloud-link tag-link-1040 tag-link-position-45" style="font-size: 12.712871287129pt;" aria-label="víctimas del conflicto (30 elementos)">víctimas del conflicto</a></div>
+</aside><aside id="calendar-2" class="widget inner-padding widget_calendar"><div id="calendar_wrap" class="calendar_wrap"><table id="wp-calendar" class="wp-calendar-table">
+	<caption>julio 2026</caption>
+	<thead>
+	<tr>
+		<th scope="col" aria-label="lunes">L</th>
+		<th scope="col" aria-label="martes">M</th>
+		<th scope="col" aria-label="miércoles">X</th>
+		<th scope="col" aria-label="jueves">J</th>
+		<th scope="col" aria-label="viernes">V</th>
+		<th scope="col" aria-label="sábado">S</th>
+		<th scope="col" aria-label="domingo">D</th>
+	</tr>
+	</thead>
+	<tbody>
+	<tr>
+		<td colspan="2" class="pad">&nbsp;</td><td>1</td><td><a href="https://prosperidadsocial.gov.co/Noticias/2026/07/02/" aria-label="Entradas publicadas el 2 July, 2026">2</a></td><td><a href="https://prosperidadsocial.gov.co/Noticias/2026/07/03/" aria-label="Entradas publicadas el 3 July, 2026">3</a></td><td>4</td><td><a href="https://prosperidadsocial.gov.co/Noticias/2026/07/05/" aria-label="Entradas publicadas el 5 July, 2026">5</a></td>
+	</tr>
+	<tr>
+		<td><a href="https://prosperidadsocial.gov.co/Noticias/2026/07/06/" aria-label="Entradas publicadas el 6 July, 2026">6</a></td><td>7</td><td><a href="https://prosperidadsocial.gov.co/Noticias/2026/07/08/" aria-label="Entradas publicadas el 8 July, 2026">8</a></td><td>9</td><td>10</td><td id="today">11</td><td>12</td>
+	</tr>
+	<tr>
+		<td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td>
+	</tr>
+	<tr>
+		<td>20</td><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td>
+	</tr>
+	<tr>
+		<td>27</td><td>28</td><td>29</td><td>30</td><td>31</td>
+		<td class="pad" colspan="2">&nbsp;</td>
+	</tr>
+	</tbody>
+	</table><nav aria-label="Meses anteriores y posteriores" class="wp-calendar-nav">
+		<span class="wp-calendar-nav-prev"><a href="https://prosperidadsocial.gov.co/Noticias/2026/06/">&laquo; Jun</a></span>
+		<span class="pad">&nbsp;</span>
+		<span class="wp-calendar-nav-next">&nbsp;</span>
+	</nav></div></aside>	</div>
+</div>
+
+	</div>
+</div>
+
+
+<div class="site-footer">
+			<div data-elementor-type="footer" data-elementor-id="3787" class="elementor elementor-3787 elementor-location-footer" data-elementor-settings="[]">
+		<div class="elementor-inner">
+			<div class="elementor-section-wrap">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-3818a77 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="3818a77" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-4baa431" data-id="4baa431" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-6424562 elementor-widget elementor-widget-html" data-id="6424562" data-element_type="widget" data-widget_type="html.default">
+				<div class="elementor-widget-container">
+			<script>
+function divAuto(){ 
+   document.getElementById("pqrsdf").style.display = "none";
+}
+</script>
+<div id="pqrsdf" class="btn-flotante">
+    <a href="https://delta.prosperidadsocial.gov.co/TMS.Solution.SGPDPS/proxy/PQRAnonima" alt="pqrsdf"><img src="/wp-content/uploads/2019/10/Boton-PQRSDF.png" alt="pqrsdf" width="200" height="200">
+    </a> 
+    <img style="vertical-align: top;" id="pqrsdf-cerrar" src="https://prosperidadsocial.gov.co//wp-content/uploads/2025/07/boton-x.png" alt="pqrsdf" width="30" height="30" onclick="divAuto()">
+
+<br>
+    <a href="http://rit.prosperidadsocial.gov.co/?id=433"><img  src="https://prosperidadsocial.gov.co/wp-content/uploads/2019/10/Boton-DignidadMayor.png" alt="whatsapp" width="200" height="200">
+    </a>
+</div>
+
+
+		</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-24a99a7 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="24a99a7" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0ae4372" data-id="0ae4372" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-078d785 elementor-widget elementor-widget-heading" data-id="078d785" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h1 class="elementor-heading-title elementor-size-default">Canales de Atención</h1>		</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-6459aad elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="6459aad" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-11 elementor-top-column elementor-element elementor-element-7554aef" data-id="7554aef" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-af09ba9 elementor-view-default elementor-position-top elementor-vertical-align-top elementor-widget elementor-widget-icon-box" data-id="af09ba9" data-element_type="widget" data-widget_type="icon-box.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-icon-box-wrapper">
+						<div class="elementor-icon-box-icon">
+				<span class="elementor-icon elementor-animation-" >
+				<i aria-hidden="true" class="fas fa-phone-volume"></i>				</span>
+			</div>
+						<div class="elementor-icon-box-content">
+				<h2 class="elementor-icon-box-title">
+					<span ><span data-teams="true">(+57) 601 3791088</span><br>Línea de atención desde celular</span>
+				</h2>
+							</div>
+		</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-11 elementor-top-column elementor-element elementor-element-9c8c708" data-id="9c8c708" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-3981cfa elementor-view-default elementor-position-top elementor-vertical-align-top elementor-widget elementor-widget-icon-box" data-id="3981cfa" data-element_type="widget" data-widget_type="icon-box.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-icon-box-wrapper">
+						<div class="elementor-icon-box-icon">
+				<a class="elementor-icon elementor-animation-" href="https://onx.la/Whp" target="_blank" aria-label="Whatsapp Canal de Contenido">
+				<i aria-hidden="true" class="fab fa-whatsapp"></i>				</a>
+			</div>
+						<div class="elementor-icon-box-content">
+				<div class="elementor-icon-box-title">
+					<a href="https://onx.la/Whp" target="_blank" aria-label="Whatsapp Canal de Contenido">WhatsApp</a>
+				</div>
+								<p class="elementor-icon-box-description">(+57) 318 806 7329</p>
+							</div>
+		</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-11 elementor-top-column elementor-element elementor-element-f7ec010" data-id="f7ec010" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-3cbb275 elementor-view-default elementor-position-top elementor-vertical-align-top elementor-widget elementor-widget-icon-box" data-id="3cbb275" data-element_type="widget" data-widget_type="icon-box.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-icon-box-wrapper">
+						<div class="elementor-icon-box-icon">
+				<a class="elementor-icon elementor-animation-" href="https://webrtc.inconcertcc.com/iq/dps/chatbot/index.html" target="_blank" aria-label="Chat">
+				<i aria-hidden="true" class="far fa-comments"></i>				</a>
+			</div>
+						<div class="elementor-icon-box-content">
+				<h2 class="elementor-icon-box-title">
+					<a href="https://webrtc.inconcertcc.com/iq/dps/chatbot/index.html" target="_blank" aria-label="Chat">Chat</a>
+				</h2>
+							</div>
+		</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-11 elementor-top-column elementor-element elementor-element-28b5db6" data-id="28b5db6" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-f738e54 elementor-view-default elementor-position-top elementor-vertical-align-top elementor-widget elementor-widget-icon-box" data-id="f738e54" data-element_type="widget" data-widget_type="icon-box.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-icon-box-wrapper">
+						<div class="elementor-icon-box-icon">
+				<a class="elementor-icon elementor-animation-" href="https://whatsapp.com/channel/0029VadvoysKbYMRucQ3Ql0I" target="_blank" aria-label="Whatsapp Canal de Contenido">
+				<i aria-hidden="true" class="fab fa-whatsapp"></i>				</a>
+			</div>
+						<div class="elementor-icon-box-content">
+				<div class="elementor-icon-box-title">
+					<a href="https://whatsapp.com/channel/0029VadvoysKbYMRucQ3Ql0I" target="_blank" aria-label="Whatsapp Canal de Contenido">WhatsApp</a>
+				</div>
+								<p class="elementor-icon-box-description">Canal de Contenido</p>
+							</div>
+		</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-11 elementor-top-column elementor-element elementor-element-b442293" data-id="b442293" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-e41e2f9 elementor-view-default elementor-position-top elementor-vertical-align-top elementor-widget elementor-widget-icon-box" data-id="e41e2f9" data-element_type="widget" data-widget_type="icon-box.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-icon-box-wrapper">
+						<div class="elementor-icon-box-icon">
+				<a class="elementor-icon elementor-animation-" href="https://iq-dps-webcallback.inconcert.cloud/" target="_blank" aria-label="Whatsapp Canal de Contenido">
+				<i aria-hidden="true" class="fab fa-whatsapp"></i>				</a>
+			</div>
+						<div class="elementor-icon-box-content">
+				<div class="elementor-icon-box-title">
+					<a href="https://iq-dps-webcallback.inconcert.cloud/" target="_blank" aria-label="Whatsapp Canal de Contenido">Web CallBack</a>
+				</div>
+								<p class="elementor-icon-box-description">Devolución de llamada</p>
+							</div>
+		</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-11 elementor-top-column elementor-element elementor-element-622916e" data-id="622916e" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-663049c elementor-view-default elementor-position-top elementor-vertical-align-top elementor-widget elementor-widget-icon-box" data-id="663049c" data-element_type="widget" data-widget_type="icon-box.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-icon-box-wrapper">
+						<div class="elementor-icon-box-icon">
+				<a class="elementor-icon elementor-animation-" href="https://webrtc.inconcertcc.com/iq/dps/videocall/index.html" target="_blank" aria-label="Videollamada">
+				<i aria-hidden="true" class="fas fa-video"></i>				</a>
+			</div>
+						<div class="elementor-icon-box-content">
+				<h2 class="elementor-icon-box-title">
+					<a href="https://webrtc.inconcertcc.com/iq/dps/videocall/index.html" target="_blank" aria-label="Videollamada">Videollamada</a>
+				</h2>
+							</div>
+		</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-11 elementor-top-column elementor-element elementor-element-363b953" data-id="363b953" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-4cffd66 elementor-view-default elementor-position-top elementor-vertical-align-top elementor-widget elementor-widget-icon-box" data-id="4cffd66" data-element_type="widget" data-widget_type="icon-box.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-icon-box-wrapper">
+						<div class="elementor-icon-box-icon">
+				<a class="elementor-icon elementor-animation-" href="https://chat1-cls24-aws.i6.inconcert.cloud/inconcert/apps/webdesigner/Form_Videosenas?token=A39A8B31D7E10148A7B8A5C88B50E8BF" target="_blank" aria-label="Videollamada">
+				<i aria-hidden="true" class="fas fa-american-sign-language-interpreting"></i>				</a>
+			</div>
+						<div class="elementor-icon-box-content">
+				<div class="elementor-icon-box-title">
+					<a href="https://chat1-cls24-aws.i6.inconcert.cloud/inconcert/apps/webdesigner/Form_Videosenas?token=A39A8B31D7E10148A7B8A5C88B50E8BF" target="_blank" aria-label="Videollamada">Atención en</a>
+				</div>
+								<p class="elementor-icon-box-description">
+Lengua de señas colombiana</p>
+							</div>
+		</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-11 elementor-top-column elementor-element elementor-element-35ec6a4" data-id="35ec6a4" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-9e0890c elementor-view-default elementor-position-top elementor-vertical-align-top elementor-widget elementor-widget-icon-box" data-id="9e0890c" data-element_type="widget" data-widget_type="icon-box.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-icon-box-wrapper">
+						<div class="elementor-icon-box-icon">
+				<span class="elementor-icon elementor-animation-" >
+				<i aria-hidden="true" class="fas fa-phone-alt"></i>				</span>
+			</div>
+						<div class="elementor-icon-box-content">
+				<div class="elementor-icon-box-title">
+					<span >01-8000-95-1100</span>
+				</div>
+								<p class="elementor-icon-box-description">Línea Gratuita Nacional desde teléfono fijo</p>
+							</div>
+		</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-11 elementor-top-column elementor-element elementor-element-3e5e28c" data-id="3e5e28c" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-2444c06 elementor-view-default elementor-position-top elementor-vertical-align-top elementor-widget elementor-widget-icon-box" data-id="2444c06" data-element_type="widget" data-widget_type="icon-box.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-icon-box-wrapper">
+						<div class="elementor-icon-box-icon">
+				<span class="elementor-icon elementor-animation-" >
+				<i aria-hidden="true" class="fas fa-sms"></i>				</span>
+			</div>
+						<div class="elementor-icon-box-content">
+				<h2 class="elementor-icon-box-title">
+					<span >Mensaje de texto <br><br>85594
+</span>
+				</h2>
+							</div>
+		</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-f50d05c elementor-section-full_width elementor-section-height-min-height elementor-section-height-default elementor-section-items-middle" data-id="f50d05c" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-0f91cb1" data-id="0f91cb1" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-d18db25 elementor-widget elementor-widget-text-editor" data-id="d18db25" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-text-editor elementor-clearfix"><p style="text-align: center;"><strong><span style="font-size: 8pt; color: #54595f;">Líneas anticorrupción: (+57) 601 379 1088 (desde celular) y 01-8000-95-1100 (desde fijo, gratuita nacional)</span></strong></p></div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-4ea5396 elementor-widget elementor-widget-divider" data-id="4ea5396" data-element_type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-afd1bc4 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="afd1bc4" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-31185a9" data-id="31185a9" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-f779216 elementor-widget elementor-widget-image" data-id="f779216" data-element_type="widget" title="Prosperidad Social" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image">
+										<img width="2048" height="1080" src="/wp-content/uploads/2019/10/LOGO-PROSPERIDAD-SOCIAL-NEGRO-min-2048x1080.png" class="attachment-2048x2048 size-2048x2048" alt="LOGO-PROSPERIDAD-SOCIAL-NEGRO" decoding="async" loading="lazy" srcset="/wp-content/uploads/2019/10/LOGO-PROSPERIDAD-SOCIAL-NEGRO-min-2048x1080.png 2048w, /wp-content/uploads/2019/10/LOGO-PROSPERIDAD-SOCIAL-NEGRO-min-300x158.png 300w, /wp-content/uploads/2019/10/LOGO-PROSPERIDAD-SOCIAL-NEGRO-min-1024x540.png 1024w, /wp-content/uploads/2019/10/LOGO-PROSPERIDAD-SOCIAL-NEGRO-min-768x405.png 768w, /wp-content/uploads/2019/10/LOGO-PROSPERIDAD-SOCIAL-NEGRO-min-1536x810.png 1536w" sizes="auto, (max-width: 2048px) 100vw, 2048px" />											</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-7c4d444 elementor-widget elementor-widget-heading" data-id="7c4d444" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h1 class="elementor-heading-title elementor-size-default">Redes Sociales</h1>		</div>
+				</div>
+				<div class="elementor-element elementor-element-0be25de elementor-shape-rounded elementor-grid-0 elementor-widget elementor-widget-social-icons" data-id="0be25de" data-element_type="widget" data-widget_type="social-icons.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-social-icons-wrapper elementor-grid">
+							<div class="elementor-grid-item">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-facebook elementor-repeater-item-ce14270" href="https://www.facebook.com/Prosperidad.Social" target="_blank" title="Facebook Prosperidad Social">
+						<span class="elementor-screen-only">Facebook</span>
+						<i class="fab fa-facebook"></i>					</a>
+				</div>
+							<div class="elementor-grid-item">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-repeater-item-644dbd6" href="https://www.instagram.com/prosperidadcol/" target="_blank">
+						<span class="elementor-screen-only">Instagram</span>
+						<i class="fab fa-instagram"></i>					</a>
+				</div>
+							<div class="elementor-grid-item">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-Logo X elementor-repeater-item-327769e" href="https://twitter.com/ProsperidadCol" target="_blank">
+						<span class="elementor-screen-only">Logo X</span>
+						<svg xmlns="http://www.w3.org/2000/svg" id="Capa_1" data-name="Capa 1" viewBox="0 0 150 150"><defs><style>
+      .cls-1 {
+        fill: #565a5f;
+      }
+    </style></defs><g id="IK3pj6.tif"><g><path class="cls-1" d="M122.73,1.29l5.09,1.11c9.55,2.75,17.13,10.4,19.83,19.95l1.05,4.91v95.47c-1.64,13.92-12.95,25.03-27.01,25.98H27.85c-14.02-1.23-25.34-12.54-26.56-26.57V27.85C2.22,14.46,13.83,2.43,27.26,1.29h95.47ZM56.98,31.94h-26.68l34.85,47.18-32.74,38.93h10.88c8.58-9.84,16.7-20.1,25.27-29.95.34-.39,1.55-1.87,1.87-1.87,7.65,10.68,15.77,21.05,23.28,31.83h25.97l-36.26-49.96,30.42-36.15h-10.88l-23.86,28.32c-.24.2-.55.74-.91.68-.33-.05-3.57-4.6-4.08-5.29-5.81-7.82-11.49-15.76-17.12-23.71Z"></path><path class="cls-1" d="M107.76,111.73h-11.47c-17.25-23.83-34.9-47.39-52.37-71.06l-1.91-2.88h11.82c17.4,24.11,35.47,47.78,52.72,72,.42.58.99,1.28,1.21,1.95Z"></path></g></g></svg>					</a>
+				</div>
+							<div class="elementor-grid-item">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon- elementor-repeater-item-31160f3" href="https://www.tiktok.com/@prosperidadcol" target="_blank" title="TikTok Prosperidad Social" aria-label="TikTok de Prosperidad Social">
+						<span class="elementor-screen-only"></span>
+						<svg xmlns="http://www.w3.org/2000/svg" width="512px" height="512px" viewBox="0 0 512 512" id="icons"><path d="M412.19,118.66a109.27,109.27,0,0,1-9.45-5.5,132.87,132.87,0,0,1-24.27-20.62c-18.1-20.71-24.86-41.72-27.35-56.43h.1C349.14,23.9,350,16,350.13,16H267.69V334.78c0,4.28,0,8.51-.18,12.69,0,.52-.05,1-.08,1.56,0,.23,0,.47-.05.71,0,.06,0,.12,0,.18a70,70,0,0,1-35.22,55.56,68.8,68.8,0,0,1-34.11,9c-38.41,0-69.54-31.32-69.54-70s31.13-70,69.54-70a68.9,68.9,0,0,1,21.41,3.39l.1-83.94a153.14,153.14,0,0,0-118,34.52,161.79,161.79,0,0,0-35.3,43.53c-3.48,6-16.61,30.11-18.2,69.24-1,22.21,5.67,45.22,8.85,54.73v.2c2,5.6,9.75,24.71,22.38,40.82A167.53,167.53,0,0,0,115,470.66v-.2l.2.2C155.11,497.78,199.36,496,199.36,496c7.66-.31,33.32,0,62.46-13.81,32.32-15.31,50.72-38.12,50.72-38.12a158.46,158.46,0,0,0,27.64-45.93c7.46-19.61,9.95-43.13,9.95-52.53V176.49c1,.6,14.32,9.41,14.32,9.41s19.19,12.3,49.13,20.31c21.48,5.7,50.42,6.9,50.42,6.9V131.27C453.86,132.37,433.27,129.17,412.19,118.66Z"></path></svg>					</a>
+				</div>
+					</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-72d3ca8 elementor-shape-circle elementor-grid-0 elementor-widget elementor-widget-social-icons" data-id="72d3ca8" data-element_type="widget" data-widget_type="social-icons.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-social-icons-wrapper elementor-grid">
+							<div class="elementor-grid-item">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-repeater-item-ce14270" href="https://www.youtube.com/c/ProsperidadSocial_Col" target="_blank">
+						<span class="elementor-screen-only">Youtube</span>
+						<i class="fab fa-youtube"></i>					</a>
+				</div>
+							<div class="elementor-grid-item">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-linkedin elementor-repeater-item-327769e" href="https://www.linkedin.com/company/prosperidad-social-oficial/" target="_blank">
+						<span class="elementor-screen-only">Linkedin</span>
+						<i class="fab fa-linkedin"></i>					</a>
+				</div>
+							<div class="elementor-grid-item">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-flickr elementor-repeater-item-644dbd6" href="https://www.flickr.com/photos/134728583@N07/albums" target="_blank">
+						<span class="elementor-screen-only">Flickr</span>
+						<i class="fab fa-flickr"></i>					</a>
+				</div>
+							<div class="elementor-grid-item">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon- elementor-repeater-item-31160f3" href="https://www.threads.net/@prosperidadcol" target="_blank" title="Threads Prosperidad Social" aria-label="Threads de Prosperidad Social">
+						<span class="elementor-screen-only"></span>
+						<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48px" height="48px"><path d="M 11.5 6 C 8.4802259 6 6 8.4802259 6 11.5 L 6 14.660156 A 1.50015 1.50015 0 1 0 9 14.660156 L 9 11.5 C 9 10.101774 10.101774 9 11.5 9 L 36.5 9 C 37.898226 9 39 10.101774 39 11.5 L 39 25 A 1.50015 1.50015 0 1 0 42 25 L 42 11.5 C 42 8.4802259 39.519774 6 36.5 6 L 11.5 6 z M 24.162109 12.001953 C 20.643109 12.025953 17.931609 13.217922 16.099609 15.544922 C 14.485609 17.597922 13.652047 20.439719 13.623047 24.011719 C 13.651047 27.562719 14.484609 30.403078 16.099609 32.455078 C 17.930609 34.782078 20.643641 35.974047 24.181641 35.998047 C 27.309641 35.977047 29.520609 35.150266 31.349609 33.322266 C 33.779609 30.894266 33.703391 27.848562 32.900391 25.976562 C 32.320391 24.624562 31.223609 23.5305 29.724609 22.8125 C 29.689609 22.7945 29.653187 22.778719 29.617188 22.761719 C 29.353188 19.381719 27.403266 17.438969 24.197266 17.417969 C 22.253266 17.417969 20.632812 18.253484 19.632812 19.771484 C 19.520813 19.941484 19.565375 20.170109 19.734375 20.287109 L 21.402344 21.431641 C 21.485344 21.488641 21.587547 21.509234 21.685547 21.490234 C 21.783547 21.471234 21.872734 21.412125 21.927734 21.328125 C 22.531734 20.413125 23.495609 20.222656 24.224609 20.222656 C 25.110609 20.227656 25.768641 20.473125 26.181641 20.953125 C 26.404641 21.212125 26.575359 21.550891 26.693359 21.962891 C 25.936359 21.871891 25.131063 21.850437 24.289062 21.898438 C 21.183063 22.077437 19.185266 23.917516 19.322266 26.478516 C 19.391266 27.784516 20.041344 28.909531 21.152344 29.644531 C 22.070344 30.249531 23.249609 30.549469 24.474609 30.480469 C 26.095609 30.391469 27.370625 29.767953 28.265625 28.626953 C 28.838625 27.897953 29.225359 27.002344 29.443359 25.902344 C 29.865359 26.243344 30.175141 26.642703 30.369141 27.095703 C 30.824141 28.153703 30.848016 29.896172 29.416016 31.326172 C 28.122016 32.619172 26.552781 33.180266 24.175781 33.197266 C 21.533781 33.177266 19.543766 32.339031 18.259766 30.707031 C 17.040766 29.157031 16.409719 26.900906 16.386719 24.003906 C 16.409719 21.100906 17.040766 18.842969 18.259766 17.292969 C 19.543766 15.660969 21.533922 14.821734 24.169922 14.802734 C 26.834922 14.822734 28.862266 15.666547 30.197266 17.310547 C 30.850266 18.114547 31.350594 19.132844 31.683594 20.339844 C 31.738594 20.537844 31.944578 20.654516 32.142578 20.603516 L 34.097656 20.082031 C 34.194656 20.057031 34.276172 19.99225 34.326172 19.90625 C 34.375172 19.81825 34.387328 19.716141 34.361328 19.619141 C 33.930328 18.034141 33.246172 16.658344 32.326172 15.527344 C 30.444172 13.212344 27.705109 12.025953 24.162109 12.001953 z M 7.4765625 18.882812 A 1.50015 1.50015 0 0 0 6 20.404297 L 6 36.5 C 6 39.519774 8.4802259 42 11.5 42 L 36.5 42 C 39.519774 42 42 39.519774 42 36.5 L 42 32.787109 A 1.50015 1.50015 0 1 0 39 32.787109 L 39 36.5 C 39 37.898226 37.898226 39 36.5 39 L 11.5 39 C 10.101774 39 9 37.898226 9 36.5 L 9 20.404297 A 1.50015 1.50015 0 0 0 7.4765625 18.882812 z M 25.123047 24.673828 C 25.720047 24.673828 26.289312 24.720453 26.820312 24.814453 C 26.536313 27.228453 25.404266 27.623594 24.322266 27.683594 C 23.580266 27.712594 22.892469 27.527203 22.480469 27.158203 C 22.229469 26.933203 22.093172 26.653172 22.076172 26.326172 C 22.038172 25.605172 22.639359 24.798359 24.443359 24.693359 C 24.673359 24.680359 24.900047 24.673828 25.123047 24.673828 z"></path></svg>					</a>
+				</div>
+					</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-448d7df" data-id="448d7df" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-8cfea68 elementor-widget elementor-widget-heading" data-id="8cfea68" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h1 class="elementor-heading-title elementor-size-default">Sedes de Atención</h1>		</div>
+				</div>
+				<div class="elementor-element elementor-element-f7f6c67 elementor-widget elementor-widget-text-editor" data-id="f7f6c67" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-text-editor elementor-clearfix"><p style="text-align: left;"><span style="font-size: 8pt; color: #54595f;"><strong>Dirección de correspondencia:</strong></span><br /><span style="color: #54595f;"><span style="font-size: 8pt;"><span dir="ltr">Carrera 7 No. 32 &#8211; 12 local 211 <span style="font-size: 8pt; color: #54595f;">– Centro Comercial San Martín / Código postal: 110311</span><br /></span></span><span style="font-size: 8pt;"><br /></span><span style="font-weight: bold; font-size: 10.6667px;">Acceso ciudadanía con movilidad reducida </span><span style="font-size: 8pt;"><br />Carrera 7 No. 32- 84<br /></span></span></p><p style="text-align: left;"><span style="font-size: 8pt; color: #54595f;"><strong>Sede Principal Bogotá:</strong></span><br /><span style="font-size: 8pt; color: #54595f;">Carrera 7 No. 32-42 – Centro Comercial San Martín / Código postal: 110311</span></p><p style="text-align: left;"><span style="color: #54595f;"><a style="color: #54595f;" href="https://prosperidadsocial.gov.co/atencion-al-ciudadano/sedes-administrativas/" target="_blank" rel="noopener"><span style="font-weight: bold; font-size: 10.6667px;">Sede Administrativa Bogotá</span></a><span style="font-size: 10.6667px;"><br /></span><span style="font-size: 8pt;">Línea interna administrativa: (+57) 601 5142060</span></span></p><p style="text-align: left;"><span style="color: #54595f;"><a style="color: #54595f;" href="https://experience.arcgis.com/experience/3b4794fd56164d40b3af05c7e4b08f4c" target="_blank" rel="noopener"><span style="font-weight: bold; font-size: 10.6667px;">Sedes Regionales</span></a></span></p></div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-d39dc11" data-id="d39dc11" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-0740980 elementor-widget elementor-widget-heading" data-id="0740980" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h1 class="elementor-heading-title elementor-size-default">PQRSDF</h1>		</div>
+				</div>
+				<div class="elementor-element elementor-element-4902d672 elementor-widget elementor-widget-text-editor" data-id="4902d672" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-text-editor elementor-clearfix"><p style="text-align: left;"><span style="color: #54595f;"><a style="color: #54595f;" href="https://delta.prosperidadsocial.gov.co/TMS.Solution.SGPDPS/proxy/PQRAnonima" target="_blank" rel="noopener"><span style="font-size: 8pt;"><strong>Formulario para radicación electrónica de Peticiones</strong></span></a></span></p><p style="text-align: left;"><span style="color: #54595f;"><a style="color: #54595f;" href="https://delta.prosperidadsocial.gov.co/tms.solution.SGPDPS/Proxy/PQRConsulta" target="_blank" rel="noopener"><span style="font-size: 8pt;"><strong>Consulta de Peticiones</strong></span></a></span></p><p style="text-align: left;"><span style="color: #54595f;"><span style="font-weight: bold; font-size: 10.6667px;">Correo Electrónico exclusivo para denuncias de posibles hechos de corrupción:</span><span style="font-size: 10.6667px;"><br /></span><span style="font-size: 8pt;">s</span><a style="font-style: var( --e-global-typography-text-font-style ); font-weight: var( --e-global-typography-text-font-weight ); letter-spacing: var( --e-global-typography-text-letter-spacing ); text-transform: var( --e-global-typography-text-text-transform ); background-color: #ffffff; color: #54595f;" href="mailto:soytransparente@prosperidadsocial.gov.co" target="_blank" rel="noopener"><span style="font-size: 8pt;">oytransparente@prosperidadsocial.gov.co</span></a></span></p></div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-3328163 elementor-widget elementor-widget-heading" data-id="3328163" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h1 class="elementor-heading-title elementor-size-small">Notificaciones Judiciales (No aplica para PQRSDF)</h1>		</div>
+				</div>
+				<div class="elementor-element elementor-element-d175aa7 elementor-widget elementor-widget-text-editor" data-id="d175aa7" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-text-editor elementor-clearfix"><p style="text-align: left;"><span style="font-size: 8pt; color: #54595f;"><span style="text-decoration: underline;"><a style="color: #54595f; text-decoration: underline;" href="mailto:Notificaciones.Juridica@ProsperidadSocial.gov.co">Notificaciones.Juridica@ProsperidadSocial.gov.co</a></span></span></p></div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-bf332cc elementor-widget elementor-widget-heading" data-id="bf332cc" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h1 class="elementor-heading-title elementor-size-default">Horarios de Atención</h1>		</div>
+				</div>
+				<div class="elementor-element elementor-element-87f02bf elementor-widget elementor-widget-text-editor" data-id="87f02bf" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-text-editor elementor-clearfix"><p style="text-align: left;"><span style="color: #54595f;"><span style="font-size: 8pt;"><strong>Horarios de correspondencia:</strong></span><span style="font-size: 8pt;"><br /></span><span style="font-size: 8pt;">Lunes a viernes 8:00 a.m a 4:00 p.m.</span></span></p></div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-a5f79d9 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="a5f79d9" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-ee730a7" data-id="ee730a7" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-7f8757f elementor-widget elementor-widget-divider" data-id="7f8757f" data-element_type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-60f3090" data-id="60f3090" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-7a5c273 elementor-widget elementor-widget-divider" data-id="7a5c273" data-element_type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-3052ab9" data-id="3052ab9" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-66ee4eb elementor-widget elementor-widget-divider" data-id="66ee4eb" data-element_type="widget" data-widget_type="divider.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-divider">
+			<span class="elementor-divider-separator">
+						</span>
+		</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-b586bea elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="b586bea" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-356d348" data-id="356d348" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-98c61b4 elementor-widget elementor-widget-text-editor" data-id="98c61b4" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-text-editor elementor-clearfix"><p class="p1" style="text-align: left;"><span style="font-size: 8pt;"><strong><span style="color: #2d65ca;">© Copyright 2024 – Todos los derechos reservados Gobierno de </span></strong><strong><span style="color: #2d65ca;">Colombia</span></strong></span></p>
+
+<ul>
+ 	<li class="p1" style="text-align: left;"><span style="font-size: 8pt;"><span style="color: #2d65ca;"><a style="color: #2d65ca;" href="https://prosperidadsocial.gov.co/politica-de-proteccion-de-datos-personales/" target="_blank" rel="noopener">Política de Protección de Datos Personales</a> &#8211; <a style="color: #2d65ca;" href="https://prosperidadsocial.gov.co/aviso-de-privacidad/" target="_blank" rel="noopener">Aviso de Privacidad</br></br></a></span></span></li>
+ 	<li class="p1" style="text-align: left;"><a href="https://dpsco.sharepoint.com/:b:/s/CentroDocumentacionPSF/Eerkod4ce9FEsbkj4pGKMGEB2uzFwP1ytOhE44In7aTiDw" target="_blank" rel="noopener"><span style="font-size: 8pt;"><span style="color: #2d65ca;">Política de derechos de autor y autorización de uso sobre los contenidos</br></br></span></span></a></li>
+ 	<li class="p1" style="text-align: left;"><span style="font-size: 8pt;"><a style="color: #2d65ca;" href="https://dpsco.sharepoint.com/:b:/s/CentroDocumentacionPSF/EWAz1RU1P-VPrnIq5E4bf1YBPFzW4HITiIjW2p0XxQFeIQ?e=AqD4cj" target="_blank" rel="noopener">Política Sistema de Gestión de Seguridad de la Información</br></br></a></span></li>
+ 	<li class="p1" style="text-align: left;"><span style="font-size: 8pt;"><a style="color: #2d65ca;" href="https://dpsco.sharepoint.com/:b:/s/CentroDocumentacionPSF/Eaef7Ec6QwxIt05NnVqkGJQB_WsAa2udyFJ0ZFWX8wxvRA?e=sxeBeV" target="_blank" rel="noopener">Términos y Condiciones de uso “ZONA WIFI GRATIS PARA LA GENTE”</br></br></a></span></li>
+ 	<li class="p1" style="text-align: left;"><span style="font-size: 8pt;"><a style="color: #2d65ca;" href="https://dpsco.sharepoint.com/:b:/s/CentroDocumentacionPSF/Ef67oSibvjRJvJqzeSyHjMYBUPonwjS1GZuw2CBDrXC6aA?e=irlwyc" target="_blank" rel="noopener">Políticas y condiciones de uso</br></br></a></span></li>
+ 	<li class="p1" style="text-align: left;"><span style="font-size: 8pt;"><a style="color: #2d65ca;" href="https://dpsco.sharepoint.com/:b:/s/CentroDocumentacionPSF/EcnMTOqEVw1OsGePDQIrTvgBdjh9x0Mj1mw2zTxYEZeYyg?e=Schbd0" target="_blank" rel="noopener">Política proceso estadístico</br></br></a></span></li>
+ 	<li class="p1" style="text-align: left;"><span style="font-size: 8pt;"><a style="color: #2d65ca;" href="https://prosperidadsocial.gov.co/mapa-del-sitio/" target="_blank" rel="noopener">Mapa del sitio</a></span></li>
+</ul></div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-298c420" data-id="298c420" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-2fabec9 elementor-widget elementor-widget-text-editor" data-id="2fabec9" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-text-editor elementor-clearfix"><p><span style="color: #2d65ca; font-size: 8pt;"><strong>Categoría: Gobierno Abierto &#8211; Datos Abiertos</strong></span></p><ul><li><span style="color: #2d65ca; font-size: 8pt;">Nombre del producto o servicio: <a style="color: #2d65ca;" href="https://sellodeexcelencia.gov.co/detalle/1842" target="_blank" rel="noopener">Beneficiarios empleo para la prosperidad</a></span></li><li><span style="color: #2d65ca; font-size: 8pt;">Nombre del producto o servicio: <a style="color: #2d65ca;" href="https://sellodeexcelencia.gov.co/detalle/1825" target="_blank" rel="noopener">Beneficiarios IRACA</a></span></li><li><span style="color: #2d65ca; font-size: 8pt;">Nombre del producto o servicios:<a style="color: #2d65ca;" href="https://sellodeexcelencia.gov.co/embeded/1961" target="_blank" rel="noopener"> Conjunto de datos abiertos de la estrategia UNIDOS</a></span></li><li><span style="color: #2d65ca; font-size: 8pt;">Nombre del producto o servicios:<a style="color: #2d65ca;" href="https://sellodeexcelencia.gov.co/detalle/1968" target="_blank" rel="noopener"> Conjunto de datos abiertos beneficiarios de Familias en su Tierra</a></span></li></ul></div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-4fc660f" data-id="4fc660f" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-29eb53f elementor-widget elementor-widget-image" data-id="29eb53f" data-element_type="widget" title="Gobierno Digital" alt="Gobierno Digital" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image">
+											<a href="https://gobiernodigital.mintic.gov.co/portal/" target="_blank">
+							<img width="150" height="150" src="/wp-content/uploads/2019/10/sello_gel-150x150.png" class="attachment-thumbnail size-thumbnail" alt="GOBIERNO DIGITAL - Sello de Excelencia" decoding="async" loading="lazy" srcset="/wp-content/uploads/2019/10/sello_gel-150x150.png 150w, /wp-content/uploads/2019/10/sello_gel-300x300.png 300w, /wp-content/uploads/2019/10/sello_gel.png 322w" sizes="auto, (max-width: 150px) 100vw, 150px" />								</a>
+											</div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-906773f elementor-widget elementor-widget-image" data-id="906773f" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image">
+											<a href="/wp-content/uploads/2019/10/Logos-Certificaciones-PS-2025-2.png" data-elementor-open-lightbox="yes" data-elementor-lightbox-title="Logos-Certificaciones-PS" data-elementor-lightbox-description="Logos-Certificaciones-PS">
+							<img width="300" height="197" src="/wp-content/uploads/2019/10/Logos-Certificaciones-PS-2025-2-300x197.png" class="attachment-medium size-medium" alt="Logos-Certificaciones-PS" decoding="async" loading="lazy" srcset="/wp-content/uploads/2019/10/Logos-Certificaciones-PS-2025-2-300x197.png 300w, /wp-content/uploads/2019/10/Logos-Certificaciones-PS-2025-2.png 333w" sizes="auto, (max-width: 300px) 100vw, 300px" />								</a>
+											</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-9007493 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="9007493" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-20 elementor-top-column elementor-element elementor-element-b4fae30" data-id="b4fae30" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-e9c9807 elementor-widget elementor-widget-image" data-id="e9c9807" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image">
+											<a href="https://www.colombia.co/" target="_blank" title="Colombia">
+							<img width="150" height="147" src="/wp-content/uploads/2019/10/Marca_país_Colombia_logo-150-min.png" class="attachment-large size-large" alt="Marca País Colombia" decoding="async" loading="lazy" />								</a>
+											</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-20 elementor-top-column elementor-element elementor-element-ee5788b" data-id="ee5788b" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-5820703 elementor-widget elementor-widget-image" data-id="5820703" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image">
+											<a href="https://www.gov.co/" target="_blank">
+							<img width="1" height="1" src="/wp-content/uploads/2019/10/logo-GOV-CO.svg" class="attachment-large size-large" alt="Logo Gobierno de Colombia" decoding="async" loading="lazy" />								</a>
+											</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-20 elementor-top-column elementor-element elementor-element-aa077ad" data-id="aa077ad" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-c18e69f elementor-widget elementor-widget-toggle" data-id="c18e69f" data-element_type="widget" data-widget_type="toggle.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-toggle" role="tablist">
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-2021" class="elementor-tab-title" data-tab="1" role="tab" aria-controls="elementor-tab-content-2021">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><i class="fas fa-caret-right"></i></span>
+								<span class="elementor-toggle-icon-opened"><i class="elementor-toggle-icon-opened fas fa-caret-up"></i></span>
+													</span>
+												<a href="" class="elementor-toggle-title">Gobierno de Colombia</a>
+					</div>
+					<div id="elementor-tab-content-2021" class="elementor-tab-content elementor-clearfix" data-tab="1" role="tabpanel" aria-labelledby="elementor-tab-title-2021"><ul><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="https://id.presidencia.gov.co/Paginas/presidenciaco.aspx" target="_blank" rel="noopener">Presidencia de la República</a></strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="https://www.mininterior.gov.co/" target="_blank" rel="noopener">Ministerio del Interior</a> </strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="http://www.cancilleria.gov.co/" target="_blank" rel="noopener">Ministerio de Relaciones Exteriores</a> </strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="http://www.minhacienda.gov.co/" target="_blank" rel="noopener">Ministerio de Hacienda y Crédito Público</a> </strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="https://www.minjusticia.gov.co/" target="_blank" rel="noopener">Ministerio de Justicia y del Derecho</a> </strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="https://www.mindefensa.gov.co/irj/portal/Mindefensa" target="_blank" rel="noopener">Ministerio de Defensa Nacional</a> </strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="https://www.minagricultura.gov.co/" target="_blank" rel="noopener">Ministerio de Agricultura y Desarrollo Rural</a> </strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="https://www.minsalud.gov.co/Paginas/default.aspx" target="_blank" rel="noopener">Ministerio de Salud y Protección Social</a> </strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="http://www.mintrabajo.gov.co/web/guest/inicio" target="_blank" rel="noopener">Ministerio del Trabajo</a></strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="https://www.minminas.gov.co/" target="_blank" rel="noopener">Ministerio de Minas y Energía</a> </strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="http://www.mincit.gov.co/" target="_blank" rel="noopener">Ministerio de Comercio, Industria y Turismo</a></strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="https://www.mineducacion.gov.co/" target="_blank" rel="noopener">Ministerio de Educación Nacional</a> </strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="http://www.minambiente.gov.co/" target="_blank" rel="noopener">Ministerio de Ambiente y Desarrollo Sostenible</a></strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="http://www.minvivienda.gov.co/" target="_blank" rel="noopener">Ministerio de Vivienda, Ciudad y Territorio</a></strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="https://www.mintic.gov.co/" target="_blank" rel="noopener">Ministerio de las TIC</a> </strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="https://www.mintransporte.gov.co/" target="_blank" rel="noopener">Ministerio de Transporte</a></strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="http://www.mincultura.gov.co/" target="_blank" rel="noopener">Ministerio de Cultura</a> </strong></span></li></ul></div>
+				</div>
+					</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-20 elementor-top-column elementor-element elementor-element-7a1d922" data-id="7a1d922" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-1419275 elementor-widget elementor-widget-toggle" data-id="1419275" data-element_type="widget" data-widget_type="toggle.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-toggle" role="tablist">
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-2101" class="elementor-tab-title" data-tab="1" role="tab" aria-controls="elementor-tab-content-2101">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><i class="fas fa-caret-right"></i></span>
+								<span class="elementor-toggle-icon-opened"><i class="elementor-toggle-icon-opened fas fa-caret-up"></i></span>
+													</span>
+												<a href="" class="elementor-toggle-title">Entidades del Sector</a>
+					</div>
+					<div id="elementor-tab-content-2101" class="elementor-tab-content elementor-clearfix" data-tab="1" role="tabpanel" aria-labelledby="elementor-tab-title-2101"><ul><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="http://www.unidadvictimas.gov.co/" target="_blank" rel="noopener">Unidad para la Atención y Reparación Integral a las Víctimas</a></strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="http://www.centrodememoriahistorica.gov.co/" target="_blank" rel="noopener">Centro Nacional de Memoria Histórica</a></strong></span></li></ul></div>
+				</div>
+					</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-20 elementor-top-column elementor-element elementor-element-9ad58de" data-id="9ad58de" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-02aaef1 elementor-widget elementor-widget-toggle" data-id="02aaef1" data-element_type="widget" data-widget_type="toggle.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-toggle" role="tablist">
+							<div class="elementor-toggle-item">
+					<div id="elementor-tab-title-2791" class="elementor-tab-title" data-tab="1" role="tab" aria-controls="elementor-tab-content-2791">
+												<span class="elementor-toggle-icon elementor-toggle-icon-left" aria-hidden="true">
+															<span class="elementor-toggle-icon-closed"><i class="fas fa-caret-right"></i></span>
+								<span class="elementor-toggle-icon-opened"><i class="elementor-toggle-icon-opened fas fa-caret-up"></i></span>
+													</span>
+												<a href="" class="elementor-toggle-title">Otros Contenidos de Interés</a>
+					</div>
+					<div id="elementor-tab-content-2791" class="elementor-tab-content elementor-clearfix" data-tab="1" role="tabpanel" aria-labelledby="elementor-tab-title-2791"><ul><li style="list-style-type: none;"><ul><li class="copyright"><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="https://dps2018.prosperidadsocial.gov.co/Paginas/Inicio.aspx" target="_blank" rel="noopener">Prosperidad Social &#8211; portal anterior</a></strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="https://prosperidadsocial.gov.co/moi/" target="_blank" rel="noopener">Manual de Oferta Institucional</a></strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="https://prosperidadsocial.gov.co/atencion-al-ciudadano/preguntas-frecuentes/" target="_blank" rel="noopener">Preguntas Frecuentes</a></strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="https://prosperidadsocial.gov.co/atencion-al-ciudadano/glosario/" target="_blank" rel="noopener">Glosario</a></strong></span></li><li><span style="color: #ffffff;"><strong><a style="color: #ffffff;" href="https://prosperidadsocial.gov.co/mapa-del-sitio/" target="_blank" rel="noopener">Mapa del sitio</a></strong></span></li></ul></li></ul></div>
+				</div>
+					</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-0e5e34d elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="0e5e34d" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+									</div>
+					</div>
+		</section>
+					</div>
+		</div>
+		</div>
+		</div>
+
+<a title="Desplazarse arriba" aria-label="Desplazarse arriba" rel="nofollow" href="#" class="generate-back-to-top" data-scroll-speed="400" data-start-scroll="300">
+					
+				</a><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/generatepress\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+		<script>
+		( function ( body ) {
+			'use strict';
+			body.className = body.className.replace( /\btribe-no-js\b/, 'tribe-js' );
+		} )( document.body );
+		</script>
+		<script id="generate-a11y">!function(){"use strict";if("querySelector"in document&&"addEventListener"in window){var e=document.body;e.addEventListener("mousedown",function(){e.classList.add("using-mouse")}),e.addEventListener("keydown",function(){e.classList.remove("using-mouse")})}}();</script>		<div data-elementor-type="popup" data-elementor-id="52848" class="elementor elementor-52848 elementor-location-popup" data-elementor-settings="{&quot;triggers&quot;:[],&quot;timing&quot;:[]}">
+		<div class="elementor-inner">
+			<div class="elementor-section-wrap">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-6d56cb4 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="6d56cb4" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-6590742" data-id="6590742" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<section class="elementor-section elementor-inner-section elementor-element elementor-element-2ac336e elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="2ac336e" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+							<div class="elementor-row">
+					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-ff9cf42" data-id="ff9cf42" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-1051e44 elementor-widget elementor-widget-image" data-id="1051e44" data-element_type="widget" data-widget_type="image.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-image">
+										<img width="493" height="278" src="/wp-content/uploads/2026/01/Foto-panelistas3.png" class="attachment-large size-large" alt="" decoding="async" loading="lazy" srcset="/wp-content/uploads/2026/01/Foto-panelistas3.png 493w, /wp-content/uploads/2026/01/Foto-panelistas3-300x169.png 300w" sizes="auto, (max-width: 493px) 100vw, 493px" />											</div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-fbc0ca5" data-id="fbc0ca5" data-element_type="column">
+			<div class="elementor-column-wrap elementor-element-populated">
+							<div class="elementor-widget-wrap">
+						<div class="elementor-element elementor-element-1a29202 elementor-widget elementor-widget-heading" data-id="1a29202" data-element_type="widget" data-widget_type="heading.default">
+				<div class="elementor-widget-container">
+			<h2 class="elementor-heading-title elementor-size-default"><b>Lorem ipsum</b></h2>		</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+				<div class="elementor-element elementor-element-cc0b6b9 elementor-widget elementor-widget-text-editor" data-id="cc0b6b9" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-text-editor elementor-clearfix"><p>Lorem ipsum dolor sit amet, consectetuer adipiscing <br />elit, sed diam nonummy nibh euismod tincidunt ut <br />laoreet dolore magna aliquam erat volutpat. Ut wisi <br />enim ad minim veniam, quis nostrud exerci tation <br />ullamcorper suscipit lobortis nisl ut aliquip ex ea <br />commodo consequat. Duis autem vel eum iriure dolor <br />in hendrerit in vulputate velit esse molestie consequat, <br />vel illum dolore eu feugiat nulla facilisis at vero eros et <br />accumsan et iusto odio dignissim qui blandit praesent <br />luptatum zzril delenit augue duis dolore te feugait nulla <br />facilisi.<br />Lorem ipsum dolor sit amet, cons ectetuer adipiscing <br />elit, sed diam nonummy nibh euismod tincidunt ut</p></div>
+				</div>
+				</div>
+						</div>
+					</div>
+		</div>
+								</div>
+					</div>
+		</section>
+					</div>
+		</div>
+		</div>
+		<script> /* <![CDATA[ */var tribe_l10n_datatables = {"aria":{"sort_ascending":": activate to sort column ascending","sort_descending":": activate to sort column descending"},"length_menu":"Show _MENU_ entries","empty_table":"No data available in table","info":"Showing _START_ to _END_ of _TOTAL_ entries","info_empty":"Showing 0 to 0 of 0 entries","info_filtered":"(filtered from _MAX_ total entries)","zero_records":"No matching records found","search":"Search:","all_selected_text":"All items on this page were selected. ","select_all_link":"Select all pages","clear_selection":"Clear Selection.","pagination":{"all":"All","next":"Next","previous":"Previous"},"select":{"rows":{"0":"","_":": Selected %d rows","1":": Selected 1 row"}},"datepicker":{"dayNames":["domingo","lunes","martes","mi\u00e9rcoles","jueves","viernes","s\u00e1bado"],"dayNamesShort":["dom","lun","mar","mi\u00e9","jue","vie","s\u00e1b"],"dayNamesMin":["D","L","M","X","J","V","S"],"monthNames":["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre",
