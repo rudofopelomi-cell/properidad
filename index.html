@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lulumi · Peluches Premium</title>
+<meta name="description" content="Descubre la colección más exclusiva de peluches artesanales. Hechos con amor, diseñados para abrazar. Lulumi, abrazos que trascienden.">
+<meta name="theme-color" content="#F8F6F2">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23F6B6C9'/><text x='16' y='21' text-anchor='middle' font-size='16' fill='white'>L</text></svg>">
+<!-- Poppins -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+/* ============================================
+   LULUMI · Identidad Visual
+   ============================================ */
+:root {
+  /* Palette */
+  --cream: #F8F6F2;
+  --cream-dark: #EFECE6;
+  --rose: #F6B6C9;
+  --rose-light: #FDE8EF;
+  --rose-dark: #E892A9;
+  --beige: #E8D5C4;
+  --beige-light: #F5EDE4;
+  --lavender: #C9B8E8;
+  --lavender-light: #EDE6F7;
+  --gold: #D4A853;
+  --gold-light: #F0DFB8;
+  --gold-dark: #B8893A;
+  --white: #FFFFFF;
+  --near-black: #2A2522;
+  --text-primary: #3D3530;
+  --text-secondary: #8A7E77;
+  --text-muted: #B5ABA4;
+  --shadow-sm: 0 4px 20px rgba(42,37,34,0.06);
+  --shadow-md: 0 8px 40px rgba(42,37,34,0.08);
+  --shadow-lg: 0 16px 60px rgba(42,37,34,0.12);
+  --shadow-gold: 0 8px 30px rgba(212,168,83,0.25);
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 32px;
+  --radius-full: 999px;
+  --font: 'Poppins', -apple-system, sans-serif;
+  --transition: 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font);
+  background: var(--cream);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* Container */
+.container { max-width: 1280px; margin: 0 auto; padding: 0 40px; }
+@media (max-width: 768px) { .container { padding: 0 20px; } }
+
+/* ============================================
+   ANNOUNCEMENT BAR
+   ============================================ */
+.announcement-bar {
+  background: linear-gradient(135deg, var(--rose), var(--lavender));
+  color: var(--white);
+  text-align: center;
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  position: relative;
+  overflow: hidden;
+}
+.announcement-bar span { display: inline-block; animation: scrollAnnounce 20s linear infinite; white-space: nowrap; }
+@keyframes scrollAnnounce {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+.announcement-close {
+  position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
+  background: none; border: none; color: rgba(255,255,255,0.7); cursor: pointer; font-size: 16px;
+  padding: 4px; transition: var(--transition);
+}
+.announcement-close:hover { color: var(--white); transform: translateY(-50%) rotate(90deg); }
+
+/* ============================================
+   HEADER / NAV
+   ============================================ */
+header {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(248,246,242,0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+}
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  height: 72px; max-width: 1280px; margin: 0 auto; padding: 0 40px;
+}
+@media (max-width: 768px) { .header-inner { padding: 0 20px; height: 64px; } }
+
+/* Logo */
+.logo { display: flex; align-items: center; gap: 10px; }
+.logo-icon {
+  width: 38px; height: 38px;
+  background: linear-gradient(135deg, var(--rose), var(--rose-dark));
+  border-radius: var(--radius-sm);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; color: var(--white); font-weight: 700;
+  transition: var(--transition);
+}
+.logo:hover .logo-icon { transform: scale(1.05) rotate(-5deg); }
+.logo-text {
+  font-size: 22px; font-weight: 800; color: var(--near-black);
+  letter-spacing: -0.5px;
+}
+.logo-text span { color: var(--rose-dark); }
+
+/* Desktop Nav */
+.nav-desktop { display: flex; gap: 32px; align-items: center; }
+.nav-desktop a {
+  font-size: 14px; font-weight: 500; color: var(--text-secondary);
+  transition: var(--transition); position: relative; padding: 4px 0;
+}
+.nav-desktop a::after {
+  content: ''; position: absolute; bottom: -2px; left: 0;
+  width: 0; height: 2px; background: var(--rose);
+  transition: width 0.3s var(--ease-out);
+  border-radius: 2px;
+}
+.nav-desktop a:hover { color: var(--near-black); }
+.nav-desktop a:hover::after { width: 100%; }
+
+/* Header Actions */
+.header-actions { display: flex; gap: 12px; align-items: center; }
+.header-actions button {
+  width: 42px; height: 42px; border: none; border-radius: 50%;
+  background: transparent; color: var(--text-primary); cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 17px; transition: var(--transition); position: relative;
+}
+.header-actions button:hover { background: var(--cream-dark); transform: scale(1.05); }
+.cart-count {
+  position: absolute; top: 4px; right: 4px;
+  background: var(--rose-dark); color: var(--white); font-size: 9px; font-weight: 700;
+  width: 18px; height: 18px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* Mobile menu toggle */
+.menu-toggle { display: none; }
+@media (max-width: 968px) {
+  .nav-desktop { display: none; }
+  .menu-toggle { display: flex; }
+}
+
+/* Mobile Nav */
+.mobile-nav {
+  display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(248,246,242,0.98); backdrop-filter: blur(20px);
+  z-index: 200; padding: 100px 40px 40px; flex-direction: column; gap: 8px;
+}
+.mobile-nav.open { display: flex; animation: fadeIn 0.3s ease; }
+.mobile-nav a {
+  font-size: 28px; font-weight: 600; color: var(--near-black);
+  padding: 12px 0; border-bottom: 1px solid rgba(0,0,0,0.04);
+  transition: var(--transition);
+}
+.mobile-nav a:hover { padding-left: 12px; color: var(--rose-dark); }
+.mobile-close {
+  position: absolute; top: 20px; right: 20px;
+  width: 44px; height: 44px; border: none; border-radius: 50%;
+  background: var(--cream-dark); color: var(--near-black); font-size: 20px;
+  cursor: pointer; display: flex; align-items: center; justify-content: center;
+}
+
+/* ============================================
+   HERO
+   ============================================ */
+.hero {
+  padding: 80px 0 40px;
+  overflow: hidden;
+  position: relative;
+}
+.hero::before {
+  content: ''; position: absolute; top: -30%; right: -10%;
+  width: 700px; height: 700px;
+  background: radial-gradient(circle, var(--rose-light) 0%, transparent 70%);
+  border-radius: 50%; pointer-events: none;
+}
+.hero::after {
+  content: ''; position: absolute; bottom: -20%; left: -10%;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, var(--lavender-light) 0%, transparent 70%);
+  border-radius: 50%; pointer-events: none;
+}
+
+.hero-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 60px; align-items: center; position: relative; z-index: 1;
+}
+@media (max-width: 968px) {
+  .hero-grid { grid-template-columns: 1fr; text-align: center; gap: 40px; }
+}
+
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--rose-light); color: var(--rose-dark);
+  padding: 8px 18px; border-radius: var(--radius-full);
+  font-size: 13px; font-weight: 600; margin-bottom: 20px;
+}
+.hero-badge i { font-size: 14px; }
+
+.hero h1 {
+  font-size: 56px; font-weight: 800; line-height: 1.1;
+  color: var(--near-black); margin-bottom: 20px;
+  letter-spacing: -1.5px;
+}
+.hero h1 .highlight {
+  background: linear-gradient(135deg, var(--rose), var(--lavender));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+@media (max-width: 768px) { .hero h1 { font-size: 38px; } }
+
+.hero p {
+  font-size: 17px; color: var(--text-secondary); line-height: 1.7;
+  margin-bottom: 32px; max-width: 480px;
+}
+@media (max-width: 968px) { .hero p { margin: 0 auto 32px; } }
+
+.hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+@media (max-width: 968px) { .hero-actions { justify-content: center; } }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 16px 32px; border-radius: var(--radius-full);
+  font-family: var(--font); font-size: 15px; font-weight: 600;
+  cursor: pointer; border: none; transition: var(--transition);
+  text-decoration: none;
+}
+.btn-primary {
+  background: var(--near-black); color: var(--white);
+  box-shadow: var(--shadow-md);
+}
+.btn-primary:hover {
+  transform: translateY(-3px); box-shadow: var(--shadow-lg);
+  background: #3D3530;
+}
+.btn-secondary {
+  background: var(--white); color: var(--near-black);
+  border: 2px solid var(--beige);
+}
+.btn-secondary:hover {
+  border-color: var(--rose); background: var(--rose-light);
+  transform: translateY(-3px);
+}
+.btn-gold {
+  background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+  color: var(--white); box-shadow: var(--shadow-gold);
+}
+.btn-gold:hover {
+  transform: translateY(-3px); box-shadow: 0 12px 40px rgba(212,168,83,0.35);
+}
+
+/* Hero Image */
+.hero-image { position: relative; display: flex; justify-content: center; align-items: center; }
+.hero-image-wrapper {
+  position: relative; width: 100%; max-width: 520px;
+  aspect-ratio: 1; border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--rose-light), var(--lavender-light));
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+.hero-image-wrapper img {
+  width: 90%; height: 90%; object-fit: contain;
+  animation: float 6s ease-in-out infinite;
+  filter: drop-shadow(0 20px 40px rgba(246,182,201,0.3));
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-16px) rotate(2deg); }
+}
+
+.hero-floating-tag {
+  position: absolute; bottom: 20px; right: 20px;
+  background: var(--white); border-radius: var(--radius-md);
+  padding: 16px 20px; box-shadow: var(--shadow-lg);
+  display: flex; flex-direction: column; align-items: center;
+  animation: fadeInUp 0.6s 0.5s both;
+}
+.hero-floating-tag .price {
+  font-size: 22px; font-weight: 800; color: var(--near-black);
+  line-height: 1;
+}
+.hero-floating-tag .label {
+  font-size: 11px; color: var(--text-muted); font-weight: 500;
+  text-transform: uppercase; letter-spacing: 0.5px;
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Trust badges */
+.trust-badges {
+  display: flex; gap: 24px; margin-top: 40px; flex-wrap: wrap;
+}
+@media (max-width: 968px) { .trust-badges { justify-content: center; } }
+.trust-badge {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; color: var(--text-secondary); font-weight: 500;
+}
+.trust-badge i { color: var(--gold); font-size: 16px; }
+
+/* ============================================
+   SECTION HEADERS
+   ============================================ */
+.section-header {
+  text-align: center; margin-bottom: 48px;
+}
+.section-header .label {
+  display: inline-block;
+  background: var(--rose-light); color: var(--rose-dark);
+  padding: 6px 16px; border-radius: var(--radius-full);
+  font-size: 12px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 1px; margin-bottom: 12px;
+}
+.section-header h2 {
+  font-size: 38px; font-weight: 700; color: var(--near-black);
+  letter-spacing: -1px; margin-bottom: 12px;
+}
+.section-header p {
+  font-size: 16px; color: var(--text-secondary); max-width: 520px;
+  margin: 0 auto;
+}
+@media (max-width: 768px) {
+  .section-header h2 { font-size: 28px; }
+}
+
+/* ============================================
+   CATEGORIES
+   ============================================ */
+.categories {
+  padding: 80px 0;
+}
+.categories-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+@media (max-width: 968px) { .categories-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .categories-grid { grid-template-columns: 1fr; } }
+
+.category-card {
+  position: relative; border-radius: var(--radius-md);
+  overflow: hidden; cursor: pointer;
+  aspect-ratio: 1;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 24px; text-align: center;
+  transition: var(--transition);
+}
+.category-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+.category-card .emoji {
+  font-size: 56px; margin-bottom: 12px;
+  transition: var(--transition);
+}
+.category-card:hover .emoji { transform: scale(1.15) rotate(-5deg); }
+.category-card .name {
+  font-size: 18px; font-weight: 700; color: var(--near-black);
+  margin-bottom: 4px;
+}
+.category-card .count {
+  font-size: 13px; color: var(--text-muted); font-weight: 500;
+}
+.cat-1 { background: var(--rose-light); }
+.cat-2 { background: var(--lavender-light); }
+.cat-3 { background: var(--beige-light); }
+.cat-4 { background: #FFF0E8; }
+
+/* ============================================
+   FEATURED PRODUCTS
+   ============================================ */
+.featured { padding: 80px 0; }
+
+.products-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+@media (max-width: 1024px) { .products-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .products-grid { grid-template-columns: 1fr; } }
+
+.product-card {
+  background: var(--white); border-radius: var(--radius-md);
+  overflow: hidden; transition: var(--transition);
+  position: relative; cursor: pointer; group: true;
+}
+.product-card:hover {
+  transform: translateY(-6px); box-shadow: var(--shadow-md);
+}
+
+.product-image {
+  aspect-ratio: 1; overflow: hidden; position: relative;
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+}
+.product-image img {
+  width: 100%; height: 100%; object-fit: contain;
+  transition: transform 0.6s var(--ease-out);
+}
+.product-card:hover .product-image img { transform: scale(1.08); }
+
+.product-badge {
+  position: absolute; top: 12px; left: 12px;
+  background: var(--rose-dark); color: var(--white);
+  padding: 4px 12px; border-radius: var(--radius-full);
+  font-size: 11px; font-weight: 600;
+}
+.product-badge.sale { background: var(--gold); }
+.product-badge.new { background: var(--lavender); }
+
+.product-wishlist {
+  position: absolute; top: 12px; right: 12px;
+  width: 36px; height: 36px; border-radius: 50%;
+  background: var(--white); border: none; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--text-muted); font-size: 16px;
+  transition: var(--transition); box-shadow: var(--shadow-sm);
+  opacity: 0; transform: translateY(8px);
+}
+.product-card:hover .product-wishlist { opacity: 1; transform: translateY(0); }
+.product-wishlist:hover { color: var(--rose-dark); background: var(--rose-light); }
+
+.product-info { padding: 16px 20px 20px; }
+.product-category {
+  font-size: 11px; text-transform: uppercase; letter-spacing: 1px;
+  color: var(--text-muted); font-weight: 600; margin-bottom: 4px;
+}
+.product-title {
+  font-size: 16px; font-weight: 600; color: var(--near-black);
+  margin-bottom: 6px; line-height: 1.3;
+}
+.product-rating {
+  display: flex; align-items: center; gap: 4px; margin-bottom: 8px;
+}
+.product-rating i { color: var(--gold); font-size: 12px; }
+.product-rating span { font-size: 12px; color: var(--text-muted); }
+.product-price {
+  display: flex; align-items: center; gap: 8px;
+}
+.product-price .current {
+  font-size: 18px; font-weight: 700; color: var(--near-black);
+}
+.product-price .original {
+  font-size: 14px; color: var(--text-muted); text-decoration: line-through;
+}
+
+.product-variants {
+  display: flex; gap: 6px; margin-top: 10px;
+}
+.variant-dot {
+  width: 16px; height: 16px; border-radius: 50%;
+  border: 2px solid var(--cream-dark); cursor: pointer;
+  transition: var(--transition);
+}
+.variant-dot:hover { border-color: var(--rose); transform: scale(1.15); }
+
+/* ============================================
+   BANNER PROMO
+   ============================================ */
+.promo-banner {
+  margin: 40px 0;
+  border-radius: var(--radius-lg);
+  overflow: hidden; position: relative;
+  background: linear-gradient(135deg, var(--rose), #D4A4C4, var(--lavender));
+  padding: 80px 60px;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 40px;
+}
+@media (max-width: 768px) {
+  .promo-banner { padding: 40px 24px; flex-direction: column; text-align: center; }
+}
+
+.promo-content { position: relative; z-index: 1; }
+.promo-badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.2); color: var(--white);
+  padding: 6px 16px; border-radius: var(--radius-full);
+  font-size: 12px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 1px; margin-bottom: 16px; backdrop-filter: blur(10px);
+}
+.promo-content h2 {
+  font-size: 40px; font-weight: 800; color: var(--white);
+  letter-spacing: -1px; margin-bottom: 16px; line-height: 1.2;
+}
+.promo-content p {
+  font-size: 16px; color: rgba(255,255,255,0.8);
+  margin-bottom: 24px; max-width: 400px;
+}
+@media (max-width: 768px) { .promo-content p { margin: 0 auto 24px; } }
+
+.promo-image {
+  position: relative; z-index: 1;
+  width: 300px; height: 300px;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(255,255,255,0.15);
+  border-radius: 50%; backdrop-filter: blur(10px);
+}
+.promo-image img { width: 80%; height: 80%; object-fit: contain; }
+@media (max-width: 768px) { .promo-image { width: 200px; height: 200px; } }
+
+.countdown {
+  display: flex; gap: 12px;
+}
+@media (max-width: 768px) { .countdown { justify-content: center; } }
+.countdown-item {
+  background: rgba(255,255,255,0.15); backdrop-filter: blur(10px);
+  padding: 12px 16px; border-radius: var(--radius-sm);
+  text-align: center; min-width: 64px;
+}
+.countdown-item .num {
+  font-size: 24px; font-weight: 800; color: var(--white); line-height: 1;
+}
+.countdown-item .label {
+  font-size: 10px; color: rgba(255,255,255,0.7);
+  text-transform: uppercase; letter-spacing: 0.5px; margin-top: 4px;
+}
+
+/* ============================================
+   TESTIMONIALS
+   ============================================ */
+.testimonials { padding: 80px 0; }
+.testimonials-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+@media (max-width: 768px) { .testimonials-grid { grid-template-columns: 1fr; } }
+
+.testimonial-card {
+  background: var(--white); border-radius: var(--radius-md);
+  padding: 32px; box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+.testimonial-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.testimonial-stars { color: var(--gold); margin-bottom: 16px; }
+.testimonial-text {
+  font-size: 15px; color: var(--text-secondary); line-height: 1.7;
+  margin-bottom: 20px; font-style: italic;
+}
+.testimonial-author {
+  display: flex; align-items: center; gap: 12px;
+}
+.testimonial-avatar {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--rose-light), var(--lavender-light));
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; color: var(--rose-dark); font-size: 16px;
+}
+.testimonial-name { font-weight: 600; color: var(--near-black); font-size: 14px; }
+.testimonial-verified { font-size: 12px; color: var(--text-muted); display: flex; align-items: center; gap: 4px; }
+.testimonial-verified i { color: var(--gold); font-size: 12px; }
+
+/* ============================================
+   BENEFITS
+   ============================================ */
+.benefits { padding: 60px 0; }
+.benefits-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+@media (max-width: 968px) { .benefits-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .benefits-grid { grid-template-columns: 1fr; } }
+
+.benefit-card {
+  text-align: center; padding: 32px 20px;
+  background: var(--white); border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm); transition: var(--transition);
+}
+.benefit-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.benefit-icon {
+  width: 56px; height: 56px; border-radius: var(--radius-sm);
+  background: var(--rose-light); display: flex;
+  align-items: center; justify-content: center;
+  margin: 0 auto 16px; font-size: 24px; color: var(--rose-dark);
+}
+.benefit-card h4 { font-size: 16px; font-weight: 600; color: var(--near-black); margin-bottom: 6px; }
+.benefit-card p { font-size: 13px; color: var(--text-secondary); }
+
+/* ============================================
+   INSTAGRAM / GALLERY
+   ============================================ */
+.instagram-section { padding: 80px 0; }
+.instagram-grid {
+  display: grid; grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+}
+@media (max-width: 768px) { .instagram-grid { grid-template-columns: repeat(3, 1fr); } }
+
+.insta-item {
+  aspect-ratio: 1; border-radius: var(--radius-sm);
+  overflow: hidden; position: relative; cursor: pointer;
+}
+.insta-item img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.6s var(--ease-out);
+}
+.insta-item:hover img { transform: scale(1.08); }
+.insta-overlay {
+  position: absolute; inset: 0;
+  background: rgba(42,37,34,0.4);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; transition: var(--transition);
+  color: var(--white); font-size: 28px;
+}
+.insta-item:hover .insta-overlay { opacity: 1; }
+
+/* ============================================
+   NEWSLETTER
+   ============================================ */
+.newsletter {
+  padding: 80px 0;
+}
+.newsletter-card {
+  background: linear-gradient(135deg, var(--near-black), #3D3530);
+  border-radius: var(--radius-lg); padding: 64px;
+  text-align: center; position: relative; overflow: hidden;
+}
+.newsletter-card::before {
+  content: ''; position: absolute; top: -50%; right: -20%;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(246,182,201,0.1) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.newsletter-card h2 {
+  font-size: 36px; font-weight: 800; color: var(--white);
+  letter-spacing: -1px; margin-bottom: 12px; position: relative;
+}
+.newsletter-card p {
+  font-size: 16px; color: rgba(255,255,255,0.6);
+  margin-bottom: 28px; position: relative;
+}
+.newsletter-form {
+  display: flex; gap: 12px; max-width: 480px;
+  margin: 0 auto; position: relative;
+}
+.newsletter-form input {
+  flex: 1; padding: 16px 20px; border: none; border-radius: var(--radius-full);
+  font-family: var(--font); font-size: 15px; outline: none;
+  background: rgba(255,255,255,0.1); color: var(--white);
+  transition: var(--transition);
+}
+.newsletter-form input::placeholder { color: rgba(255,255,255,0.4); }
+.newsletter-form input:focus { background: rgba(255,255,255,0.15); }
+.newsletter-form button {
+  padding: 16px 32px; border: none; border-radius: var(--radius-full);
+  background: var(--gold); color: var(--white); font-weight: 700;
+  font-family: var(--font); cursor: pointer;
+  transition: var(--transition); white-space: nowrap;
+}
+.newsletter-form button:hover { background: var(--gold-dark); transform: translateY(-2px); }
+
+@media (max-width: 768px) {
+  .newsletter-card { padding: 40px 24px; }
+  .newsletter-card h2 { font-size: 26px; }
+  .newsletter-form { flex-direction: column; }
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+  background: var(--cream-dark);
+  padding: 60px 0 0;
+  border-top: 1px solid rgba(0,0,0,0.04);
+}
+.footer-grid {
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px; margin-bottom: 40px;
+}
+@media (max-width: 968px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .footer-grid { grid-template-columns: 1fr; } }
+
+.footer-brand .logo-text { font-size: 20px; }
+.footer-brand p {
+  font-size: 14px; color: var(--text-secondary);
+  margin: 16px 0 20px; max-width: 320px; line-height: 1.7;
+}
+
+.footer-social { display: flex; gap: 12px; }
+.footer-social a {
+  width: 42px; height: 42px; border-radius: 50%;
+  background: var(--white); color: var(--text-secondary);
+  display: flex; align-items: center; justify-content: center;
+  transition: var(--transition); font-size: 16px;
+}
+.footer-social a:hover {
+  background: var(--rose); color: var(--white);
+  transform: translateY(-3px);
+}
+
+.footer-col h4 {
+  font-size: 14px; font-weight: 700; color: var(--near-black);
+  text-transform: uppercase; letter-spacing: 0.5px;
+  margin-bottom: 20px;
+}
+.footer-col a {
+  display: block; font-size: 14px; color: var(--text-secondary);
+  padding: 6px 0; transition: var(--transition);
+}
+.footer-col a:hover { color: var(--rose-dark); padding-left: 4px; }
+
+.footer-bottom {
+  border-top: 1px solid rgba(0,0,0,0.04);
+  padding: 24px 0;
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 13px; color: var(--text-muted); flex-wrap: wrap; gap: 12px;
+}
+.footer-bottom .payment-icons { display: flex; gap: 8px; font-size: 24px; color: var(--text-secondary); }
+
+/* ============================================
+   CHAT BUBBLE
+   ============================================ */
+.chat-bubble {
+  position: fixed; bottom: 24px; right: 24px; z-index: 50;
+  width: 60px; height: 60px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--rose), var(--rose-dark));
+  color: var(--white); border: none; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 24px; box-shadow: var(--shadow-lg);
+  transition: var(--transition);
+  animation: pulseGlow 2s ease-in-out infinite;
+}
+.chat-bubble:hover { transform: scale(1.1); }
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 8px 30px rgba(246,182,201,0.3); }
+  50% { box-shadow: 0 8px 40px rgba(246,182,201,0.5); }
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.fade-in { animation: fadeIn 0.6s ease both; }
+.fade-in-up { animation: fadeInUp 0.6s var(--ease-out) both; }
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.2s; }
+.delay-3 { animation-delay: 0.3s; }
+.delay-4 { animation-delay: 0.4s; }
+
+/* Scroll reveal */
+.reveal {
+  opacity: 0; transform: translateY(30px);
+  transition: opacity 0.6s var(--ease-out), transform 0.6s var(--ease-out);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ============================================
+   BACK TO TOP
+   ============================================ */
+.back-to-top {
+  position: fixed; bottom: 96px; right: 24px; z-index: 49;
+  width: 44px; height: 44px; border-radius: 50%;
+  background: var(--white); color: var(--near-black);
+  border: none; cursor: pointer; display: flex;
+  align-items: center; justify-content: center;
+  box-shadow: var(--shadow-md); font-size: 18px;
+  transition: var(--transition); opacity: 0; pointer-events: none;
+}
+.back-to-top.show { opacity: 1; pointer-events: all; }
+.back-to-top:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+
+/* ============================================
+   LOADING SKELETON
+   ============================================ */
+.skeleton {
+  background: linear-gradient(90deg, var(--cream) 25%, var(--cream-dark) 50%, var(--cream) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-sm);
+}
+@keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+</style>
+</head>
+<body>
+
+<!-- ============ ANNOUNCEMENT BAR ============ -->
+<div class="announcement-bar" id="announcementBar">
+  <span>✨ Envío gratis en pedidos mayores a $150.000 · 10% OFF con código LULUMI10 · Nuevos peluches cada semana ✨</span>
+  <button class="announcement-close" onclick="document.getElementById('announcementBar').style.display='none'"><i class="fas fa-times"></i></button>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="header-inner">
+    <a href="#" class="logo">
+      <div class="logo-icon">L</div>
+      <span class="logo-text">lu<span>lu</span>mi</span>
+    </a>
+
+    <nav class="nav-desktop">
+      <a href="#categorias">Categorías</a>
+      <a href="#destacados">Destacados</a>
+      <a href="#promo">Ofertas</a>
+      <a href="#testimonios">Reseñas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="header-actions">
+      <button aria-label="Buscar" onclick="alert('🔍 Buscador abierto')"><i class="fas fa-search"></i></button>
+      <button aria-label="Favoritos" onclick="alert('❤️ Tu lista de deseos está vacía')"><i class="far fa-heart"></i></button>
+      <button aria-label="Carrito" onclick="alert('🛒 Tu carrito está vacío — agrega algo hermoso')">
+        <i class="fas fa-bag-shopping"></i>
+        <span class="cart-count">0</span>
+      </button>
+      <button class="menu-toggle" aria-label="Menú" onclick="toggleMobileMenu()"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE NAV ============ -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" onclick="toggleMobileMenu()"><i class="fas fa-times"></i></button>
+  <a href="#categorias" onclick="toggleMobileMenu()">Categorías</a>
+  <a href="#destacados" onclick="toggleMobileMenu()">Destacados</a>
+  <a href="#promo" onclick="toggleMobileMenu()">Ofertas</a>
+  <a href="#testimonios" onclick="toggleMobileMenu()">Reseñas</a>
+  <a href="#contacto" onclick="toggleMobileMenu()">Contacto</a>
+  <a href="#" onclick="toggleMobileMenu()">Mi Cuenta</a>
+  <a href="#" onclick="toggleMobileMenu()">Seguimiento</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-badge"><i class="fas fa-star"></i> Colección Primavera 2026</div>
+        <h1>Abrazos que <span class="highlight">trascienden</span>, peluches que <span class="highlight">inspiran</span></h1>
+        <p>Descubre la colección más exclusiva de peluches artesanales premium. Hechos con amor, diseñados para acompañarte siempre. Materiales hipoalergénicos de la más alta calidad.</p>
+        <div class="hero-actions">
+          <a href="#destacados" class="btn btn-primary"><i class="fas fa-gift"></i> Explorar Colección</a>
+          <a href="#promo" class="btn btn-secondary"><i class="fas fa-play"></i> Ver Ofertas</a>
+        </div>
+        <div class="trust-badges">
+          <div class="trust-badge"><i class="fas fa-truck"></i> Envío Gratis</div>
+          <div class="trust-badge"><i class="fas fa-rotate-left"></i> 30 Días de Garantía</div>
+          <div class="trust-badge"><i class="fas fa-lock"></i> Pago Seguro</div>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="hero-image-wrapper" style="background: linear-gradient(135deg, #FDE8EF, #EDE6F7);">
+          <svg viewBox="0 0 400 400" style="width:85%;height:85%;">
+            <!-- Oso de peluche vectorial premium -->
+            <defs>
+              <linearGradient id="bearGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#F6B6C9"/>
+                <stop offset="100%" style="stop-color:#E892A9"/>
+              </linearGradient>
+              <linearGradient id="bearDark" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#D4A4C4"/>
+                <stop offset="100%" style="stop-color:#C9B8E8"/>
+              </linearGradient>
+            </defs>
+            <!-- Orejas -->
+            <circle cx="130" cy="100" r="50" fill="url(#bearGrad)"/>
+            <circle cx="270" cy="100" r="50" fill="url(#bearGrad)"/>
+            <circle cx="140" cy="95" r="25" fill="url(#bearDark)"/>
+            <circle cx="260" cy="95" r="25" fill="url(#bearDark)"/>
+            <!-- Cabeza -->
+            <ellipse cx="200" cy="180" rx="110" ry="100" fill="url(#bearGrad)"/>
+            <!-- Ojos -->
+            <ellipse cx="155" cy="160" rx="14" ry="16" fill="#2A2522"/>
+            <ellipse cx="245" cy="160" rx="14" ry="16" fill="#2A2522"/>
+            <circle cx="160" cy="154" r="5" fill="white"/>
+            <circle cx="250" cy="154" r="5" fill="white"/>
+            <circle cx="148" cy="155" r="3" fill="white"/>
+            <circle cx="238" cy="155" r="3" fill="white"/>
+            <!-- Hocico -->
+            <ellipse cx="200" cy="195" rx="35" ry="28" fill="#FEF3C7"/>
+            <!-- Nariz -->
+            <ellipse cx="200" cy="188" rx="12" ry="8" fill="#2A2522"/>
+            <!-- Boca -->
+            <path d="M200 196 Q190 210 182 206" stroke="#2A2522" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <path d="M200 196 Q210 210 218 206" stroke="#2A2522" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <!-- Cuerpo -->
+            <ellipse cx="200" cy="300" rx="90" ry="80" fill="url(#bearGrad)"/>
+            <!-- Brazos -->
+            <ellipse cx="100" cy="280" rx="30" ry="45" fill="url(#bearGrad)" transform="rotate(-20 100 280)"/>
+            <ellipse cx="300" cy="280" rx="30" ry="45" fill="url(#bearGrad)" transform="rotate(20 300 280)"/>
+            <!-- Patas -->
+            <ellipse cx="150" cy="370" rx="35" ry="20" fill="url(#bearDark)"/>
+            <ellipse cx="250" cy="370" rx="35" ry="20" fill="url(#bearDark)"/>
+            <!-- Corazón -->
+            <path d="M200 240 Q200 230 210 225 Q220 220 220 230 Q220 240 210 250 Q200 240 200 240" fill="#F6B6C9" opacity="0.6"/>
+          </svg>
+        </div>
+        <div class="hero-floating-tag">
+          <span class="price">Desde $89.900</span>
+          <span class="label">Lulumi Clásico</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BENEFITS ============ -->
+<section class="benefits">
+  <div class="container">
+    <div class="benefits-grid">
+      <div class="benefit-card reveal">
+        <div class="benefit-icon"><i class="fas fa-hand-holding-heart"></i></div>
+        <h4>100% Artesanal</h4>
+        <p>Hechos a mano por artesanos colombianos con materiales premium</p>
+      </div>
+      <div class="benefit-card reveal">
+        <div class="benefit-icon" style="background:var(--lavender-light);color:#A78BDB;"><i class="fas fa-leaf"></i></div>
+        <h4>Eco-Friendly</h4>
+        <p>Materiales sostenibles y empaques biodegradables</p>
+      </div>
+      <div class="benefit-card reveal">
+        <div class="benefit-icon" style="background:var(--beige-light);color:var(--gold);"><i class="fas fa-gem"></i></div>
+        <h4>Calidad Premium</h4>
+        <p>Algodón orgánico y relleno hipoalergénico de primera calidad</p>
+      </div>
+      <div class="benefit-card reveal">
+        <div class="benefit-icon" style="background:#FFF0E8;color:#E892A9;"><i class="fas fa-heart"></i></div>
+        <h4>Amor Garantizado</h4>
+        <p>30 días de prueba. Si no amas tu peluche, te devolvemos tu dinero</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CATEGORIES ============ -->
+<section class="categories" id="categorias">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="label">Categorías</div>
+      <h2>Encuentra tu compañero perfecto</h2>
+      <p>Explora nuestras colecciones diseñadas para cada personalidad y momento especial</p>
+    </div>
+    <div class="categories-grid">
+      <div class="category-card cat-1 reveal">
+        <div class="emoji">🧸</div>
+        <div class="name">Ositos</div>
+        <div class="count">12 productos</div>
+      </div>
+      <div class="category-card cat-2 reveal">
+        <div class="emoji">🐰</div>
+        <div class="name">Conejos</div>
+        <div class="count">8 productos</div>
+      </div>
+      <div class="category-card cat-3 reveal">
+        <div class="emoji">🦄</div>
+        <div class="name">Unicornios</div>
+        <div class="count">6 productos</div>
+      </div>
+      <div class="category-card cat-4 reveal">
+        <div class="emoji">🦖</div>
+        <div class="name">Dinosaurios</div>
+        <div class="count">9 productos</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED PRODUCTS ============ -->
+<section class="featured" id="destacados">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="label">Destacados</div>
+      <h2>Los más amados</h2>
+      <p>Nuestros peluches más populares, elegidos por miles de familias</p>
+    </div>
+    <div class="products-grid">
+      <!-- Product 1 -->
+      <div class="product-card reveal">
+        <div class="product-image" style="background: linear-gradient(135deg, #FDE8EF, #FEF3C7);">
+          <svg viewBox="0 0 200 200" width="100%" height="100%">
+            <circle cx="100" cy="80" r="40" fill="#F6B6C9"/>
+            <circle cx="100" cy="160" rx="35" ry="40" fill="#F6B6C9"/>
+            <circle cx="65" cy="65" r="22" fill="#F6B6C9"/>
+            <circle cx="135" cy="65" r="22" fill="#F6B6C9"/>
+            <ellipse cx="100" cy="90" rx="14" ry="12" fill="#FEF3C7"/>
+            <circle cx="82" cy="74" r="6" fill="#2A2522"/>
+            <circle cx="118" cy="74" r="6" fill="#2A2522"/>
+            <circle cx="60" cy="145" rx="14" ry="24" fill="#F6B6C9" transform="rotate(-15 60 145)"/>
+            <circle cx="140" cy="145" rx="14" ry="24" fill="#F6B6C9" transform="rotate(15 140 145)"/>
+            <ellipse cx="75" cy="195" rx="16" ry="10" fill="#E892A9"/>
+            <ellipse cx="125" cy="195" rx="16" ry="10" fill="#E892A9"/>
+          </svg>
+          <span class="product-badge new">Nuevo</span>
+          <button class="product-wishlist"><i class="far fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Ositos</div>
+          <div class="product-title">Osito Lulumi Clásico</div>
+          <div class="product-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <span>(4.9 · 128 reseñas)</span>
+          </div>
+          <div class="product-price">
+            <span class="current">$89.900</span>
+            <span class="original">$129.900</span>
+          </div>
+          <div class="product-variants">
+            <span class="variant-dot" style="background:#F6B6C9;"></span>
+            <span class="variant-dot" style="background:#C9B8E8;"></span>
+            <span class="variant-dot" style="background:#FEF3C7;"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card reveal">
+        <div class="product-image" style="background: linear-gradient(135deg, #EDE6F7, #FDE8EF);">
+          <svg viewBox="0 0 200 200" width="100%" height="100%">
+            <ellipse cx="100" cy="90" rx="36" ry="34" fill="#C9B8E8"/>
+            <ellipse cx="80" cy="62" rx="14" ry="20" fill="#C9B8E8"/>
+            <ellipse cx="120" cy="62" rx="14" ry="20" fill="#C9B8E8"/>
+            <circle cx="85" cy="85" r="5" fill="#2A2522"/>
+            <circle cx="115" cy="85" r="5" fill="#2A2522"/>
+            <ellipse cx="100" cy="95" rx="10" ry="7" fill="white"/>
+            <ellipse cx="100" cy="110" rx="16" ry="12" fill="#FEF3C7"/>
+            <ellipse cx="100" cy="165" rx="30" ry="28" fill="#C9B8E8"/>
+            <!-- Bigotes -->
+            <line x1="70" y1="105" x2="55" y2="100" stroke="#C9B8E8" stroke-width="2"/>
+            <line x1="70" y1="110" x2="55" y2="110" stroke="#C9B8E8" stroke-width="2"/>
+            <line x1="130" y1="105" x2="145" y2="100" stroke="#C9B8E8" stroke-width="2"/>
+            <line x1="130" y1="110" x2="145" y2="110" stroke="#C9B8E8" stroke-width="2"/>
+          </svg>
+          <span class="product-badge" style="background:var(--rose);">Más vendido</span>
+          <button class="product-wishlist"><i class="far fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Conejos</div>
+          <div class="product-title">Conejita Luna</div>
+          <div class="product-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <span>(4.8 · 96 reseñas)</span>
+          </div>
+          <div class="product-price">
+            <span class="current">$74.900</span>
+          </div>
+          <div class="product-variants">
+            <span class="variant-dot" style="background:#C9B8E8;"></span>
+            <span class="variant-dot" style="background:white;"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card reveal">
+        <div class="product-image" style="background: linear-gradient(135deg, #FFF0E8, #FEF3C7);">
+          <svg viewBox="0 0 200 200" width="100%" height="100%">
+            <circle cx="100" cy="80" r="38" fill="#FEF3C7"/>
+            <ellipse cx="100" cy="165" rx="32" ry="36" fill="#FEF3C7"/>
+            <circle cx="68" cy="62" r="18" fill="#FEF3C7"/>
+            <circle cx="132" cy="62" r="18" fill="#FEF3C7"/>
+            <circle cx="85" cy="75" r="5" fill="#2A2522"/>
+            <circle cx="115" cy="75" r="5" fill="#2A2522"/>
+            <ellipse cx="100" cy="90" rx="12" ry="8" fill="#FFB6C9"/>
+            <path d="M90 95 Q100 108 110 95" stroke="#2A2522" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <circle cx="60" cy="150" rx="12" ry="20" fill="#FEF3C7" transform="rotate(-10 60 150)"/>
+            <circle cx="140" cy="150" rx="12" ry="20" fill="#FEF3C7" transform="rotate(10 140 150)"/>
+            <ellipse cx="80" cy="195" rx="14" ry="8" fill="#E8D5C4"/>
+            <ellipse cx="120" cy="195" rx="14" ry="8" fill="#E8D5C4"/>
+          </svg>
+          <span class="product-badge sale">-35%</span>
+          <button class="product-wishlist"><i class="far fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Ositos</div>
+          <div class="product-title">Osito Miel Golden</div>
+          <div class="product-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+            <span>(4.7 · 64 reseñas)</span>
+          </div>
+          <div class="product-price">
+            <span class="current">$64.900</span>
+            <span class="original">$99.900</span>
+          </div>
+          <div class="product-variants">
+            <span class="variant-dot" style="background:#FEF3C7;"></span>
+            <span class="variant-dot" style="background:#F6B6C9;"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card reveal">
+        <div class="product-image" style="background: linear-gradient(135deg, #EDE6F7, #FDE8EF);">
+          <svg viewBox="0 0 200 200" width="100%" height="100%">
+            <defs>
+              <linearGradient id="uniGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#C9B8E8"/>
+                <stop offset="100%" style="stop-color:#F6B6C9"/>
+              </linearGradient>
+            </defs>
+            <ellipse cx="100" cy="85" rx="35" ry="32" fill="url(#uniGrad)"/>
+            <ellipse cx="80" cy="62" rx="14" ry="20" fill="url(#uniGrad)"/>
+            <ellipse cx="120" cy="62" rx="14" ry="20" fill="url(#uniGrad)"/>
+            <circle cx="85" cy="80" r="5" fill="#2A2522"/>
+            <circle cx="115" cy="80" r="5" fill="#2A2522"/>
+            <ellipse cx="100" cy="92" rx="10" ry="7" fill="#FEF3C7"/>
+            <!-- Cuerno -->
+            <path d="M100 55 L95 25 L105 25 Z" fill="url(#goldGrad)"/>
+            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#F0DFB8"/>
+              <stop offset="100%" style="stop-color:#D4A853"/>
+            </linearGradient>
+            <!-- Melena arcoiris -->
+            <path d="M65 75 Q45 50 60 40 Q75 30 80 55" stroke="#FFB6C9" stroke-width="4" fill="none"/>
+            <path d="M135 75 Q155 50 140 40 Q125 30 120 55" stroke="#FFB6C9" stroke-width="4" fill="none"/>
+            <path d="M55 90 Q35 75 50 65 Q65 55 70 80" stroke="#C9B8E8" stroke-width="4" fill="none"/>
+            <path d="M145 90 Q165 75 150 65 Q135 55 130 80" stroke="#C9B8E8" stroke-width="4" fill="none"/>
+            <ellipse cx="100" cy="160" rx="28" ry="30" fill="url(#uniGrad)"/>
+          </svg>
+          <span class="product-badge new">Nuevo</span>
+          <button class="product-wishlist"><i class="far fa-heart"></i></button>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Unicornios</div>
+          <div class="product-title">Unicornio Starlight</div>
+          <div class="product-rating">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <span>(5.0 · 42 reseñas)</span>
+          </div>
+          <div class="product-price">
+            <span class="current">$119.900</span>
+          </div>
+          <div class="product-variants">
+            <span class="variant-dot" style="background:#C9B8E8;"></span>
+            <span class="variant-dot" style="background:#F6B6C9;"></span>
+            <span class="variant-dot" style="background:white;"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROMO BANNER ============ -->
+<section class="promo-banner container" id="promo">
+  <div class="promo-content">
+    <div class="promo-badge">⚡ Oferta Limitada</div>
+    <h2>Hasta 40% OFF<br>en Edición Limitada</h2>
+    <p>La colección más exclusiva de la temporada. Peluches edición limitada con empaque de regalo premium incluido.</p>
+    <div class="countdown" id="countdown">
+      <div class="countdown-item"><div class="num" id="cdDays">00</div><div class="label">Días</div></div>
+      <div class="countdown-item"><div class="num" id="cdHours">00</div><div class="label">Horas</div></div>
+      <div class="countdown-item"><div class="num" id="cdMins">00</div><div class="label">Min</div></div>
+      <div class="countdown-item"><div class="num" id="cdSecs">00</div><div class="label">Seg</div></div>
+    </div>
+    <a href="#" class="btn btn-gold" style="margin-top:24px;"><i class="fas fa-bolt"></i> Aprovechar Oferta</a>
+  </div>
+  <div class="promo-image">
+    <svg viewBox="0 0 200 200" width="80%" height="80%">
+      <circle cx="100" cy="100" r="70" fill="#F6B6C9"/>
+      <circle cx="100" cy="85" r="45" fill="#E892A9"/>
+      <circle cx="70" cy="65" r="22" fill="#E892A9"/>
+      <circle cx="130" cy="65" r="22" fill="#E892A9"/>
+      <ellipse cx="100" cy="90" rx="12" ry="10" fill="#FEF3C7"/>
+      <circle cx="82" cy="78" r="5" fill="#2A2522"/>
+      <circle cx="118" cy="78" r="5" fill="#2A2522"/>
+      <path d="M90 100 Q100 112 110 100" stroke="#2A2522" stroke-width="2" fill="none"/>
+      <text x="100" y="145" text-anchor="middle" font-size="24" font-weight="900" fill="white" opacity="0.4">❤</text>
+    </svg>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials" id="testimonios">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="label">Testimonios</div>
+      <h2>Lo que dicen nuestros clientes</h2>
+      <p>Miles de familias ya encontraron su compañero Lulumi</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="testimonial-text">"Compré el Osito Lulumi para mi hija y no lo suelta ni para dormir. La calidad es increíble, parece que va a durar toda la vida. ¡El empaque de regalo es hermoso!"</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">MC</div>
+          <div>
+            <div class="testimonial-name">María Camila</div>
+            <div class="testimonial-verified"><i class="fas fa-check-circle"></i> Compra verificada</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="testimonial-text">"El envío fue súper rápido y el peluche es aún más hermoso que en las fotos. La textura es suavísima y los detalles perfectos. Regalé el Conejita Luna y fue un éxito."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">AP</div>
+          <div>
+            <div class="testimonial-name">Andrés Pérez</div>
+            <div class="testimonial-verified"><i class="fas fa-check-circle"></i> Compra verificada</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="testimonial-text">"Materiales hipoalergénicos de verdad. Mi hijo tiene alergias y este es el primer peluche que puede abrazar sin problemas. Calidad premium 100%. Recomendadísimos."</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">LG</div>
+          <div>
+            <div class="testimonial-name">Laura García</div>
+            <div class="testimonial-verified"><i class="fas fa-check-circle"></i> Compra verificada</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSTAGRAM ============ -->
+<section class="instagram-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="label">@lulumi.plush</div>
+      <h2>Síguenos en Instagram</h2>
+      <p>Comparte tu Lulumi con <strong>#MiAmigoLulumi</strong> y aparece en nuestra galería</p>
+    </div>
+    <div class="instagram-grid">
+      <div class="insta-item" style="background:linear-gradient(135deg,#FDE8EF,#EDE6F7);display:flex;align-items:center;justify-content:center;font-size:40px;">🧸</div>
+      <div class="insta-item" style="background:linear-gradient(135deg,#EDE6F7,#FFF0E8);display:flex;align-items:center;justify-content:center;font-size:40px;">🦄</div>
+      <div class="insta-item" style="background:linear-gradient(135deg,#FFF0E8,#FDE8EF);display:flex;align-items:center;justify-content:center;font-size:40px;">🐰</div>
+      <div class="insta-item" style="background:linear-gradient(135deg,#FDE8EF,#FEF3C7);display:flex;align-items:center;justify-content:center;font-size:40px;">🐱</div>
+      <div class="insta-item" style="background:linear-gradient(135deg,#FEF3C7,#EDE6F7);display:flex;align-items:center;justify-content:center;font-size:40px;">🐶</div>
+      <div class="insta-item" style="background:linear-gradient(135deg,#EDE6F7,#FDE8EF);display:flex;align-items:center;justify-content:center;font-size:40px;">🐼</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER ============ -->
+<section class="newsletter">
+  <div class="container">
+    <div class="newsletter-card reveal">
+      <h2>Únete al mundo Lulumi</h2>
+      <p>Suscríbete y recibe 15% OFF en tu primera compra, novedades y acceso exclusivo a ediciones limitadas.</p>
+      <form class="newsletter-form" onsubmit="event.preventDefault(); alert('🎉 ¡Bienvenido a Lulumi! Revisa tu bandeja de entrada para tu cupón de 15% OFF.');">
+        <input type="email" placeholder="Tu mejor correo electrónico" required>
+        <button type="submit"><i class="fas fa-paper-plane"></i> Suscribirme</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer id="contacto">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" style="margin-bottom:0;">
+          <div class="logo-icon">L</div>
+          <span class="logo-text">lu<span>lu</span>mi</span>
+        </div>
+        <p>Abrazos que trascienden. Creemos que un peluche puede cambiar el día de alguien. Por eso creamos los más suaves, hermosos y duraderos del mundo.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Tienda</h4>
+        <a href="#">Catálogo</a>
+        <a href="#">Novedades</a>
+        <a href="#">Más vendidos</a>
+        <a href="#">Ofertas</a>
+        <a href="#">Edición Limitada</a>
+        <a href="#">Gift Cards</a>
+      </div>
+      <div class="footer-col">
+        <h4>Ayuda</h4>
+        <a href="#">FAQ</a>
+        <a href="#">Envíos</a>
+        <a href="#">Devoluciones</a>
+        <a href="#">Seguimiento</a>
+        <a href="#">Tamaños y Guía</a>
+        <a href="#">Contacto</a>
+      </div>
+      <div class="footer-col">
+        <h4>Compañía</h4>
+        <a href="#">Nosotros</a>
+        <a href="#">Blog</a>
+        <a href="#">Cuidados</a>
+        <a href="#">Política de Privacidad</a>
+        <a href="#">Términos y Condiciones</a>
+        <a href="#">Trabaja con Nosotros</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Lulumi. Todos los derechos reservados. Hecho con ❤ en Colombia.</span>
+      <div class="payment-icons">
+        <i class="fab fa-cc-visa"></i>
+        <i class="fab fa-cc-mastercard"></i>
+        <i class="fab fa-cc-amex"></i>
+        <i class="fab fa-cc-paypal"></i>
+        <i class="fas fa-credit-card"></i>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ CHAT BUBBLE ============ -->
+<button class="chat-bubble" onclick="alert('💬 ¡Hola! ¿En qué podemos ayudarte? Un asesor Lulumi te atenderá en segundos.')" aria-label="Chat">
+  <i class="fas fa-comment-dots"></i>
+</button>
+
+<!-- ============ BACK TO TOP ============ -->
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- ============ JAVASCRIPT ============ -->
+<script>
+// === Mobile Menu Toggle ===
+function toggleMobileMenu() {
+  document.getElementById('mobileNav').classList.toggle('open');
+  document.body.style.overflow = document.getElementById('mobileNav').classList.contains('open') ? 'hidden' : '';
+}
+
+// === Scroll Reveal ===
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+// === Back to Top ===
+window.addEventListener('scroll', () => {
+  document.getElementById('backToTop').classList.toggle('show', window.scrollY > 400);
+});
+
+// === Countdown Timer (7 días desde ahora) ===
+function updateCountdown() {
+  const end = new Date();
+  end.setDate(end.getDate() + 7);
+  end.setHours(23, 59, 59, 0);
+
+  function tick() {
+    const now = new Date();
+    const diff = end - now;
+    if (diff <= 0) return;
+    document.getElementById('cdDays').textContent = String(Math.floor(diff / (1000 * 60 * 60 * 24))).padStart(2, '0');
+    document.getElementById('cdHours').textContent = String(Math.floor((diff / (1000 * 60 * 60)) % 24)).padStart(2, '0');
+    document.getElementById('cdMins').textContent = String(Math.floor((diff / (1000 * 60)) % 60)).padStart(2, '0');
+    document.getElementById('cdSecs').textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, '0');
+  }
+  tick();
+  setInterval(tick, 1000);
+}
+updateCountdown();
+
+// === Announcement bar hover pause ===
+document.querySelector('.announcement-bar span')?.addEventListener('mouseenter', function() {
+  this.style.animationPlayState = 'paused';
+});
+document.querySelector('.announcement-bar span')?.addEventListener('mouseleave', function() {
+  this.style.animationPlayState = 'running';
+});
+
+console.log('🧸 Lulumi · Abrazos que trascienden');
+console.log('✨ Hecho con amor en Colombia');
+</script>
+
+</body>
+</html>

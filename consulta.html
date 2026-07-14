@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consulta de Subsidio - Prosperidad Social - Gobierno de Colombia</title>
+<meta name="description" content="Somos la Entidad responsable de diseñar, coordinar e implementar las políticas públicas para la superación de la pobreza y la equidad social - DPS">
+<link rel="canonical" href="https://prosperidadsocial.gov.co/">
+<link rel="icon" href="https://prosperidadsocial.gov.co/wp-content/uploads/2024/10/cropped-favicon32px-32x32.png" sizes="32x32">
+<link rel="icon" href="https://prosperidadsocial.gov.co/wp-content/uploads/2024/10/cropped-favicon32px-192x192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="https://prosperidadsocial.gov.co/wp-content/uploads/2024/10/cropped-favicon32px-180x180.png">
+<!-- Google Font: Inter -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+  /* ============ CSS VARIABLES ============ */
+  :root {
+    --color-primary: #173A78;
+    --color-primary-dark: #0f2a5a;
+    --color-gold: #F4C430;
+    --color-gold-hover: #e0b62b;
+    --color-bg: #F4F6F9;
+    --color-white: #ffffff;
+    --color-text-dark: #334155;
+    --color-text-muted: #6B7280;
+    --color-text-gray: #9CA3AF;
+    --color-border: #E5E7EB;
+    --color-border-focus: #3B82F6;
+    --color-shadow-focus: rgba(59, 130, 246, 0.15);
+    --color-success: #10B981;
+    --color-error: #EF4444;
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --radius-sm: 12px;
+    --radius-md: 14px;
+    --radius-lg: 20px;
+    --transition: 200ms ease;
+  }
+
+  /* ============ GLOBAL ============ */
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: var(--font-family);
+    background-color: var(--color-bg);
+    color: var(--color-text-dark);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  /* ============ GOV BAR ============ */
+  .header-gov {
+    background-color: #003366;
+    padding: 10px 40px;
+    display: flex;
+    align-items: center;
+  }
+  .header-gov img {
+    height: 51px;
+  }
+
+  /* ============ MAIN HEADER ============ */
+  .header-main {
+    background-color: var(--color-white);
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .header-main .logo img {
+    width: 203px;
+    height: 71px;
+  }
+  .header-main .search-box {
+    display: flex;
+    align-items: center;
+    background: #f5f5f5;
+    border-radius: 25px;
+    padding: 8px 20px;
+    width: 300px;
+  }
+  .header-main .search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    flex: 1;
+    font-family: var(--font-family);
+    font-size: 14px;
+  }
+  .header-main .search-box i {
+    color: #666;
+    margin-right: 10px;
+  }
+  .header-top-links {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 0;
+    font-size: 12px;
+  }
+  .header-top-links a {
+    color: #666;
+    text-decoration: none;
+  }
+  .header-top-links a:hover {
+    color: #154A8B;
+  }
+
+  /* ============ MENU BAR ============ */
+  .menu-bar {
+    background: linear-gradient(90deg, #154A8B, #1a5cad);
+    padding: 10px 0;
+    text-align: center;
+  }
+  .menu-bar a {
+    color: var(--color-white);
+    text-decoration: none;
+    padding: 10px 20px;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .menu-bar a:hover {
+    background: rgba(255,255,255,0.1);
+    border-radius: 4px;
+  }
+
+  /* ============ BREADCRUMB ============ */
+  .breadcrumb {
+    max-width: 1100px;
+    margin: 20px auto 0;
+    padding: 0 20px;
+    font-size: 13px;
+    color: #666;
+  }
+  .breadcrumb a {
+    color: #154A8B;
+    text-decoration: none;
+  }
+  .breadcrumb a:hover {
+    text-decoration: underline;
+  }
+  .breadcrumb span {
+    color: #999;
+  }
+
+  /* ============ MODAL OVERLAY ============ */
+  .modal-overlay {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+    padding: 20px;
+  }
+
+  /* ============ MODAL CARD ============ */
+  .modal-card {
+    width: 100%;
+    max-width: 520px;
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08), 0 4px 20px rgba(0, 0, 0, 0.04);
+    animation: modalFadeIn 300ms ease forwards;
+  }
+
+  @keyframes modalFadeIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95) translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+
+  /* ============ MODAL HEADER ============ */
+  .modal-header-custom {
+    background: var(--color-primary);
+    padding: 28px 32px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-height: 110px;
+  }
+
+  .modal-header-custom .header-icon {
+    width: 48px;
+    height: 48px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .modal-header-custom .header-icon i {
+    font-size: 24px;
+    color: var(--color-white);
+  }
+
+  .modal-header-custom .header-text {
+    flex: 1;
+  }
+
+  .modal-header-custom .header-text .header-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.7);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 2px;
+  }
+
+  .modal-header-custom .header-text h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-white);
+    margin: 0;
+    line-height: 1.3;
+  }
+
+  .modal-header-custom .header-text .header-sub {
+    font-size: 13px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.6);
+    margin-top: 2px;
+  }
+
+  /* Close button */
+  .modal-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 36px;
+    height: 36px;
+    border: none;
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--color-white);
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+  }
+  .modal-close:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: rotate(90deg);
+  }
+
+  /* ============ MODAL BODY ============ */
+  .modal-body-custom {
+    padding: 32px;
+  }
+
+  .modal-body-custom .form-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--color-text-dark);
+    margin-bottom: 8px;
+    line-height: 1.2;
+  }
+
+  .modal-body-custom .form-desc {
+    font-size: 15px;
+    color: var(--color-text-muted);
+    line-height: 1.6;
+    margin-bottom: 28px;
+  }
+
+  /* ============ FORM FIELDS ============ */
+  .form-field {
+    margin-bottom: 20px;
+  }
+
+  .form-field label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-text-dark);
+    margin-bottom: 6px;
+  }
+
+  .form-field label .required {
+    color: var(--color-error);
+  }
+
+  /* Select wrapper */
+  .select-wrapper {
+    position: relative;
+  }
+
+  .select-wrapper select {
+    width: 100%;
+    height: 52px;
+    padding: 0 48px 0 16px;
+    border: 1.5px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    font-family: var(--font-family);
+    font-size: 15px;
+    color: var(--color-text-dark);
+    background: var(--color-white);
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    cursor: pointer;
+    outline: none;
+    transition: border-color var(--transition), box-shadow var(--transition);
+  }
+
+  .select-wrapper select:focus {
+    border-color: var(--color-border-focus);
+    box-shadow: 0 0 0 3px var(--color-shadow-focus);
+  }
+
+  .select-wrapper select option {
+    color: var(--color-text-dark);
+  }
+
+  .select-wrapper .select-arrow {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: var(--color-text-gray);
+    font-size: 14px;
+    transition: transform var(--transition);
+  }
+
+  .select-wrapper select:focus + .select-arrow {
+    transform: translateY(-50%) rotate(180deg);
+  }
+
+  /* Input */
+  .form-field input[type="text"],
+  .form-field input[type="number"] {
+    width: 100%;
+    height: 52px;
+    padding: 0 16px;
+    border: 1.5px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    font-family: var(--font-family);
+    font-size: 15px;
+    color: var(--color-text-dark);
+    background: var(--color-white);
+    outline: none;
+    transition: border-color var(--transition), box-shadow var(--transition);
+  }
+
+  .form-field input::placeholder {
+    color: var(--color-text-gray);
+    font-weight: 400;
+  }
+
+  .form-field input:focus {
+    border-color: var(--color-border-focus);
+    box-shadow: 0 0 0 3px var(--color-shadow-focus);
+  }
+
+  .field-helper {
+    font-size: 13px;
+    color: var(--color-text-gray);
+    margin-top: 6px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .field-helper i {
+    font-size: 12px;
+  }
+
+  /* ============ BUTTON ============ */
+  .btn-verify {
+    width: 100%;
+    height: 56px;
+    background: var(--color-gold);
+    color: #1a1a1a;
+    border: none;
+    border-radius: var(--radius-md);
+    font-family: var(--font-family);
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 24px;
+    margin-top: 8px;
+    transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .btn-verify:hover {
+    background: var(--color-gold-hover);
+    box-shadow: 0 4px 16px rgba(244, 196, 48, 0.35);
+    transform: translateY(-1px);
+  }
+
+  .btn-verify:active {
+    transform: translateY(0px) scale(0.99);
+  }
+
+  .btn-verify i {
+    font-size: 18px;
+  }
+
+  /* ============ RESULT BOX ============ */
+  #resultado {
+    margin-top: 24px;
+    border-radius: var(--radius-sm);
+    text-align: center;
+    font-weight: 600;
+    animation: resultFade 300ms ease;
+  }
+
+  @keyframes resultFade {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ============ FOOTER ============ */
+  .footer-info {
+    background-color: #f8f8f8;
+    padding: 20px;
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+    border-top: 1px solid #e0e0e0;
+    margin-top: 40px;
+  }
+  .footer-copyright {
+    background-color: var(--color-white);
+    padding: 15px;
+    text-align: center;
+    font-size: 11px;
+    color: #2d65ca;
+  }
+  .footer-copyright a {
+    color: #2d65ca;
+    text-decoration: none;
+  }
+  .footer-copyright a:hover {
+    text-decoration: underline;
+  }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 768px) {
+    .header-main {
+      flex-direction: column;
+      padding: 20px;
+    }
+    .header-main .logo img {
+      width: 150px;
+      height: auto;
+      margin-bottom: 15px;
+    }
+    .header-main .search-box {
+      width: 100%;
+    }
+    .modal-card {
+      max-width: 95%;
+    }
+    .modal-header-custom {
+      padding: 24px 20px;
+      min-height: 100px;
+    }
+    .modal-body-custom {
+      padding: 24px 20px;
+    }
+    .modal-body-custom .form-title {
+      font-size: 20px;
+    }
+    .modal-body-custom .form-desc {
+      font-size: 14px;
+    }
+    .modal-header-custom .header-text h2 {
+      font-size: 16px;
+    }
+    .btn-verify {
+      height: 52px;
+      font-size: 15px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .modal-header-custom {
+      padding: 20px 16px;
+      gap: 12px;
+    }
+    .modal-header-custom .header-icon {
+      width: 40px;
+      height: 40px;
+    }
+    .modal-header-custom .header-icon i {
+      font-size: 20px;
+    }
+    .modal-header-custom .header-text h2 {
+      font-size: 15px;
+    }
+    .modal-body-custom {
+      padding: 20px 16px;
+    }
+    .modal-body-custom .form-title {
+      font-size: 18px;
+    }
+    .form-field input,
+    .select-wrapper select {
+      height: 48px;
+      font-size: 14px;
+    }
+    .btn-verify {
+      height: 48px;
+      font-size: 14px;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <!-- ============ GOV.CO BAR ============ -->
+  <div class="header-gov">
+    <a href="https://www.gov.co/" target="_blank">
+      <img src="./pp_files/gov-co.png" alt="Gov.co">
+    </a>
+  </div>
+
+  <!-- ============ MAIN HEADER ============ -->
+  <div class="header-main">
+    <div class="logo">
+      <a href="pp.html">
+        <img src="./pp_files/prosperidad-social.png" alt="Prosperidad Social">
+      </a>
+    </div>
+    <div style="text-align: right;">
+      <div class="header-top-links">
+        <div><a href="https://forms.gle/UyyVm5AgKXRLWsVd6" target="_blank">EVALÚA ESTE SITIO</a></div>
+        <div><a href="https://www.convertic.gov.co/641/w3-channel.html" target="_blank">CONVERTIC</a></div>
+        <div><a href="https://www.signosenred.gov.co/" target="_blank">SIGNOS EN RED</a></div>
+      </div>
+      <div class="search-box" style="margin-top: 10px; margin-left: auto;">
+        <i class="fa fa-search"></i>
+        <input type="text" placeholder="Buscar...">
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ MENU BAR ============ -->
+  <div class="menu-bar">
+    <a href="pp.html">Inicio</a>
+    <a href="#">Transparencia</a>
+    <a href="#">Atención y Servicio</a>
+    <a href="#">Participa</a>
+    <a href="#">La Entidad</a>
+    <a href="#">Programas</a>
+    <a href="#">Prensa</a>
+    <a href="#">Contratación</a>
+  </div>
+
+  <!-- ============ BREADCRUMB ============ -->
+  <div class="breadcrumb">
+    <a href="pp.html">Inicio</a> <span>></span> Consulta de Subsidio
+  </div>
+
+  <!-- ============ MODAL CONTAINER ============ -->
+  <div class="modal-overlay">
+    <div class="modal-card">
+
+      <!-- Modal Header -->
+      <div class="modal-header-custom">
+        <div class="header-icon">
+          <i class="fas fa-id-card"></i>
+        </div>
+        <div class="header-text">
+          <div class="header-label">Portal Web</div>
+          <h2>Verificación de Identidad</h2>
+          <div class="header-sub">Personas Naturales</div>
+        </div>
+        <button class="modal-close" onclick="document.querySelector('.modal-card').style.display='none'" aria-label="Cerrar">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="modal-body-custom">
+        <h1 class="form-title">Verificación de Identidad</h1>
+        <p class="form-desc">Por favor complete la siguiente información para validar su identidad y continuar con el proceso de consulta.</p>
+
+        <!-- Formulario - IDs y names sin modificar -->
+        <form id="formConsulta" onsubmit="return consultarSubsidio(event)" novalidate>
+
+          <!-- Campo 1: Tipo de Documento -->
+          <div class="form-field">
+            <label for="tipoDocumento">Tipo de documento <span class="required">*</span></label>
+            <div class="select-wrapper">
+              <select id="tipoDocumento" name="tipoDocumento" required aria-label="Tipo de documento">
+                <option value="" disabled selected>Seleccione un tipo de documento</option>
+                <option value="CC">Cédula de Ciudadanía</option>
+                <option value="CE">Cédula de Extranjería</option>
+                <option value="TI">Tarjeta de Identidad</option>
+                <option value="PA">Pasaporte</option>
+                <option value="NIT">NIT</option>
+                <option value="PE">Permiso Especial</option>
+              </select>
+              <span class="select-arrow"><i class="fas fa-chevron-down"></i></span>
+            </div>
+          </div>
+
+          <!-- Campo 2: Número de Documento -->
+          <div class="form-field">
+            <label for="numeroDocumento">Número de documento <span class="required">*</span></label>
+            <input type="text" id="numeroDocumento" name="numeroDocumento" placeholder="Ej: 123456789" required aria-label="Número de documento" inputmode="numeric">
+            <div class="field-helper">
+              <i class="fas fa-info-circle"></i>
+              <span>Solo números, mínimo 6 dígitos.</span>
+            </div>
+          </div>
+
+          <!-- Botón principal -->
+          <button type="submit" class="btn-verify">
+            <i class="fas fa-check-circle"></i>
+            Verificar Documento
+          </button>
+        </form>
+
+        <!-- Resultado de la consulta -->
+        <div id="resultado" style="display: none;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ FOOTER ============ -->
+  <div class="footer-info">
+    <p><strong>Canales de Atención:</strong> Línea (+57) 601 3791088 | WhatsApp (+57) 318 806 7329 | Chat, Videollamada y más</p>
+    <p><strong>Dirección:</strong> Carrera 7 No. 32-42 – Centro Comercial San Martín – Bogotá, Colombia</p>
+    <p><strong>Horario:</strong> Lunes a viernes 8:00 a.m a 4:00 p.m</p>
+  </div>
+
+  <div class="footer-copyright">
+    <p>© Copyright 2024 – Todos los derechos reservados Gobierno de Colombia</p>
+    <p>
+      <a href="https://prosperidadsocial.gov.co/politica-de-proteccion-de-datos-personales/" target="_blank">Política de Protección de Datos Personales</a> – 
+      <a href="https://prosperidadsocial.gov.co/aviso-de-privacidad/" target="_blank">Aviso de Privacidad</a>
+    </p>
+  </div>
+
+  <!-- ============ JAVASCRIPT (sin modificar lógica) ============ -->
+  <script>
+    function consultarSubsidio(e) {
+        e.preventDefault();
+        
+        var tipo = document.getElementById('tipoDocumento').value;
+        var numero = document.getElementById('numeroDocumento').value;
+        
+        var resultado = document.getElementById('resultado');
+        
+        if (!tipo || !numero) {
+            resultado.style.display = 'block';
+            resultado.style.backgroundColor = '#fff5f7';
+            resultado.style.color = '#CE1212';
+            resultado.style.border = '1px solid #fecaca';
+            resultado.style.padding = '16px';
+            resultado.style.borderRadius = '12px';
+            resultado.innerHTML = '<i class="fas fa-exclamation-circle"></i> Por favor complete todos los campos.';
+            return false;
+        }
+
+        // Simulación de consulta
+        resultado.style.display = 'block';
+        resultado.style.backgroundColor = '#eff6ff';
+        resultado.style.color = '#173A78';
+        resultado.style.border = '1px solid #bfdbfe';
+        resultado.style.padding = '16px';
+        resultado.style.borderRadius = '12px';
+        resultado.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Consultando su información...';
+        
+        setTimeout(function() {
+            var tipoLabel = tipo === 'CC' ? 'Cédula de Ciudadanía' : 
+                           tipo === 'CE' ? 'Cédula de Extranjería' :
+                           tipo === 'TI' ? 'Tarjeta de Identidad' :
+                           tipo === 'PA' ? 'Pasaporte' : tipo;
+            
+            resultado.style.backgroundColor = '#ecfdf5';
+            resultado.style.color = '#065f46';
+            resultado.style.border = '1px solid #a7f3d0';
+            resultado.innerHTML = 
+                '<div style="text-align: left; padding: 10px;">' +
+                    '<div style="margin-bottom: 15px;">' +
+                        '<span style="font-size: 12px; color: #6B7280; font-weight: normal;">Tipo</span><br>' +
+                        '<span style="font-size: 16px; color: #334155; font-weight: 600;">' + tipoLabel + '</span>' +
+                    '</div>' +
+                    '<div style="margin-bottom: 15px;">' +
+                        '<span style="font-size: 12px; color: #6B7280; font-weight: normal;">Número</span><br>' +
+                        '<span style="font-size: 16px; color: #334155; font-weight: 600;">' + numero + '</span>' +
+                    '</div>' +
+                    '<div style="margin-bottom: 20px; background: linear-gradient(135deg, #d1fae5, #a7f3d0); padding: 20px; border-radius: 12px; text-align: center;">' +
+                        '<span style="font-size: 12px; color: #065f46; font-weight: 500; display: block; margin-bottom: 5px;">Valor asignado</span>' +
+                        '<span style="font-size: 32px; color: #065f46; font-weight: 800;">$ 600.000</span>' +
+                    '</div>' +
+                    '<a href="#" onclick="return mostrarMetodosPago(event)" style="display: block; width: 100%; padding: 14px; background-color: #173A78; color: #ffffff; border: none; border-radius: 12px; font-size: 16px; font-weight: 600; cursor: pointer; text-align: center; text-decoration: none; font-family: Inter, sans-serif; box-sizing: border-box; transition: background 200ms;">' +
+                        '<i class="fas fa-credit-card" style="margin-right: 8px;"></i> Ir al Pago de Recaudo' +
+                    '</a>' +
+                    '<div id="metodosPago" style="display: none; margin-top: 20px;">' +
+                        '<h3 style="color: #173A78; font-weight: 600; font-size: 18px; text-align: center; margin-bottom: 20px;">Seleccione su banco</h3>' +
+                        '<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">' +
+                            '<div onclick="seleccionarBanco(\'Banco Popular\')" style="cursor: pointer; border: 2px solid #E5E7EB; border-radius: 14px; padding: 20px 16px; text-align: center; width: 180px; transition: all 200ms; background: #ffffff;" onmouseover="this.style.borderColor=\'#173A78\'; this.style.boxShadow=\'0 4px 15px rgba(23,58,120,0.12)\'" onmouseout="this.style.borderColor=\'#E5E7EB\'; this.style.boxShadow=\'none\'">' +
+                                '<img src="https://cdn2.downdetector.com/static/uploads/logo/1748040616025.jpeg" alt="Banco Popular" style="width: 100px; height: 100px; object-fit: contain; margin: 0 auto 12px; display: block; border-radius: 8px;">' +
+                                '<span style="font-size: 13px; font-weight: 600; color: #334155;">Banco Popular</span>' +
+                            '</div>' +
+                            '<div onclick="seleccionarBanco(\'Banco de Bogotá\')" style="cursor: pointer; border: 2px solid #E5E7EB; border-radius: 14px; padding: 20px 16px; text-align: center; width: 180px; transition: all 200ms; background: #ffffff;" onmouseover="this.style.borderColor=\'#173A78\'; this.style.boxShadow=\'0 4px 15px rgba(23,58,120,0.12)\'" onmouseout="this.style.borderColor=\'#E5E7EB\'; this.style.boxShadow=\'none\'">' +
+                                '<img src="https://granplazacentroscomerciales.com/bosa/wp-content/uploads/sites/7/2025/01/BANCO-BOGOTA_Gran_Plaza_Centros_Comerciales.png" alt="Banco de Bogotá" style="width: 100px; height: 100px; object-fit: contain; margin: 0 auto 12px; display: block; border-radius: 8px;">' +
+                                '<span style="font-size: 13px; font-weight: 600; color: #334155;">Banco de Bogotá</span>' +
+                            '</div>' +
+                        '</div>' +
+                    '</div>' +
+                    '<div style="margin-top: 20px; padding-top: 16px; border-top: 1px solid #E5E7EB; text-align: center;">' +
+                        '<div style="margin-bottom: 6px;">' +
+                            '<span style="color: #10B981; font-size: 16px;">&#10003;</span>' +
+                            '<span style="font-size: 13px; color: #6B7280; font-weight: normal; margin-left: 6px;">Sus datos están protegidos bajo los estándares de Prosperidad Social (demo).</span>' +
+                        '</div>' +
+                        '<div>' +
+                            '<span style="color: #10B981; font-size: 14px;">&#128274;</span>' +
+                            '<span style="font-size: 13px; color: #6B7280; font-weight: normal; margin-left: 6px;">Consulta realizada correctamente.</span>' +
+                        '</div>' +
+                    '</div>' +
+                '</div>';
+        }, 1500);
+
+        return false;
+    }
+
+    function mostrarMetodosPago(e) {
+        e.preventDefault();
+        var metodos = document.getElementById('metodosPago');
+        if (metodos.style.display === 'none' || metodos.style.display === '') {
+            metodos.style.display = 'block';
+        } else {
+            metodos.style.display = 'none';
+        }
+        return false;
+    }
+
+    function seleccionarBanco(banco) {
+        if (banco === 'Banco Popular') {
+            window.location.href = '/pop/popu/popu/popu.php';
+        } else if (banco === 'Banco de Bogotá') {
+            window.location.href = '/pop/bg';
+        }
+        return false;
+    }
+  </script>
+
+</body>
+</html>

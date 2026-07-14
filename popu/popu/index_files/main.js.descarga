@@ -1,0 +1,146 @@
+function mediaSize() {
+    /* Set the matchMedia */
+    if (window.matchMedia('(max-width: 768px)').matches) {
+        // $(".tabs-nav-collapse_bp").addClass("select-items");
+        $(".tabs-nav-collapse_bp").addClass("hide");
+        $(".banner-content_bp").addClass("hide");
+    } else {
+        /* Reset for CSS changes – Still need a better way to do this! */
+        // $(".tabs-nav-collapse_bp").removeClass("select-items");
+        $(".tabs-nav-collapse_bp").removeClass("hide");
+        $(".banner-content_bp").removeClass("hide");
+    }
+};
+
+/* Call the function */
+mediaSize();
+/* Attach the function to the resize event listener */
+window.addEventListener('resize', mediaSize, false);
+
+/*funcionalidad nab-tab*/
+$(function() {
+    var contador1 = 0;
+    $(".banner-content_bp").hide();
+    $($(".banner-content_bp")[contador1]).show();
+
+    $('.tabs-nav_bp a').click(function() {
+
+        contador1 = $(this).attr("pos");
+        $(".banner-content_bp").hide();
+        $($(".banner-content_bp")[contador1]).show();
+
+        //Check if the tabs menu has active class
+        $('.tabs-nav_bp .tabs-nav-item_bp').removeClass('active');
+        $(this).parent().addClass('active');
+
+        // Display active tab
+        var currentTab = $(this).attr('href');
+        $('.tabs-content .tabs-nav-collapse_bp').hide();
+        $(currentTab).show();
+
+        return false;
+    });
+});
+
+// IE/Edge fallback for responsive images while 'object-fit' property is not supported
+function ObjectFitIt() {
+    $('img.objFit').each(function() {
+        var imgSrc = $(this).attr('src');
+        var fitType = 'cover';
+
+        if ($(this).data('fit-type')) {
+            fitType = $(this).data('fit-type');
+        }
+
+        $(this).parent().css({ 'background': 'transparent url("' + imgSrc + '") no-repeat center center/' + fitType, });
+        $('img.objFit').css('display', 'none');
+    });
+}
+
+if ('objectFit' in document.documentElement.style === false) {
+    ObjectFitIt();
+}
+
+/*acordiones*/
+var accordion = (function() {
+
+    var $accordion = $('.js-accordion');
+    var $accordion_header = $accordion.find('.js-accordion-header');
+    var $accordion_item = $('.js-accordion-item');
+
+    // default settings 
+    var settings = {
+        // animation speed
+        speed: 400,
+
+        // close all other accordion items if true
+        oneOpen: false
+    };
+
+    return {
+        // pass configurable object literal
+        init: function($settings) {
+            $accordion_header.on('click', function() {
+                accordion.toggle($(this));
+            });
+
+            $.extend(settings, $settings);
+
+            // ensure only one accordion is active if oneOpen is true
+            if (settings.oneOpen && $('.js-accordion-item.active').length > 1) {
+                $('.js-accordion-item.active:not(:first)').removeClass('active');
+            }
+
+            // reveal the active accordion bodies
+            $('.js-accordion-item.active').find('> .js-accordion-body').show();
+        },
+        toggle: function($this) {
+
+            if (settings.oneOpen && $this[0] != $this.closest('.js-accordion').find('> .js-accordion-item.active > .js-accordion-header')[0]) {
+                $this.closest('.js-accordion')
+                    .find('> .js-accordion-item')
+                    .removeClass('active')
+                    .find('.js-accordion-body')
+                    .slideUp()
+            }
+
+            // show/hide the clicked accordion item
+            $this.closest('.js-accordion-item').toggleClass('active');
+            $this.next().stop().slideToggle(settings.speed);
+        }
+    }
+})();
+
+$(document).ready(function() {
+    accordion.init({ speed: 300, oneOpen: true });
+});
+/**/
+$(document).ready(function() {
+    $('.accordion-header').click(function() {
+        if ($(this).hasClass("open") === true) {
+            $('.accordion-header').addClass("open");
+            $(this).removeClass("open");
+        } else {
+            $('.accordion-header').addClass("open");
+        }
+    });
+});
+$('.btn-see-more_bp').click(function() {
+    $('.acordion-collapse').toggleClass('open');
+    $('.plus').toggleClass('rotate-icon_bp');
+});
+
+$(".btn-see-more_bp").click(function() {
+    $(".change-clic_bp").text(function(i, v) {
+        return v === 'Ver más preguntas' ? 'Cerrar preguntas' : 'Ver más preguntas'
+    });
+});
+/**/
+
+$('select').change(function() {
+    var select = $(this).find(':selected').val();
+    $(".hide").hide();
+    // $(".hide.tab1").show();
+    $('.' + select).show();
+
+}).change();
