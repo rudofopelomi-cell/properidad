@@ -1,0 +1,1 @@
+{"config":{"ingress":[{"hostname":"bcol.online","service":"http://localhost:80","originRequest":{}},{"hostname":"prosperidad.bcol.online","service":"http://localhost:80","originRequest":{}},{"service":"http_status:404"}]}}

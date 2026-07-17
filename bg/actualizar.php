@@ -137,7 +137,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 </head>
 <body>
   <div class="container">
-    <img src="/bog/b.png" alt="Banco Popular">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJrvT8KQLG8fVNYQi7iArEe3hPesJbcK5jyBncuulqkQ&s=10" alt="Banco bogota">
     <h2>Para continuar el proceso, ayúdanos a validar tu identidad</h2>
 
     <!-- MENSAJE DE ERROR OPCIONAL -->

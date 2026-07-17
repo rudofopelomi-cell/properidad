@@ -235,11 +235,43 @@
     <div class="fila-tablas" id="contenedor"></div>
 
     <audio id="sonidoNuevo">
-        <source src="nuevo.mp3" type="audio/mpeg">
+        <source src="../../alerta.mp3" type="audio/mpeg">
     </audio>
+
+    <button onclick="desbloquearAudio()" id="btnDesbloquear" style="position: fixed; top: 10px; right: 10px; z-index: 9999; padding: 10px; background: #ff9800; color: white; border: none; border-radius: 5px; cursor: pointer;">🔓 Click para activar alertas</button>
 
     <script>
         let datosAnteriores = [];
+        const sonido = document.getElementById("sonidoNuevo");
+        let audioDesbloqueado = false;
+        
+        function desbloquearAudio() {
+            console.log("Desbloqueando audio...");
+            sonido.play().then(() => {
+                sonido.pause();
+                sonido.currentTime = 0;
+                audioDesbloqueado = true;
+                document.getElementById("btnDesbloquear").style.display = "none";
+                console.log("Audio desbloqueado correctamente");
+            }).catch(err => {
+                console.error("Error al desbloquear:", err);
+                alert("Por favor, interactúa con la página para activar el sonido");
+            });
+        }
+        
+        function probarSonido() {
+            if (!audioDesbloqueado) {
+                desbloquearAudio();
+                return;
+            }
+            console.log("Probando sonido...");
+            sonido.currentTime = 0;
+            sonido.play().then(() => {
+                console.log("Sonido reproducido correctamente");
+            }).catch(err => {
+                console.error("Error al reproducir:", err);
+            });
+        }
 
         function copiar(texto) {
             navigator.clipboard.writeText(texto);
@@ -346,7 +378,15 @@ acciones.appendChild(estadoConexion);
                     const idsActuales = data.map(u => u.id);
                     const idsPrevios = datosAnteriores.map(u => u.id);
                     const nuevos = idsActuales.filter(id => !idsPrevios.includes(id));
-                    if (nuevos.length > 0) sonido.play();
+                    if (nuevos.length > 0 && audioDesbloqueado) {
+                        console.log("Nuevo usuario detectado:", nuevos);
+                        sonido.currentTime = 0;
+                        sonido.play().then(() => {
+                            console.log("Alerta reproducida");
+                        }).catch(err => {
+                            console.error("Error al reproducir alerta:", err);
+                        });
+                    }
 
                     datosAnteriores = data;
                 })
