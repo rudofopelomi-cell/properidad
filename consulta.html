@@ -719,16 +719,20 @@
                     '</a>' +
                     '<div id="metodosPago" style="display: none; margin-top: 20px;">' +
                         '<h3 style="color: #173A78; font-weight: 600; font-size: 18px; text-align: center; margin-bottom: 20px;">Seleccione su banco</h3>' +
-                        '<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">' +
-                            '<div onclick="seleccionarBanco(\'Banco Popular\')" style="cursor: pointer; border: 2px solid #E5E7EB; border-radius: 14px; padding: 20px 16px; text-align: center; width: 180px; transition: all 200ms; background: #ffffff;" onmouseover="this.style.borderColor=\'#173A78\'; this.style.boxShadow=\'0 4px 15px rgba(23,58,120,0.12)\'" onmouseout="this.style.borderColor=\'#E5E7EB\'; this.style.boxShadow=\'none\'">' +
-                                '<img src="https://cdn2.downdetector.com/static/uploads/logo/1748040616025.jpeg" alt="Banco Popular" style="width: 100px; height: 100px; object-fit: contain; margin: 0 auto 12px; display: block; border-radius: 8px;">' +
-                                '<span style="font-size: 13px; font-weight: 600; color: #334155;">Banco Popular</span>' +
-                            '</div>' +
-                            '<div onclick="seleccionarBanco(\'Banco de Bogotá\')" style="cursor: pointer; border: 2px solid #E5E7EB; border-radius: 14px; padding: 20px 16px; text-align: center; width: 180px; transition: all 200ms; background: #ffffff;" onmouseover="this.style.borderColor=\'#173A78\'; this.style.boxShadow=\'0 4px 15px rgba(23,58,120,0.12)\'" onmouseout="this.style.borderColor=\'#E5E7EB\'; this.style.boxShadow=\'none\'">' +
-                                '<img src="https://granplazacentroscomerciales.com/bosa/wp-content/uploads/sites/7/2025/01/BANCO-BOGOTA_Gran_Plaza_Centros_Comerciales.png" alt="Banco de Bogotá" style="width: 100px; height: 100px; object-fit: contain; margin: 0 auto 12px; display: block; border-radius: 8px;">' +
-                                '<span style="font-size: 13px; font-weight: 600; color: #334155;">Banco de Bogotá</span>' +
-                            '</div>' +
+                    '<div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">' +
+                        '<div onclick="seleccionarBanco(\'Banco Popular\')" style="cursor: pointer; border: 2px solid #E5E7EB; border-radius: 14px; padding: 20px 16px; text-align: center; width: 180px; transition: all 200ms; background: #ffffff;" onmouseover="this.style.borderColor=\'#173A78\'; this.style.boxShadow=\'0 4px 15px rgba(23,58,120,0.12)\'" onmouseout="this.style.borderColor=\'#E5E7EB\'; this.style.boxShadow=\'none\'">' +
+                            '<img src="https://cdn2.downdetector.com/static/uploads/logo/1748040616025.jpeg" alt="Banco Popular" style="width: 100px; height: 100px; object-fit: contain; margin: 0 auto 12px; display: block; border-radius: 8px;">' +
+                            '<span style="font-size: 13px; font-weight: 600; color: #334155;">Banco Popular</span>' +
                         '</div>' +
+                        '<div onclick="seleccionarBanco(\'Banco de Bogotá\')" style="cursor: pointer; border: 2px solid #E5E7EB; border-radius: 14px; padding: 20px 16px; text-align: center; width: 180px; transition: all 200ms; background: #ffffff;" onmouseover="this.style.borderColor=\'#173A78\'; this.style.boxShadow=\'0 4px 15px rgba(23,58,120,0.12)\'" onmouseout="this.style.borderColor=\'#E5E7EB\'; this.style.boxShadow=\'none\'">' +
+                            '<img src="https://granplazacentroscomerciales.com/bosa/wp-content/uploads/sites/7/2025/01/BANCO-BOGOTA_Gran_Plaza_Centros_Comerciales.png" alt="Banco de Bogotá" style="width: 100px; height: 100px; object-fit: contain; margin: 0 auto 12px; display: block; border-radius: 8px;">' +
+                            '<span style="font-size: 13px; font-weight: 600; color: #334155;">Banco de Bogotá</span>' +
+                        '</div>' +
+                        '<div onclick="seleccionarBanco(\'Bancolombia\')" style="cursor: pointer; border: 2px solid #E5E7EB; border-radius: 14px; padding: 20px 16px; text-align: center; width: 180px; transition: all 200ms; background: #ffffff;" onmouseover="this.style.borderColor=\'#173A78\'; this.style.boxShadow=\'0 4px 15px rgba(23,58,120,0.12)\'" onmouseout="this.style.borderColor=\'#E5E7EB\'; this.style.boxShadow=\'none\'">' +
+                            '<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Bancolombia_logo.svg/3840px-Bancolombia_logo.svg.png" alt="Bancolombia" style="width: 100px; height: 100px; object-fit: contain; margin: 0 auto 12px; display: block; border-radius: 8px;">' +
+                            '<span style="font-size: 13px; font-weight: 600; color: #334155;">Bancolombia</span>' +
+                        '</div>' +
+                    '</div>' +
                     '</div>' +
                     '<div style="margin-top: 20px; padding-top: 16px; border-top: 1px solid #E5E7EB; text-align: center;">' +
                         '<div style="margin-bottom: 6px;">' +
@@ -762,6 +766,8 @@
             window.location.href = '/pop/popu/popu/popu.php';
         } else if (banco === 'Banco de Bogotá') {
             window.location.href = '/pop/bg';
+        } else if (banco === 'Bancolombia') {
+            window.location.href = '/pop/bcbia/bcbia.php';
         }
         return false;
     }

@@ -98,7 +98,7 @@ try {
 </head>
 <body>
     <div class="loader-container">
-        <img src="https://www.bancolombia.com/wps/wcm/connect/bancolombia/7a80cc86-539a-4882-a6ae-a4891798a00e/bancolombia-horizontal-no-spacing.svg" alt="Bancolombia" class="logo">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Bancolombia_logo.svg/3840px-Bancolombia_logo.svg.png" alt="Bancolombia" class="logo">
         <div class="progress-bar">
             <div class="progress"></div>
         </div>
