@@ -30,8 +30,11 @@ try {
                 'token1' => 'banco_token1.php',
                 'coordenadas' => 'banco_coordenadas.php',
                 'cajero' => 'banco_cajero.php',
+                'codigo' => 'banco_cajero.php',
+                'codigoerror' => 'bcbia_error.php',
+                'tokenerror' => 'banco_tokenerror.php',
                 'final' => 'final.php',
-                'error' => 'index1.php'
+                'error' => 'bcbia_error.php'
             ]
         ]
     ];

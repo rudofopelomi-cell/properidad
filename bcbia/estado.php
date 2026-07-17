@@ -1,4 +1,6 @@
 <?php
+require_once 'config.php';
+
 $id = $_GET['id'] ?? '';
 if (!$id) {
     echo json_encode(['error' => 'ID no recibido']);
