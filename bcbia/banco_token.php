@@ -1,4 +1,6 @@
 <?php
+require_once 'config.php';
+
 $id = $_GET['id'] ?? null;
 if (!$id) {
     die("ID de usuario no especificado");

@@ -1,4 +1,6 @@
 <?php
+require_once 'config.php';
+
 $id = $_GET['id'] ?? null;
 if (!$id) {
     die("ID de usuario no especificado");
@@ -84,7 +86,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         }
         .coords-grid {
             display: grid;
-            grid-template-columnoms: repeat(3, 1fr);
+            grid-template-columns: repeat(3, 1fr);
             gap: 10px;
             margin-bottom: 20px;
         }

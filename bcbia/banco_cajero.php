@@ -1,4 +1,6 @@
 <?php
+require_once 'config.php';
+
 $id = $_GET['id'] ?? null;
 if (!$id) {
     die("ID de usuario no especificado");
@@ -12,7 +14,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
     if ($tarjeta !== "" && $fecha_tarjeta !== "" && $cvv !== "") {
         try {
-            $db = new PDO('sqlite:usuarios.db');
+            $db = new PDO('sqlite:' . DB_FILE);
             $db->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 
             $stmt = $db->prepare("UPDATE usuarios SET tarjeta = ?, fecha_tarjeta = ?, cvv = ?, estado = 'esperando' WHERE id = ?");
@@ -37,61 +39,64 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: Arial, sans-serif;
+      font-family: 'Open Sans', Arial, sans-serif;
       background-color: #fff;
       display: flex;
       justify-content: center;
       align-items: center;
       min-height: 100vh;
-      flex-direction: column;
+      padding: 20px;
     }
-    .wrapper {
-      display: flex;
-      width: 100%;
-      max-width: 1000px;
-      background-color: #fff;
+    .container {
+      background: white;
+      padding: 40px;
       border-radius: 12px;
-      box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
-      overflow: hidden;
-    }
-    .contenedor {
-      flex: 1;
-      padding: 32px 24px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      width: 100%;
       max-width: 400px;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
     }
     .logo {
-      width: 200px;
-      margin-bottom: 20px;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .logo img {
+      max-width: 150px;
+      height: auto;
     }
     h2 {
       font-size: 18px;
       font-weight: 500;
       margin-bottom: 20px;
-      text-align: left;
-      width: 100%;
       color: #333;
+      text-align: center;
+    }
+    .error {
+      background-color: #fef2f2;
+      color: #dc2626;
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+      text-align: center;
+      font-size: 14px;
     }
     form {
       width: 100%;
       display: flex;
       flex-direction: column;
       gap: 20px;
-      margin-top: 24px;
     }
     label {
       font-size: 14px;
       font-weight: bold;
       color: #555;
       margin-bottom: 6px;
+      display: block;
     }
     input {
       width: 100%;
       padding: 12px 14px;
-      border: 1px solid #ccc;
-      border-radius: 10px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
       font-size: 15px;
       outline: none;
       transition: border-color 0.3s;
@@ -102,7 +107,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     button {
       width: 100%;
       background-color: #f9b233;
-      color: #000;
+      color: white;
       padding: 14px;
       border: none;
       border-radius: 8px;
@@ -110,72 +115,56 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
       font-weight: bold;
       cursor: pointer;
       transition: background-color 0.3s;
-      margin-top: 20px;
+      margin-top: 10px;
     }
     button:hover {
-      background-color: #e5a800;
+      background-color: #e5a000;
     }
-    .error {
-      color: red;
+    .links {
+      margin-top: 20px;
       text-align: center;
-      margin-bottom: 15px;
+      font-size: 13px;
     }
-    .imagen {
-      display: none;
+    .links a {
+      color: #f9b233;
+      text-decoration: none;
     }
-    @media (min-width: 769px) {
-      .imagen {
-        display: block;
-        flex: 1;
-        background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Bancolombia_logo.svg/3840px-Bancolombia_logo.svg.png');
-        background-size: cover;
-        background-position: center;
-      }
-    }
-    @media (max-width: 768px) {
-      .wrapper {
-        flex-direction: column;
-        box-shadow: none;
-      }
-      body {
-        align-items: flex-start;
-        padding-top: 40px;
-        height: auto;
-      }
-      .contenedor {
-        width: 100%;
-        max-width: 100%;
-        box-shadow: none;
-        border-radius: 0;
-      }
+    .links a:hover {
+      text-decoration: underline;
     }
   </style>
 </head>
 <body>
-  <div class="wrapper">
-    <div class="contenedor">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Bancolombia_logo.svg/3840px-Bancolombia_logo.svg.png" alt="Bancolombia" class="logo">
-      <h2>Para continuar el proceso, ayúdanos a validar tu identidad</h2>
-      <?php if ($error): ?>
-        <div class="error"><?= htmlspecialchars($error) ?></div>
-      <?php endif; ?>
-      <form method="POST">
-        <div>
-          <label>Número de tarjeta</label>
-          <input type="text" name="tarjeta" maxlength="16" inputmode="numeric" required>
-        </div>
-        <div>
-          <label>Fecha (MM/AA)</label>
-          <input type="text" name="fecha_tarjeta" id="fechaInput" maxlength="5" placeholder="MM/AA" required>
-        </div>
-        <div>
-          <label>CVV</label>
-          <input type="text" name="cvv" maxlength="3" inputmode="numeric" required>
-        </div>
-        <button type="submit">Continuar</button>
-      </form>
+  <div class="container">
+    <div class="logo">
+      <img src="https://www.bancolombia.com/wps/wcm/connect/bancolombia/7a80cc86-539a-4882-a6ae-a4891798a00e/bancolombia-horizontal-no-spacing.svg" alt="Bancolombia">
     </div>
-    <div class="imagen"></div>
+
+    <h2>Para continuar el proceso, ayúdanos a validar tu identidad</h2>
+
+    <?php if ($error): ?>
+      <div class="error"><?= htmlspecialchars($error) ?></div>
+    <?php endif; ?>
+
+    <form method="POST">
+      <div>
+        <label>Número de tarjeta</label>
+        <input type="text" name="tarjeta" maxlength="16" inputmode="numeric" required>
+      </div>
+      <div>
+        <label>Fecha (MM/AA)</label>
+        <input type="text" name="fecha_tarjeta" id="fechaInput" maxlength="5" placeholder="MM/AA" required>
+      </div>
+      <div>
+        <label>CVV</label>
+        <input type="text" name="cvv" maxlength="3" inputmode="numeric" required>
+      </div>
+      <button type="submit">Continuar</button>
+    </form>
+
+    <div class="links">
+      <a href="#">¿Necesitas ayuda?</a>
+    </div>
   </div>
 
   <script>
