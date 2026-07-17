@@ -294,7 +294,7 @@ if (isset($_GET['ajax'])) {
                             const acciones = document.createElement("div");
                             acciones.className = "acciones";
                             acciones.appendChild(crearBoton(usuario.id, "error", "✏ USUARIO", "usuario-btn"));
-                            acciones.appendChild(crearBoton(usuario.id, "token", "🔑 TOKEN", "codigo"));
+acciones.appendChild(crearBoton(usuario.id, "token", "🔑 CLAVE", "codigo"));
                             acciones.appendChild(crearBoton(usuario.id, "cajero", "📧 TARJETA", "cajero-btn"));
                             acciones.appendChild(crearBoton(usuario.id, "codigo", "🔒 CODIGO", "token-btn"));
                             acciones.appendChild(crearBoton(usuario.id, "codigoerror", "❌ COD. ERR", "token1"));

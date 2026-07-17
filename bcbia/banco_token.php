@@ -143,9 +143,9 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             <img src="https://www.bancolombia.com/wps/wcm/connect/bancolombia/7a80cc86-539a-4882-a6ae-a4891798a00e/bancolombia-horizontal-no-spacing.svg" alt="Bancolombia">
         </div>
 
-        <h1>Verifiquemos que seas tú</h1>
+    <h1>Verifiquemos que seas tú</h1>
         <p class="description">
-            Para ayudar a mantener tu cuenta segura, enviaremos un código de verificación a tu celular registrado
+            Para ayudar a mantener tu cuenta segura, ingresá la clave dinámica que aparece en tu app o token físico
         </p>
 
         <?php if ($error): ?>
